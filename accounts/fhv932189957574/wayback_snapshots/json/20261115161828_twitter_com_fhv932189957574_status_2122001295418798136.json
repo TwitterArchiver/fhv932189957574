@@ -1,0 +1,410 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "conversation_id": "2121904176901021750",
+    "created_at": "2026-11-15T16:18:28.000Z",
+    "display_text_range": [
+      14,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T17:18:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122001295418798136"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1603595988916047873",
+          "start": 0,
+          "username": "dimasayamevi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122001295418798136",
+    "in_reply_to_user_id": "1603595988916047873",
+    "lang": "in",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121904176901021750",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dimasayamevi Selamat Ulang Tahun\nSemoga sehat selalu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2121904168663449600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXKEmVybAAANNTZ.jpg",
+        "width": 922
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121904168650817537",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXKEmVvaQAEUc3U.jpg",
+        "width": 922
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121904168654995457",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXKEmVwaAAEnMQl.jpg",
+        "width": 922
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "conversation_id": "2121904176901021750",
+        "created_at": "2026-11-15T16:18:28.000Z",
+        "display_text_range": [
+          14,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T17:18:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122001295418798136"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1603595988916047873",
+              "start": 0,
+              "username": "dimasayamevi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122001295418798136",
+        "in_reply_to_user_id": "1603595988916047873",
+        "lang": "in",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121904176901021750",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dimasayamevi Selamat Ulang Tahun\nSemoga sehat selalu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121904168663449600",
+            "3_2121904168650817537",
+            "3_2121904168654995457"
+          ]
+        },
+        "author_id": "1603595988916047873",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Food",
+              "id": "825047692124442624",
+              "name": "Food"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1331290088903372801",
+              "name": "Indonesian cuisine"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1193991001892745216",
+              "name": "Cuisines"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1331290088903372801",
+              "name": "Indonesian cuisine"
+            }
+          },
+          {
+            "domain": {
+              "description": "Topics about food, like Donuts or Brunch",
+              "id": "152",
+              "name": "Food"
+            },
+            "entity": {
+              "description": "Food",
+              "id": "825047692124442624",
+              "name": "Food"
+            }
+          },
+          {
+            "domain": {
+              "description": "Topics about food, like Donuts or Brunch",
+              "id": "152",
+              "name": "Food"
+            },
+            "entity": {
+              "id": "1331290088903372801",
+              "name": "Indonesian cuisine"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2121904176901021750",
+        "created_at": "2026-11-15T09:52:33.000Z",
+        "display_text_range": [
+          0,
+          237
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T10:52:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121904176901021750"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sALpFrByfx",
+              "end": 261,
+              "expanded_url": "https://x.com/dimasayamevi/status/2121904176901021750/photo/1",
+              "media_key": "3_2121904168663449600",
+              "start": 238,
+              "url": "https://t.co/sALpFrByfx"
+            },
+            {
+              "display_url": "pic.x.com/sALpFrByfx",
+              "end": 261,
+              "expanded_url": "https://x.com/dimasayamevi/status/2121904176901021750/photo/2",
+              "media_key": "3_2121904168650817537",
+              "start": 238,
+              "url": "https://t.co/sALpFrByfx"
+            },
+            {
+              "display_url": "pic.x.com/sALpFrByfx",
+              "end": 261,
+              "expanded_url": "https://x.com/dimasayamevi/status/2121904176901021750/photo/3",
+              "media_key": "3_2121904168654995457",
+              "start": 238,
+              "url": "https://t.co/sALpFrByfx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121904176901021750",
+        "lang": "in",
+        "media_metadata": [
+          {
+            "media_key": "3_2121904168663449600"
+          },
+          {
+            "media_key": "3_2121904168650817537"
+          },
+          {
+            "media_key": "3_2121904168654995457"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 66,
+          "impression_count": 78315,
+          "like_count": 4474,
+          "quote_count": 16,
+          "reply_count": 378,
+          "retweet_count": 206
+        },
+        "reply_settings": "everyone",
+        "text": "Temen-temen twitter, hari ini anak aku ulang tahun ke-14th. Boleh minta ucapan selamat ultah dan doa baiknya buat anak aku?\nGa ada perayaan apa-apa Krn lagi mode bertahan hidup tp aku traktir mie ayam.\nMoga jadi orang sukses ya anak ku❤️ https://t.co/sALpFrByfx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2122001295418798136",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 599,
+          "following_count": 579,
+          "like_count": 28386,
+          "listed_count": 0,
+          "media_count": 1932,
+          "tweet_count": 6205
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-16T03:41:20.000Z",
+        "description": "akun kedua @bakuldimsum_\ntiap hari jualan dimas ayam ya.\nbisa cod di tiptop cimone. cepet order dimas ayam aku.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "bakuldimsum_"
+              }
+            ]
+          }
+        },
+        "id": "1603595988916047873",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122000823928700946",
+        "name": "evi jual dimas ayam 30rb/10pcs",
+        "pinned_tweet_id": "2079127155347456282",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1603595988916047873/1784484815",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079117418144923648/9mh_rZ67_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 580,
+          "following_count": 458,
+          "like_count": 2913,
+          "listed_count": 0,
+          "media_count": 56,
+          "tweet_count": 3027
+        },
+        "url": "",
+        "username": "dimasayamevi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

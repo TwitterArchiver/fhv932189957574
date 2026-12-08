@@ -1,0 +1,378 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2109933271752777728"
+      ],
+      "media_source_tweet_id": [
+        "2109933329294463356"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2110017955644035174",
+    "created_at": "2026-10-13T14:40:57.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T15:40:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110017955644035174"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1961496657511796736",
+          "start": 3,
+          "username": "jiyz022"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/16U9mv39DG",
+          "end": 46,
+          "expanded_url": "https://x.com/jiyz022/status/2109933329294463356/video/1",
+          "media_key": "13_2109933271752777728",
+          "start": 23,
+          "url": "https://t.co/16U9mv39DG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110017955644035174",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2109933271752777728"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 26
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109933329294463356",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jiyz022: 看看老爸新买的茶宠 https://t.co/16U9mv39DG"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 21315,
+        "height": 1920,
+        "media_key": "13_2109933271752777728",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2109933271752777728/img/lme1hezBr_EvKnjE.jpg",
+        "public_metrics": {
+          "view_count": 8155
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109933271752777728/vid/avc1/720x1280/ETyZ2c4kT7s1Pl4z.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109933271752777728/vid/avc1/320x568/CV53pLSwgyQCMTu3.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2109933271752777728/pl/lw3NbU0XiIPnqTu6.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109933271752777728/vid/avc1/1080x1920/jqkizd9-fVvWm2ZV.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109933271752777728/vid/avc1/480x852/HbxzNf5sszcgOCZR.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109933271752777728"
+          ],
+          "media_source_tweet_id": [
+            "2109933329294463356"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2110017955644035174",
+        "created_at": "2026-10-13T14:40:57.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T15:40:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110017955644035174"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1961496657511796736",
+              "start": 3,
+              "username": "jiyz022"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/16U9mv39DG",
+              "end": 46,
+              "expanded_url": "https://x.com/jiyz022/status/2109933329294463356/video/1",
+              "media_key": "13_2109933271752777728",
+              "start": 23,
+              "url": "https://t.co/16U9mv39DG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110017955644035174",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2109933271752777728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109933329294463356",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jiyz022: 看看老爸新买的茶宠 https://t.co/16U9mv39DG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109933271752777728"
+          ]
+        },
+        "author_id": "1961496657511796736",
+        "conversation_id": "2109933329294463356",
+        "created_at": "2026-10-13T09:04:41.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T10:04:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109933329294463356"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/16U9mv39DG",
+              "end": 33,
+              "expanded_url": "https://x.com/jiyz022/status/2109933329294463356/video/1",
+              "media_key": "13_2109933271752777728",
+              "start": 10,
+              "url": "https://t.co/16U9mv39DG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109933329294463356",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2109933271752777728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 16396,
+          "like_count": 404,
+          "quote_count": 3,
+          "reply_count": 24,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "看看老爸新买的茶宠 https://t.co/16U9mv39DG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2110017955644035174",
+        "name": "f hv",
+        "pinned_tweet_id": "2103204064133874169",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 560,
+          "like_count": 25362,
+          "listed_count": 1,
+          "media_count": 1679,
+          "tweet_count": 5476
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-29T18:30:35.000Z",
+        "description": "在校大学生，暂时被抽象人格主导\nAll in AI  | 英语 | 健身 | 充电学习 | 自律打卡\n小店传送门: https://t.co/Jq1flVg7EF \n我只是个天天用AI干活的普通学生，现在正自己独立开发项目，摸索创业道路",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "aiddjiy.top",
+                "end": 81,
+                "expanded_url": "http://aiddjiy.top",
+                "start": 58,
+                "url": "https://t.co/Jq1flVg7EF"
+              }
+            ]
+          }
+        },
+        "id": "1961496657511796736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110016928496697737",
+        "name": "Didou",
+        "pinned_tweet_id": "2103325326755647844",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1961496657511796736/1756498212",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096621110112718848/gsB0WQ2T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1281,
+          "following_count": 1247,
+          "like_count": 5442,
+          "listed_count": 0,
+          "media_count": 276,
+          "tweet_count": 4869
+        },
+        "url": "",
+        "username": "jiyz022",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

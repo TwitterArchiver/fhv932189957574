@@ -1,0 +1,388 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "conversation_id": "2126184240878649569",
+    "created_at": "2026-11-27T08:40:43.000Z",
+    "display_text_range": [
+      16,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T09:40:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126234754928537811"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1260553941714186241",
+          "start": 0,
+          "username": "whyyoutouzhele"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126234754928537811",
+    "in_reply_to_user_id": "1260553941714186241",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126184240878649569",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@whyyoutouzhele 社会让善良需要付出的额外代价，让生命原本就拥有的善意能够无法表现"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12412,
+        "height": 1024,
+        "media_key": "13_2125958906258104320",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125958906258104320/img/nWADE2mwnEDyDt7A.jpg",
+        "public_metrics": {
+          "view_count": 23216
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125958906258104320/vid/avc1/320x568/2BL3yMALVg6nGqnz.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125958906258104320/vid/avc1/480x852/8zteDX0LBigZeOCT.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125958906258104320/vid/avc1/576x1024/krRl2Ue7NTj0yuTD.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125958906258104320/pl/k2AnNe7eA0aNgimq.m3u8?v=cfc"
+          }
+        ],
+        "width": 576
+      },
+      {
+        "height": 793,
+        "media_key": "3_2125958929804840960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDsYgIWUAAVK3g.jpg",
+        "width": 690
+      },
+      {
+        "height": 1725,
+        "media_key": "3_2125958929846800384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDsYgSWkAAzQFo.jpg",
+        "width": 1250
+      },
+      {
+        "height": 2560,
+        "media_key": "3_2125958929934860288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDsYgnWQAABScN.jpg",
+        "width": 924
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "conversation_id": "2126184240878649569",
+        "created_at": "2026-11-27T08:40:43.000Z",
+        "display_text_range": [
+          16,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:40:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126234754928537811"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1260553941714186241",
+              "start": 0,
+              "username": "whyyoutouzhele"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126234754928537811",
+        "in_reply_to_user_id": "1260553941714186241",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126184240878649569",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@whyyoutouzhele 社会让善良需要付出的额外代价，让生命原本就拥有的善意能够无法表现"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125958906258104320",
+            "3_2125958929804840960",
+            "3_2125958929846800384",
+            "3_2125958929934860288"
+          ]
+        },
+        "author_id": "1260553941714186241",
+        "conversation_id": "2126184240878649569",
+        "created_at": "2026-11-27T05:20:00.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T06:20:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126184240878649569"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LVBdHeOaS4",
+              "end": 148,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2126184240878649569/video/1",
+              "media_key": "13_2125958906258104320",
+              "start": 125,
+              "url": "https://t.co/LVBdHeOaS4"
+            },
+            {
+              "display_url": "pic.x.com/LVBdHeOaS4",
+              "end": 148,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2126184240878649569/photo/2",
+              "media_key": "3_2125958929804840960",
+              "start": 125,
+              "url": "https://t.co/LVBdHeOaS4"
+            },
+            {
+              "display_url": "pic.x.com/LVBdHeOaS4",
+              "end": 148,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2126184240878649569/photo/3",
+              "media_key": "3_2125958929846800384",
+              "start": 125,
+              "url": "https://t.co/LVBdHeOaS4"
+            },
+            {
+              "display_url": "pic.x.com/LVBdHeOaS4",
+              "end": 148,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2126184240878649569/photo/4",
+              "media_key": "3_2125958929934860288",
+              "start": 125,
+              "url": "https://t.co/LVBdHeOaS4"
+            },
+            {
+              "display_url": "x.com/whyyoutouzhele…",
+              "end": 172,
+              "expanded_url": "https://twitter.com/whyyoutouzhele/status/2102291814870921444",
+              "start": 149,
+              "url": "https://t.co/p5zjKCq9jz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126184240878649569",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2125958906258104320"
+          },
+          {
+            "media_key": "3_2125958929804840960"
+          },
+          {
+            "media_key": "3_2125958929846800384"
+          },
+          {
+            "media_key": "3_2125958929934860288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 49,
+          "impression_count": 56069,
+          "like_count": 203,
+          "quote_count": 3,
+          "reply_count": 47,
+          "retweet_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102291814870921444",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "11月26日，一位消防员感慨：如今社会太过冷漠，自己的父亲骑车摔倒，整整一个半小时还是下班高峰期，无一人伸手施救。\n评论区有网友贴出一张“老人摔倒扶还是不扶”的思维导图，图中多数分支最终都指向被讹钱或赔钱。还有网友讲述自己被讹或无人伸出援手的经历。 https://t.co/LVBdHeOaS4 https://t.co/p5zjKCq9jz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2126234754928537811",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 595,
+          "following_count": 581,
+          "like_count": 29099,
+          "listed_count": 0,
+          "media_count": 1971,
+          "tweet_count": 6391
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-13T12:54:20.000Z",
+        "description": "投稿私信\n或：https://t.co/318DKi0R0h\n邮箱投稿： lilaoshitougao@gmail.com \n你看那通天的巨塔，每时每刻都有人往下跳。我小时候不懂，以为那是雪花",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "telegram.me/chinese_dissid…",
+                "end": 30,
+                "expanded_url": "http://telegram.me/chinese_dissidents_manager_bot",
+                "start": 7,
+                "url": "https://t.co/318DKi0R0h"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/lilaoshibushin…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/lilaoshibushinilaoshi",
+                "start": 0,
+                "url": "https://t.co/ipj3YpuAQW"
+              }
+            ]
+          }
+        },
+        "id": "1260553941714186241",
+        "is_identity_verified": false,
+        "location": "偷乐星球",
+        "most_recent_tweet_id": "2126234572673212804",
+        "name": "李老师不是你老师",
+        "pinned_tweet_id": "2125926580216033348",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1260553941714186241/1650306568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004720683905904640/8ZEZs67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2278470,
+          "following_count": 1086,
+          "like_count": 10846,
+          "listed_count": 8986,
+          "media_count": 57608,
+          "tweet_count": 65081
+        },
+        "url": "https://t.co/ipj3YpuAQW",
+        "username": "whyyoutouzhele",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

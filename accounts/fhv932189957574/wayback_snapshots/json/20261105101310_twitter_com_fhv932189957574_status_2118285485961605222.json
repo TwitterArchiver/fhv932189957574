@@ -1,0 +1,406 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "conversation_id": "2118176482279248339",
+    "created_at": "2026-11-05T10:13:10.000Z",
+    "display_text_range": [
+      14,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T11:13:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118285485961605222"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2056903920107298816",
+          "start": 0,
+          "username": "senren_anime"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118285485961605222",
+    "in_reply_to_user_id": "2056903920107298816",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118176482279248339",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@senren_anime 我去"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 847,
+        "media_key": "3_2118163196452495360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWU6NGTbYAAkFKe.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "conversation_id": "2118176482279248339",
+        "created_at": "2026-11-05T10:13:10.000Z",
+        "display_text_range": [
+          14,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T11:13:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118285485961605222"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2056903920107298816",
+              "start": 0,
+              "username": "senren_anime"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118285485961605222",
+        "in_reply_to_user_id": "2056903920107298816",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118176482279248339",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@senren_anime 我去"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118163196452495360"
+          ]
+        },
+        "author_id": "2056903920107298816",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1299365067415154689",
+              "name": "Animation news"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2118176482279248339",
+        "created_at": "2026-11-05T03:00:01.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T04:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118176482279248339"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 127,
+              "start": 119,
+              "tag": "アニメ千恋万花"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Vf23wp41ZY",
+              "end": 151,
+              "expanded_url": "https://x.com/senren_anime/status/2118176482279248339/photo/1",
+              "media_key": "3_2118163196452495360",
+              "start": 128,
+              "url": "https://t.co/Vf23wp41ZY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118176482279248339",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2118163196452495360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2134,
+          "impression_count": 630274,
+          "like_count": 20701,
+          "quote_count": 808,
+          "reply_count": 99,
+          "retweet_count": 6990
+        },
+        "reply_settings": "everyone",
+        "text": "／\n🎉『千恋＊万花』アニメ化決定🎉\n＼\n\n全世界累計販売本数100万本突破！\nゆずソフトの人気ゲームがアニメに✨\n\n原作原画・こぶいち先生のお祝いイラストを公開🌸\n\n公式Xも開設！\n続報をお楽しみに🌟\n\n「乙女の恋はしのぶれど――。」\n\n#アニメ千恋万花 https://t.co/Vf23wp41ZY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2118285485961605222",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 600,
+          "following_count": 577,
+          "like_count": 27581,
+          "listed_count": 0,
+          "media_count": 1876,
+          "tweet_count": 6017
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-20T01:06:02.000Z",
+        "description": "呪いの刀が、運命の恋を引き寄せる——和風恋愛譚、開幕！ #ゆずソフト より好評発売中 『千恋＊万花』TVアニメ化決定!!推奨タグ▷ #アニメ千恋万花",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 34,
+                "start": 28,
+                "tag": "ゆずソフト"
+              },
+              {
+                "end": 74,
+                "start": 66,
+                "tag": "アニメ千恋万花"
+              }
+            ]
+          }
+        },
+        "id": "2056903920107298816",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118176979715600507",
+        "name": "TVアニメ『千恋＊万花』公式",
+        "pinned_tweet_id": "2118176482279248339",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2056903920107298816/1793844512",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118163564167127040/Clm2p1zA_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14084,
+          "following_count": 10,
+          "like_count": 18,
+          "listed_count": 30,
+          "media_count": 3,
+          "tweet_count": 3
+        },
+        "url": "",
+        "username": "senren_anime",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

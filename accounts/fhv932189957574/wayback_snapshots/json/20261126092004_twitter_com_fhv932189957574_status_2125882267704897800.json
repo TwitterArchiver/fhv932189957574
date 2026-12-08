@@ -1,0 +1,353 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "French Toast",
+          "id": "825061129269366784",
+          "name": "French Toast"
+        }
+      }
+    ],
+    "conversation_id": "2125882267704897800",
+    "created_at": "2026-11-26T09:20:04.000Z",
+    "display_text_range": [
+      0,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T10:20:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125882267704897800"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/saweeeties/sta…",
+          "end": 46,
+          "expanded_url": "https://twitter.com/saweeeties/status/2125649487368495426",
+          "start": 23,
+          "url": "https://t.co/UhsulATTmH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125882267704897800",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125649487368495426",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "在我没有刷推特之前我以为推特其实差不多就这样 https://t.co/UhsulATTmH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1167,
+        "media_key": "3_2125649477755117568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX_S8BaWoAAE-zg.jpg",
+        "width": 1179
+      },
+      {
+        "height": 1170,
+        "media_key": "3_2125649477742555136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX_S8BXW8AAg0Gj.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "French Toast",
+              "id": "825061129269366784",
+              "name": "French Toast"
+            }
+          }
+        ],
+        "conversation_id": "2125882267704897800",
+        "created_at": "2026-11-26T09:20:04.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T10:20:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125882267704897800"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/saweeeties/sta…",
+              "end": 46,
+              "expanded_url": "https://twitter.com/saweeeties/status/2125649487368495426",
+              "start": 23,
+              "url": "https://t.co/UhsulATTmH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125882267704897800",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125649487368495426",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "在我没有刷推特之前我以为推特其实差不多就这样 https://t.co/UhsulATTmH"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125649477755117568",
+            "3_2125649477742555136"
+          ]
+        },
+        "author_id": "1272511421499277313",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "French Toast",
+              "id": "825061129269366784",
+              "name": "French Toast"
+            }
+          }
+        ],
+        "conversation_id": "2125649487368495426",
+        "created_at": "2026-11-25T17:55:05.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T18:55:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125649487368495426"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8qrmM7sho7",
+              "end": 72,
+              "expanded_url": "https://x.com/saweeeties/status/2125649487368495426/photo/1",
+              "media_key": "3_2125649477755117568",
+              "start": 49,
+              "url": "https://t.co/8qrmM7sho7"
+            },
+            {
+              "display_url": "pic.x.com/8qrmM7sho7",
+              "end": 72,
+              "expanded_url": "https://x.com/saweeeties/status/2125649487368495426/photo/2",
+              "media_key": "3_2125649477742555136",
+              "start": 49,
+              "url": "https://t.co/8qrmM7sho7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125649487368495426",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2125649477755117568"
+          },
+          {
+            "media_key": "3_2125649477742555136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 833,
+          "impression_count": 124740,
+          "like_count": 8065,
+          "quote_count": 78,
+          "reply_count": 55,
+          "retweet_count": 774
+        },
+        "reply_settings": "everyone",
+        "text": "blueberry earl grey french toast with lemon zest https://t.co/8qrmM7sho7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2125882267704897800",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 594,
+          "following_count": 580,
+          "like_count": 29044,
+          "listed_count": 0,
+          "media_count": 1971,
+          "tweet_count": 6376
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-06-15T12:49:07.000Z",
+        "description": "🌸🧁 recipes & more ↴",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/saweeeties?igs…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/saweeeties?igsh=d3l5cG9oemxscm94&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/kr3pFzmQuA"
+              }
+            ]
+          }
+        },
+        "id": "1272511421499277313",
+        "is_identity_verified": false,
+        "location": "khobar/london ",
+        "most_recent_tweet_id": "2125660263101943989",
+        "name": "saweeeties",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1272511421499277313/1793363545",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1942542345708208128/ZNt5DlVi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19329,
+          "following_count": 48,
+          "like_count": 89384,
+          "listed_count": 63,
+          "media_count": 515,
+          "tweet_count": 1810
+        },
+        "url": "https://t.co/kr3pFzmQuA",
+        "username": "saweeeties",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

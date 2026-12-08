@@ -1,0 +1,404 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112550313861545985",
+        "3_2112550313869860864",
+        "3_2112550313874128896"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2112192859587670362",
+    "created_at": "2026-10-20T14:23:40.000Z",
+    "display_text_range": [
+      10,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T15:23:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112550322619228277"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1201433122090311685",
+          "start": 0,
+          "username": "linguanus"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/i1291mPZ6Q",
+          "end": 34,
+          "expanded_url": "https://x.com/fhv932189957574/status/2112550322619228277/photo/1",
+          "media_key": "3_2112550313861545985",
+          "start": 11,
+          "url": "https://t.co/i1291mPZ6Q"
+        },
+        {
+          "display_url": "pic.x.com/i1291mPZ6Q",
+          "end": 34,
+          "expanded_url": "https://x.com/fhv932189957574/status/2112550322619228277/photo/1",
+          "media_key": "3_2112550313869860864",
+          "start": 11,
+          "url": "https://t.co/i1291mPZ6Q"
+        },
+        {
+          "display_url": "pic.x.com/i1291mPZ6Q",
+          "end": 34,
+          "expanded_url": "https://x.com/fhv932189957574/status/2112550322619228277/photo/1",
+          "media_key": "3_2112550313874128896",
+          "start": 11,
+          "url": "https://t.co/i1291mPZ6Q"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112550322619228277",
+    "in_reply_to_user_id": "1201433122090311685",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2112550313861545985"
+      },
+      {
+        "media_key": "3_2112550313869860864"
+      },
+      {
+        "media_key": "3_2112550313874128896"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112192859587670362",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@linguanus https://t.co/i1291mPZ6Q"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 573,
+        "media_key": "3_2112550313861545985",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFJUVPbgAE0R0X.jpg",
+        "width": 750
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2112550313869860864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFJUVRaYAAED4U.jpg",
+        "width": 1254
+      },
+      {
+        "height": 750,
+        "media_key": "3_2112550313874128896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFJUVSbgAA9lrq.jpg",
+        "width": 1334
+      },
+      {
+        "height": 960,
+        "media_key": "3_2112192850939277312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVAENQFa8AAD-L0.jpg",
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112550313861545985",
+            "3_2112550313869860864",
+            "3_2112550313874128896"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112192859587670362",
+        "created_at": "2026-10-20T14:23:40.000Z",
+        "display_text_range": [
+          10,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T15:23:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112550322619228277"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1201433122090311685",
+              "start": 0,
+              "username": "linguanus"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/i1291mPZ6Q",
+              "end": 34,
+              "expanded_url": "https://x.com/fhv932189957574/status/2112550322619228277/photo/1",
+              "media_key": "3_2112550313861545985",
+              "start": 11,
+              "url": "https://t.co/i1291mPZ6Q"
+            },
+            {
+              "display_url": "pic.x.com/i1291mPZ6Q",
+              "end": 34,
+              "expanded_url": "https://x.com/fhv932189957574/status/2112550322619228277/photo/1",
+              "media_key": "3_2112550313869860864",
+              "start": 11,
+              "url": "https://t.co/i1291mPZ6Q"
+            },
+            {
+              "display_url": "pic.x.com/i1291mPZ6Q",
+              "end": 34,
+              "expanded_url": "https://x.com/fhv932189957574/status/2112550322619228277/photo/1",
+              "media_key": "3_2112550313874128896",
+              "start": 11,
+              "url": "https://t.co/i1291mPZ6Q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112550322619228277",
+        "in_reply_to_user_id": "1201433122090311685",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2112550313861545985"
+          },
+          {
+            "media_key": "3_2112550313869860864"
+          },
+          {
+            "media_key": "3_2112550313874128896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112192859587670362",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@linguanus https://t.co/i1291mPZ6Q"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112192850939277312"
+          ]
+        },
+        "author_id": "1201433122090311685",
+        "conversation_id": "2112192859587670362",
+        "created_at": "2026-10-19T14:43:15.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T15:43:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112192859587670362"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yfAH2aozPL",
+              "end": 49,
+              "expanded_url": "https://x.com/linguanus/status/2112192859587670362/photo/1",
+              "media_key": "3_2112192850939277312",
+              "start": 26,
+              "url": "https://t.co/yfAH2aozPL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112192859587670362",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112192850939277312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 62,
+          "impression_count": 27870,
+          "like_count": 772,
+          "quote_count": 1,
+          "reply_count": 34,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "并没有任何想说的话，只是传播互联网谜因，请留言（） https://t.co/yfAH2aozPL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2112550322619228277",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 600,
+          "following_count": 566,
+          "like_count": 26040,
+          "listed_count": 1,
+          "media_count": 1737,
+          "tweet_count": 5636
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-12-02T09:29:23.000Z",
+        "description": "临观之义，或与或求。\nThe essence of Lin (Approach) and Guan (Contemplation) lies in either bestowing or seeking.",
+        "id": "1201433122090311685",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112550206537703608",
+        "name": "Linguan",
+        "pinned_tweet_id": "2111532577278607523",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1201433122090311685/1789718226",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023230006617608192/1CEPMMMV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6448,
+          "following_count": 5138,
+          "like_count": 21424,
+          "listed_count": 3,
+          "media_count": 738,
+          "tweet_count": 6393
+        },
+        "url": "",
+        "username": "linguanus",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

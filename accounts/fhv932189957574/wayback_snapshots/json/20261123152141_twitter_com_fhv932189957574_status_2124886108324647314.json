@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "conversation_id": "2124608865555902853",
+    "created_at": "2026-11-23T15:21:41.000Z",
+    "display_text_range": [
+      16,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T16:21:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124886108324647314"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1260553941714186241",
+          "start": 0,
+          "username": "whyyoutouzhele"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124886108324647314",
+    "in_reply_to_user_id": "1260553941714186241",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124608865555902853",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@whyyoutouzhele 我真的怕了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2862,
+        "media_key": "3_2124137509848494081",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpzz6CaMAEN0QA.jpg",
+        "width": 1250
+      },
+      {
+        "height": 4056,
+        "media_key": "3_2124137590379143170",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpz4mCaYAIuCB0.jpg",
+        "width": 1250
+      },
+      {
+        "height": 2234,
+        "media_key": "3_2124137590366584832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpz4l_awAA00Gm.jpg",
+        "width": 786
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "conversation_id": "2124608865555902853",
+        "created_at": "2026-11-23T15:21:41.000Z",
+        "display_text_range": [
+          16,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T16:21:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124886108324647314"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1260553941714186241",
+              "start": 0,
+              "username": "whyyoutouzhele"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124886108324647314",
+        "in_reply_to_user_id": "1260553941714186241",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124608865555902853",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@whyyoutouzhele 我真的怕了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124137509848494081",
+            "3_2124137590379143170",
+            "3_2124137590366584832"
+          ]
+        },
+        "author_id": "1260553941714186241",
+        "conversation_id": "2124608865555902853",
+        "created_at": "2026-11-22T21:00:01.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T22:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124608865555902853"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YR7u6xNsDS",
+              "end": 84,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2124608865555902853/photo/1",
+              "media_key": "3_2124137509848494081",
+              "start": 61,
+              "url": "https://t.co/YR7u6xNsDS"
+            },
+            {
+              "display_url": "pic.x.com/YR7u6xNsDS",
+              "end": 84,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2124608865555902853/photo/2",
+              "media_key": "3_2124137590379143170",
+              "start": 61,
+              "url": "https://t.co/YR7u6xNsDS"
+            },
+            {
+              "display_url": "pic.x.com/YR7u6xNsDS",
+              "end": 84,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2124608865555902853/photo/3",
+              "media_key": "3_2124137590366584832",
+              "start": 61,
+              "url": "https://t.co/YR7u6xNsDS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124608865555902853",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124137509848494081"
+          },
+          {
+            "media_key": "3_2124137590379143170"
+          },
+          {
+            "media_key": "3_2124137590366584832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "近日，一则名为《请选择你的考研对手》帖子引发热议。\n\n有学生在学校厕所摆上桌椅学习；有学生在楼梯间的夹层、铺上被褥过夜。\n\n一名网友分享，曾有人在图书馆闭馆时，故意把一只金镯子留在桌上，并写下纸条：“这镯子是真金，若早上有人看见即可拿走，我不会有任何怨言，也不会上报，因为是我不够努力。”\n\n有网友表示，学校自习室早上6点才开门，自己已经连续半个月翻窗进去学习。\n\n另一名网友晒出照片称，自己在备考最后两个月独自睡在教室里。\n\n还有网友表示，自己曾在图书馆看到一名穿着高中校服备考的人。\n\n2027年全国硕士研究生招生考试报名人数为347万人，初试将于2026年12月19日至20日举行。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 215,
+          "impression_count": 208344,
+          "like_count": 701,
+          "quote_count": 12,
+          "reply_count": 87,
+          "retweet_count": 42
+        },
+        "reply_settings": "everyone",
+        "text": "近日，一则名为《请选择你的考研对手》帖子引发热议。\n\n有学生在学校厕所摆上桌椅学习；有学生在楼梯间的夹层、铺上被褥过夜。 https://t.co/YR7u6xNsDS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2124886108324647314",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 599,
+          "following_count": 581,
+          "like_count": 28837,
+          "listed_count": 0,
+          "media_count": 1960,
+          "tweet_count": 6312
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-13T12:54:20.000Z",
+        "description": "投稿私信\n或：https://t.co/318DKi0R0h\n邮箱投稿： lilaoshitougao@gmail.com \n你看那通天的巨塔，每时每刻都有人往下跳。我小时候不懂，以为那是雪花",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "telegram.me/chinese_dissid…",
+                "end": 30,
+                "expanded_url": "http://telegram.me/chinese_dissidents_manager_bot",
+                "start": 7,
+                "url": "https://t.co/318DKi0R0h"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/lilaoshibushin…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/lilaoshibushinilaoshi",
+                "start": 0,
+                "url": "https://t.co/ipj3YpuAQW"
+              }
+            ]
+          }
+        },
+        "id": "1260553941714186241",
+        "is_identity_verified": false,
+        "location": "偷乐星球",
+        "most_recent_tweet_id": "2124885684498403668",
+        "name": "李老师不是你老师",
+        "pinned_tweet_id": "2118923070316687423",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1260553941714186241/1650306568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004720683905904640/8ZEZs67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2282751,
+          "following_count": 1082,
+          "like_count": 10802,
+          "listed_count": 8977,
+          "media_count": 57399,
+          "tweet_count": 64856
+        },
+        "url": "https://t.co/ipj3YpuAQW",
+        "username": "whyyoutouzhele",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "conversation_id": "2117138385168900320",
+    "created_at": "2026-11-03T18:04:35.000Z",
+    "display_text_range": [
+      10,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T19:04:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117679348174266626"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1353281096025300992",
+          "start": 0,
+          "username": "ichardrv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117679348174266626",
+    "in_reply_to_user_id": "1353281096025300992",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117138385168900320",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ichardrv 上面的举例做自己想做的吧，注意力集中要找到自己的方法"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1332,
+        "media_key": "3_2117093165295616000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWFtBFnaQAAMZag.jpg",
+        "width": 1179
+      },
+      {
+        "height": 1549,
+        "media_key": "3_2117093165274693632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWFtBFibAAAN7dd.jpg",
+        "width": 1179
+      },
+      {
+        "height": 1153,
+        "media_key": "3_2117093165329158144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWFtBFvaEAAe9i9.jpg",
+        "width": 1179
+      },
+      {
+        "height": 1165,
+        "media_key": "3_2117093165295689728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWFtBFnbYAALl_O.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "conversation_id": "2117138385168900320",
+        "created_at": "2026-11-03T18:04:35.000Z",
+        "display_text_range": [
+          10,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T19:04:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117679348174266626"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1353281096025300992",
+              "start": 0,
+              "username": "ichardrv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117679348174266626",
+        "in_reply_to_user_id": "1353281096025300992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117138385168900320",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ichardrv 上面的举例做自己想做的吧，注意力集中要找到自己的方法"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117093165295616000",
+            "3_2117093165274693632",
+            "3_2117093165329158144",
+            "3_2117093165295689728"
+          ]
+        },
+        "author_id": "1353281096025300992",
+        "conversation_id": "2117138385168900320",
+        "created_at": "2026-11-02T06:15:00.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T07:15:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117138385168900320"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2kQMQ7Mv1D",
+              "end": 40,
+              "expanded_url": "https://x.com/ichardrv/status/2117138385168900320/photo/1",
+              "media_key": "3_2117093165295616000",
+              "start": 17,
+              "url": "https://t.co/2kQMQ7Mv1D"
+            },
+            {
+              "display_url": "pic.x.com/2kQMQ7Mv1D",
+              "end": 40,
+              "expanded_url": "https://x.com/ichardrv/status/2117138385168900320/photo/1",
+              "media_key": "3_2117093165274693632",
+              "start": 17,
+              "url": "https://t.co/2kQMQ7Mv1D"
+            },
+            {
+              "display_url": "pic.x.com/2kQMQ7Mv1D",
+              "end": 40,
+              "expanded_url": "https://x.com/ichardrv/status/2117138385168900320/photo/1",
+              "media_key": "3_2117093165329158144",
+              "start": 17,
+              "url": "https://t.co/2kQMQ7Mv1D"
+            },
+            {
+              "display_url": "pic.x.com/2kQMQ7Mv1D",
+              "end": 40,
+              "expanded_url": "https://x.com/ichardrv/status/2117138385168900320/photo/1",
+              "media_key": "3_2117093165295689728",
+              "start": 17,
+              "url": "https://t.co/2kQMQ7Mv1D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117138385168900320",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117093165295616000"
+          },
+          {
+            "media_key": "3_2117093165274693632"
+          },
+          {
+            "media_key": "3_2117093165329158144"
+          },
+          {
+            "media_key": "3_2117093165295689728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5317,
+          "impression_count": 462652,
+          "like_count": 9417,
+          "quote_count": 44,
+          "reply_count": 143,
+          "retweet_count": 1138
+        },
+        "reply_settings": "everyone",
+        "text": "疑似高智ADHD泄露天才生存经验 https://t.co/2kQMQ7Mv1D"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2117679348174266626",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 601,
+          "following_count": 577,
+          "like_count": 27447,
+          "listed_count": 0,
+          "media_count": 1857,
+          "tweet_count": 5979
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-01-24T09:59:01.000Z",
+        "description": "01 年啃老直至财富自由\n个人资产a6 抖音涨粉 12k 小红书粉丝1900\n分享AI  | 财富 | 饮食\n任何项目都能通过一个月做出点成绩\n家里有个厂，实体接班 ing",
+        "id": "1353281096025300992",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2117657808783004097",
+        "name": "飞鱼Fly",
+        "pinned_tweet_id": "2115245453713576354",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1353281096025300992/1785992328",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081210740854169600/R42bb30K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8287,
+          "following_count": 1167,
+          "like_count": 20130,
+          "listed_count": 38,
+          "media_count": 336,
+          "tweet_count": 3889
+        },
+        "url": "",
+        "username": "ichardrv",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

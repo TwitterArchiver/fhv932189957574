@@ -1,0 +1,350 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2116347596726001664"
+      ],
+      "media_source_tweet_id": [
+        "2116347653793742862"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "conversation_id": "2116398243903086863",
+    "created_at": "2026-10-31T05:13:56.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T06:13:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116398243903086863"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2095672813944492032",
+          "start": 3,
+          "username": "naipowapepe"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pdb4VImeZp",
+          "end": 65,
+          "expanded_url": "https://x.com/naipowapepe/status/2116347653793742862/video/1",
+          "media_key": "13_2116347596726001664",
+          "start": 42,
+          "url": "https://t.co/pdb4VImeZp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116398243903086863",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2116347596726001664"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116347653793742862",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @naipowapepe: 台湾大学\n\n是不是有点太虔诚了\n\n这里简直是奶国 https://t.co/pdb4VImeZp"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 33738,
+        "height": 1920,
+        "media_key": "13_2116347596726001664",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116347596726001664/img/ogv9ewS0_6UAtxZr.jpg",
+        "public_metrics": {
+          "view_count": 3494
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116347596726001664/vid/avc1/480x852/ZjfH3e_N-poX1lxZ.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116347596726001664/vid/avc1/320x568/nWOGg4CrqIXJydXC.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116347596726001664/vid/avc1/720x1280/4Mg_H8PHplAwnsKM.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116347596726001664/pl/Us8JvZTi3ufjAKTj.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116347596726001664/vid/avc1/1080x1920/r9Fc2xItGX0-Jn8T.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116347596726001664"
+          ],
+          "media_source_tweet_id": [
+            "2116347653793742862"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "conversation_id": "2116398243903086863",
+        "created_at": "2026-10-31T05:13:56.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T06:13:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116398243903086863"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2095672813944492032",
+              "start": 3,
+              "username": "naipowapepe"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pdb4VImeZp",
+              "end": 65,
+              "expanded_url": "https://x.com/naipowapepe/status/2116347653793742862/video/1",
+              "media_key": "13_2116347596726001664",
+              "start": 42,
+              "url": "https://t.co/pdb4VImeZp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116398243903086863",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2116347596726001664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116347653793742862",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @naipowapepe: 台湾大学\n\n是不是有点太虔诚了\n\n这里简直是奶国 https://t.co/pdb4VImeZp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116347596726001664"
+          ]
+        },
+        "author_id": "2095672813944492032",
+        "conversation_id": "2116347653793742862",
+        "created_at": "2026-10-31T01:52:55.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T02:52:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116347653793742862"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pdb4VImeZp",
+              "end": 48,
+              "expanded_url": "https://x.com/naipowapepe/status/2116347653793742862/video/1",
+              "media_key": "13_2116347596726001664",
+              "start": 25,
+              "url": "https://t.co/pdb4VImeZp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116347653793742862",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2116347596726001664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 6409,
+          "like_count": 90,
+          "quote_count": 2,
+          "reply_count": 22,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "台湾大学\n\n是不是有点太虔诚了\n\n这里简直是奶国 https://t.co/pdb4VImeZp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2116398243903086863",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 601,
+          "following_count": 574,
+          "like_count": 27020,
+          "listed_count": 0,
+          "media_count": 1825,
+          "tweet_count": 5889
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-04T00:39:32.000Z",
+        "description": "生母弃我，胞兄厌我，世人笑我，似龙非龙，似蛙非蛙，消我泱泱三千恨\n\nhttps://t.co/fLfityd104",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "milkyfrog.com",
+                "end": 57,
+                "expanded_url": "http://milkyfrog.com",
+                "start": 34,
+                "url": "https://t.co/fLfityd104"
+              }
+            ]
+          }
+        },
+        "id": "2095672813944492032",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116398104467706089",
+        "name": "奶破蛙",
+        "pinned_tweet_id": "2115987431053001176",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2095672813944492032/1788482464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095673192862109696/4Hq3_INc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 851,
+          "following_count": 172,
+          "like_count": 3279,
+          "listed_count": 0,
+          "media_count": 1609,
+          "tweet_count": 2487
+        },
+        "url": "",
+        "username": "naipowapepe",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

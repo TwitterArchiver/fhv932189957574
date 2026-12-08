@@ -1,0 +1,406 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "conversation_id": "2126471748560523739",
+    "created_at": "2026-11-28T10:32:49.000Z",
+    "display_text_range": [
+      16,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T11:32:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126625351053054316"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1941052417342328832",
+          "start": 0,
+          "username": "dameizhongguo3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126625351053054316",
+    "in_reply_to_user_id": "1941052417342328832",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126471748560523739",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dameizhongguo3 不是大绷住吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1374,
+        "media_key": "3_2126471680638017536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYK-uh1bYAAQlGn.jpg",
+        "width": 1264
+      },
+      {
+        "height": 1374,
+        "media_key": "3_2126471689760624640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYK-vD0bUAA5oz_.jpg",
+        "width": 1264
+      },
+      {
+        "height": 1374,
+        "media_key": "3_2126471697276743680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYK-vf0aMAAqeM0.jpg",
+        "width": 1264
+      },
+      {
+        "height": 1374,
+        "media_key": "3_2126471706114240512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYK-wAvbsAAEg77.jpg",
+        "width": 1264
+      },
+      {
+        "height": 1374,
+        "media_key": "3_2126471714536341504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYK-wgHawAAYWTp.jpg",
+        "width": 1264
+      },
+      {
+        "height": 1361,
+        "media_key": "3_2126471725823176704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYK-xKKaMAAeafI.jpg",
+        "width": 780
+      },
+      {
+        "height": 1374,
+        "media_key": "3_2126471733536493568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYK-xm5aEAAiFgJ.jpg",
+        "width": 1264
+      },
+      {
+        "height": 1374,
+        "media_key": "3_2126471741396619264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYK-yELaEAAg_yK.jpg",
+        "width": 1264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "conversation_id": "2126471748560523739",
+        "created_at": "2026-11-28T10:32:49.000Z",
+        "display_text_range": [
+          16,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T11:32:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126625351053054316"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1941052417342328832",
+              "start": 0,
+              "username": "dameizhongguo3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126625351053054316",
+        "in_reply_to_user_id": "1941052417342328832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126471748560523739",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dameizhongguo3 不是大绷住吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126471680638017536",
+            "3_2126471689760624640",
+            "3_2126471697276743680",
+            "3_2126471706114240512",
+            "3_2126471714536341504",
+            "3_2126471725823176704",
+            "3_2126471733536493568",
+            "3_2126471741396619264"
+          ]
+        },
+        "author_id": "1941052417342328832",
+        "conversation_id": "2126471748560523739",
+        "created_at": "2026-11-28T00:22:27.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T01:22:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126471748560523739"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3ihFiIfwkd",
+              "end": 51,
+              "expanded_url": "https://x.com/dameizhongguo3/status/2126471748560523739/photo/1",
+              "media_key": "3_2126471680638017536",
+              "start": 28,
+              "url": "https://t.co/3ihFiIfwkd"
+            },
+            {
+              "display_url": "pic.x.com/3ihFiIfwkd",
+              "end": 51,
+              "expanded_url": "https://x.com/dameizhongguo3/status/2126471748560523739/photo/2",
+              "media_key": "3_2126471689760624640",
+              "start": 28,
+              "url": "https://t.co/3ihFiIfwkd"
+            },
+            {
+              "display_url": "pic.x.com/3ihFiIfwkd",
+              "end": 51,
+              "expanded_url": "https://x.com/dameizhongguo3/status/2126471748560523739/photo/3",
+              "media_key": "3_2126471697276743680",
+              "start": 28,
+              "url": "https://t.co/3ihFiIfwkd"
+            },
+            {
+              "display_url": "pic.x.com/3ihFiIfwkd",
+              "end": 51,
+              "expanded_url": "https://x.com/dameizhongguo3/status/2126471748560523739/photo/4",
+              "media_key": "3_2126471706114240512",
+              "start": 28,
+              "url": "https://t.co/3ihFiIfwkd"
+            },
+            {
+              "display_url": "pic.x.com/3ihFiIfwkd",
+              "end": 51,
+              "expanded_url": "https://x.com/dameizhongguo3/status/2126471748560523739/photo/5",
+              "media_key": "3_2126471714536341504",
+              "start": 28,
+              "url": "https://t.co/3ihFiIfwkd"
+            },
+            {
+              "display_url": "pic.x.com/3ihFiIfwkd",
+              "end": 51,
+              "expanded_url": "https://x.com/dameizhongguo3/status/2126471748560523739/photo/6",
+              "media_key": "3_2126471725823176704",
+              "start": 28,
+              "url": "https://t.co/3ihFiIfwkd"
+            },
+            {
+              "display_url": "pic.x.com/3ihFiIfwkd",
+              "end": 51,
+              "expanded_url": "https://x.com/dameizhongguo3/status/2126471748560523739/photo/7",
+              "media_key": "3_2126471733536493568",
+              "start": 28,
+              "url": "https://t.co/3ihFiIfwkd"
+            },
+            {
+              "display_url": "pic.x.com/3ihFiIfwkd",
+              "end": 51,
+              "expanded_url": "https://x.com/dameizhongguo3/status/2126471748560523739/photo/8",
+              "media_key": "3_2126471741396619264",
+              "start": 28,
+              "url": "https://t.co/3ihFiIfwkd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126471748560523739",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126471680638017536"
+          },
+          {
+            "media_key": "3_2126471689760624640"
+          },
+          {
+            "media_key": "3_2126471697276743680"
+          },
+          {
+            "media_key": "3_2126471706114240512"
+          },
+          {
+            "media_key": "3_2126471714536341504"
+          },
+          {
+            "media_key": "3_2126471725823176704"
+          },
+          {
+            "media_key": "3_2126471733536493568"
+          },
+          {
+            "media_key": "3_2126471741396619264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 127,
+          "impression_count": 81895,
+          "like_count": 386,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 21
+        },
+        "reply_settings": "everyone",
+        "text": "卧槽！！！我将严肃进入大从容时代！！！真的很有用！！！ https://t.co/3ihFiIfwkd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2126625351053054316",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 595,
+          "following_count": 580,
+          "like_count": 29193,
+          "listed_count": 0,
+          "media_count": 1995,
+          "tweet_count": 6451
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-04T08:32:30.000Z",
+        "description": "分享搞笑，让你开心一笑；分享感悟，让你醍醐灌顶。",
+        "id": "1941052417342328832",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126623017685979244",
+        "name": "千百度",
+        "pinned_tweet_id": "2126492871054487951",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1941052585709838337/QIb_NCMG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32068,
+          "following_count": 3352,
+          "like_count": 19312,
+          "listed_count": 60,
+          "media_count": 2216,
+          "tweet_count": 17022
+        },
+        "url": "",
+        "username": "dameizhongguo3",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

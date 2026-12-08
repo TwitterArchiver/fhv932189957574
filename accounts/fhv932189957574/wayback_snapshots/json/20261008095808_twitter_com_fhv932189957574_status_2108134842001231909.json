@@ -1,0 +1,388 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2108134826964549632",
+        "3_2108134826939478016"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "conversation_id": "2108050138505924828",
+    "created_at": "2026-10-08T09:58:08.000Z",
+    "display_text_range": [
+      11,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T10:58:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108134842001231909"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1930508629997948928",
+          "start": 0,
+          "username": "Dark_Accel"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/gRqGCl7bwz",
+          "end": 35,
+          "expanded_url": "https://x.com/fhv932189957574/status/2108134842001231909/photo/1",
+          "media_key": "16_2108134826964549632",
+          "start": 12,
+          "url": "https://t.co/gRqGCl7bwz"
+        },
+        {
+          "display_url": "pic.x.com/gRqGCl7bwz",
+          "end": 35,
+          "expanded_url": "https://x.com/fhv932189957574/status/2108134842001231909/photo/1",
+          "media_key": "3_2108134826939478016",
+          "start": 12,
+          "url": "https://t.co/gRqGCl7bwz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108134842001231909",
+    "in_reply_to_user_id": "1930508629997948928",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "16_2108134826964549632"
+      },
+      {
+        "media_key": "3_2108134826939478016"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108050138505924828",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Dark_Accel https://t.co/gRqGCl7bwz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 300,
+        "media_key": "16_2108134826964549632",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HUGZdKvaAAAYMkH.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HUGZdKvaAAAYMkH.mp4"
+          }
+        ],
+        "width": 300
+      },
+      {
+        "height": 208,
+        "media_key": "3_2108134826939478016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUGZdKpbcAAquTi.jpg",
+        "width": 240
+      },
+      {
+        "duration_ms": 172498,
+        "height": 1280,
+        "media_key": "13_2108050092993441792",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108050092993441792/img/5C0YNRkKu74w2UoA.jpg",
+        "public_metrics": {
+          "view_count": 64072
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108050092993441792/vid/avc1/320x568/SxNEgyxEAyZyJc-p.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108050092993441792/vid/avc1/480x852/JkoX_j3RsCIECqqZ.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108050092993441792/vid/avc1/720x1280/_xY1_R6yK1-kKUDK.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108050092993441792/pl/1YJL7ziqHj5V32tt.m3u8?tag=14"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2108134826964549632",
+            "3_2108134826939478016"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "conversation_id": "2108050138505924828",
+        "created_at": "2026-10-08T09:58:08.000Z",
+        "display_text_range": [
+          11,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T10:58:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108134842001231909"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1930508629997948928",
+              "start": 0,
+              "username": "Dark_Accel"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gRqGCl7bwz",
+              "end": 35,
+              "expanded_url": "https://x.com/fhv932189957574/status/2108134842001231909/photo/1",
+              "media_key": "16_2108134826964549632",
+              "start": 12,
+              "url": "https://t.co/gRqGCl7bwz"
+            },
+            {
+              "display_url": "pic.x.com/gRqGCl7bwz",
+              "end": 35,
+              "expanded_url": "https://x.com/fhv932189957574/status/2108134842001231909/photo/1",
+              "media_key": "3_2108134826939478016",
+              "start": 12,
+              "url": "https://t.co/gRqGCl7bwz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108134842001231909",
+        "in_reply_to_user_id": "1930508629997948928",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "16_2108134826964549632"
+          },
+          {
+            "media_key": "3_2108134826939478016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108050138505924828",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Dark_Accel https://t.co/gRqGCl7bwz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108050092993441792"
+          ]
+        },
+        "author_id": "1930508629997948928",
+        "conversation_id": "2108050138505924828",
+        "created_at": "2026-10-08T04:21:33.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T05:21:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108050138505924828"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mBkyXQjLup",
+              "end": 23,
+              "expanded_url": "https://x.com/Dark_Accel/status/2108050138505924828/video/1",
+              "media_key": "13_2108050092993441792",
+              "start": 0,
+              "url": "https://t.co/mBkyXQjLup"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108050138505924828",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2108050092993441792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 411,
+          "impression_count": 130911,
+          "like_count": 946,
+          "quote_count": 49,
+          "reply_count": 10,
+          "retweet_count": 169
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/mBkyXQjLup"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2108134842001231909",
+        "name": "f hv",
+        "pinned_tweet_id": "2103204064133874169",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 579,
+          "following_count": 535,
+          "like_count": 24322,
+          "listed_count": 1,
+          "media_count": 1642,
+          "tweet_count": 5341
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-05T06:15:04.000Z",
+        "description": "AI\n\nUse NovelAI \n\nhttps://t.co/RKef2Kk5dm",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/3439532",
+                "end": 41,
+                "expanded_url": "https://www.pixiv.net/users/3439532",
+                "start": 18,
+                "url": "https://t.co/RKef2Kk5dm"
+              }
+            ]
+          }
+        },
+        "id": "1930508629997948928",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108109376754225279",
+        "name": "DarkAccel",
+        "pinned_tweet_id": "2101326771102888412",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1930508629997948928/1787681241",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092312884009394176/20NWXQR1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8193,
+          "following_count": 0,
+          "like_count": 228,
+          "listed_count": 30,
+          "media_count": 2622,
+          "tweet_count": 2693
+        },
+        "url": "",
+        "username": "Dark_Accel",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

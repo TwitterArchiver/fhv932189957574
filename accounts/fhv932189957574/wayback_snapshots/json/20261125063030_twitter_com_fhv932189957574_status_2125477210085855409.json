@@ -1,0 +1,476 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "conversation_id": "2125477210085855409",
+    "created_at": "2026-11-25T06:30:30.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T07:30:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125477210085855409"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2119505413674594305",
+          "start": 3,
+          "username": "raildotgg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125477210085855409",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 299
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124826013850804673",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @raildotgg: The wait is almost over\n\nIntroducing Rail, the payment rail for your crypto\n\n☕ Spend crypto on everyday purchases\n💳 One card…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 30000,
+        "height": 1080,
+        "media_key": "13_2124825574275252224",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124825574275252224/img/zDd_u1mQ5Iq8opLJ.jpg",
+        "public_metrics": {
+          "view_count": 28162
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124825574275252224/vid/avc1/1920x1080/g8r1HVwrRagKt2Oh.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124825574275252224/vid/avc1/480x270/a84kq5RmQD6Fg_o1.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124825574275252224/vid/avc1/1280x720/gWQ9tIehoDr6pBC-.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124825574275252224/pl/tZMEtoTiHPVn1ZAi.m3u8"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124825574275252224/vid/avc1/640x360/Rtr7RVt6r0VRjXGj.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "conversation_id": "2125477210085855409",
+        "created_at": "2026-11-25T06:30:30.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T07:30:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125477210085855409"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2119505413674594305",
+              "start": 3,
+              "username": "raildotgg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125477210085855409",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 299
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124826013850804673",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @raildotgg: The wait is almost over\n\nIntroducing Rail, the payment rail for your crypto\n\n☕ Spend crypto on everyday purchases\n💳 One card…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124825574275252224"
+          ]
+        },
+        "author_id": "2119505413674594305",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1631721404969230349",
+              "name": "GooglePay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10041437724",
+              "name": "Apple - Apple Pay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1237094778463858688",
+              "name": "Fintech"
+            }
+          }
+        ],
+        "conversation_id": "2124826013850804673",
+        "created_at": "2026-11-23T11:22:53.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T12:22:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124826013850804673"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9AiP1V3QLE",
+              "end": 302,
+              "expanded_url": "https://x.com/raildotgg/status/2124826013850804673/video/1",
+              "media_key": "13_2124825574275252224",
+              "start": 279,
+              "url": "https://t.co/9AiP1V3QLE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124826013850804673",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2124825574275252224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "rail.gg",
+                "end": 576,
+                "expanded_url": "https://rail.gg",
+                "start": 553,
+                "url": "https://t.co/sMdcxqfrRH"
+              }
+            ]
+          },
+          "text": "The wait is almost over\n\nIntroducing Rail, the payment rail for your crypto\n\n☕ Spend crypto on everyday purchases\n💳 One card Every chain\n🌍 Spend across 180+ countries\n📱 Apple Pay & Google Pay\n💸 Earn up to 25% on cards + 0.25% on referral top-ups\n\nThe first 50 waitlist users to activate their card at launch will get $50 in Rail balance, while the top 5 waitlist referrers will each receive an additional $250\n\nThe Rail waitlist is officially OPEN. Join early, secure your place and start building your referral network before launch\n\nJoin the waitlist https://t.co/sMdcxqfrRH"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 599,
+          "impression_count": 203208,
+          "like_count": 916,
+          "quote_count": 29,
+          "reply_count": 454,
+          "retweet_count": 299
+        },
+        "reply_settings": "everyone",
+        "text": "The wait is almost over\n\nIntroducing Rail, the payment rail for your crypto\n\n☕ Spend crypto on everyday purchases\n💳 One card Every chain\n🌍 Spend across 180+ countries\n📱 Apple Pay &amp; Google Pay\n💸 Earn up to 25% on cards + 0.25% on referral top-ups\n\nThe first 50 waitlist users https://t.co/9AiP1V3QLE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2125477210085855409",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 599,
+          "following_count": 583,
+          "like_count": 28925,
+          "listed_count": 0,
+          "media_count": 1966,
+          "tweet_count": 6340
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-08T19:04:33.000Z",
+        "description": "The payment rail for your crypto. One card. Every chain. No limits. Spend with Apple Pay or Google Pay in 180+ countries",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "rail.gg",
+                "end": 23,
+                "expanded_url": "http://rail.gg",
+                "start": 0,
+                "url": "https://t.co/z2HvldLtki"
+              }
+            ]
+          }
+        },
+        "id": "2119505413674594305",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125411047700140276",
+        "name": "Rail",
+        "pinned_tweet_id": "2124826013850804673",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119505413674594305/1794165062",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119506507100286976/EkbL976r_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2448,
+          "following_count": 11,
+          "like_count": 21,
+          "listed_count": 5,
+          "media_count": 2,
+          "tweet_count": 21
+        },
+        "url": "https://t.co/z2HvldLtki",
+        "username": "raildotgg",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

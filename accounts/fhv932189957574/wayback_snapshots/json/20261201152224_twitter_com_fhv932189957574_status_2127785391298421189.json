@@ -1,0 +1,774 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1233113060732092416",
+          "name": "Arknights"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1233113060732092416",
+          "name": "Arknights"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491897789013393420",
+          "name": "Strategy games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491900085583577097",
+          "name": "Idol games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491900373098921986",
+          "name": "Gacha games"
+        }
+      }
+    ],
+    "conversation_id": "2127785391298421189",
+    "created_at": "2026-12-01T15:22:24.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T16:22:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127785391298421189"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1388859201737269256",
+          "start": 3,
+          "username": "4554ce9d8_H"
+        },
+        {
+          "end": 59,
+          "id": "1027065272371372033",
+          "start": 44,
+          "username": "ArknightsStaff"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127785391298421189",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 298
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127571635553411316",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @4554ce9d8_H: Without authorization from @ArknightsStaff / Hypergryph, Bilibili creator “Xing Luoluo_oi” fed the entire official Arknigh…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1560,
+        "media_key": "3_2127571579399983104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYanFEBaUAAyLKS.jpg",
+        "width": 1170
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127571579395792896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYanFEAaYAALgSx.jpg",
+        "width": 708
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127571579458752512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYanFEPbEAA9OCc.jpg",
+        "width": 928
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127571579395801088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYanFEAagAA-sIE.jpg",
+        "width": 808
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127571579412627456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYanFEEbQAAXop5.jpg",
+        "width": 928
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127571579399999488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYanFEBakAArDJJ.jpg",
+        "width": 704
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127571579441909760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYanFELaEAAuZlb.jpg",
+        "width": 928
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897789013393420",
+              "name": "Strategy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "2127785391298421189",
+        "created_at": "2026-12-01T15:22:24.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T16:22:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127785391298421189"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1388859201737269256",
+              "start": 3,
+              "username": "4554ce9d8_H"
+            },
+            {
+              "end": 59,
+              "id": "1027065272371372033",
+              "start": 44,
+              "username": "ArknightsStaff"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127785391298421189",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 298
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127571635553411316",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @4554ce9d8_H: Without authorization from @ArknightsStaff / Hypergryph, Bilibili creator “Xing Luoluo_oi” fed the entire official Arknigh…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127571579399983104",
+            "3_2127571579395792896",
+            "3_2127571579458752512",
+            "3_2127571579395801088",
+            "3_2127571579412627456",
+            "3_2127571579399999488",
+            "3_2127571579441909760"
+          ]
+        },
+        "author_id": "1388859201737269256",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897789013393420",
+              "name": "Strategy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "2127571635553411316",
+        "created_at": "2026-12-01T01:13:00.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T02:12:22.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127571473657454826",
+          "2127571635553411316"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 42,
+              "id": "1027065272371372033",
+              "start": 27,
+              "username": "ArknightsStaff"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cxyvoYNw2B",
+              "end": 302,
+              "expanded_url": "https://x.com/4554ce9d8_H/status/2127571635553411316/photo/1",
+              "media_key": "3_2127571579399983104",
+              "start": 279,
+              "url": "https://t.co/cxyvoYNw2B"
+            },
+            {
+              "display_url": "pic.x.com/cxyvoYNw2B",
+              "end": 302,
+              "expanded_url": "https://x.com/4554ce9d8_H/status/2127571635553411316/photo/2",
+              "media_key": "3_2127571579395792896",
+              "start": 279,
+              "url": "https://t.co/cxyvoYNw2B"
+            },
+            {
+              "display_url": "pic.x.com/cxyvoYNw2B",
+              "end": 302,
+              "expanded_url": "https://x.com/4554ce9d8_H/status/2127571635553411316/photo/3",
+              "media_key": "3_2127571579458752512",
+              "start": 279,
+              "url": "https://t.co/cxyvoYNw2B"
+            },
+            {
+              "display_url": "pic.x.com/cxyvoYNw2B",
+              "end": 302,
+              "expanded_url": "https://x.com/4554ce9d8_H/status/2127571635553411316/photo/4",
+              "media_key": "3_2127571579395801088",
+              "start": 279,
+              "url": "https://t.co/cxyvoYNw2B"
+            },
+            {
+              "display_url": "pic.x.com/cxyvoYNw2B",
+              "end": 302,
+              "expanded_url": "https://x.com/4554ce9d8_H/status/2127571635553411316/photo/5",
+              "media_key": "3_2127571579412627456",
+              "start": 279,
+              "url": "https://t.co/cxyvoYNw2B"
+            },
+            {
+              "display_url": "pic.x.com/cxyvoYNw2B",
+              "end": 302,
+              "expanded_url": "https://x.com/4554ce9d8_H/status/2127571635553411316/photo/6",
+              "media_key": "3_2127571579399999488",
+              "start": 279,
+              "url": "https://t.co/cxyvoYNw2B"
+            },
+            {
+              "display_url": "pic.x.com/cxyvoYNw2B",
+              "end": 302,
+              "expanded_url": "https://x.com/4554ce9d8_H/status/2127571635553411316/photo/7",
+              "media_key": "3_2127571579441909760",
+              "start": 279,
+              "url": "https://t.co/cxyvoYNw2B"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127571635553411316",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2127571579399983104"
+          },
+          {
+            "media_key": "3_2127571579395792896"
+          },
+          {
+            "media_key": "3_2127571579458752512"
+          },
+          {
+            "media_key": "3_2127571579395801088"
+          },
+          {
+            "media_key": "3_2127571579412627456"
+          },
+          {
+            "media_key": "3_2127571579399999488"
+          },
+          {
+            "media_key": "3_2127571579441909760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 578,
+                "start": 568,
+                "tag": "Arknights"
+              },
+              {
+                "end": 587,
+                "start": 579,
+                "tag": "Kaltsit"
+              },
+              {
+                "end": 595,
+                "start": 588,
+                "tag": "アークナイツ"
+              },
+              {
+                "end": 601,
+                "start": 596,
+                "tag": "NoAI"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 42,
+                "id": "1027065272371372033",
+                "start": 27,
+                "username": "ArknightsStaff"
+              }
+            ]
+          },
+          "text": "Without authorization from @ArknightsStaff / Hypergryph, Bilibili creator “Xing Luoluo_oi” fed the entire official Arknights EP 《Innocence》(Kal'tsit) into an AI generator frame by frame and used it to create an AI cover version of “One Last Kiss” as a confession video dedicated to “DeepSeek Girl.”\n\nMost importantly, this commercial EP features 100 artists who have created tribute illustrations for Kal'tsit free of charge. The AI video has already racked up 1.69 million views and topped the Bilibili charts. Please help spread the word and support these artists!\n\n#Arknights #Kaltsit #アークナイツ #NoAI"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 189,
+          "impression_count": 142116,
+          "like_count": 1363,
+          "quote_count": 110,
+          "reply_count": 31,
+          "retweet_count": 298
+        },
+        "reply_settings": "everyone",
+        "text": "Without authorization from @ArknightsStaff / Hypergryph, Bilibili creator “Xing Luoluo_oi” fed the entire official Arknights EP 《Innocence》(Kal'tsit) into an AI generator frame by frame and used it to create an AI cover version of “One Last Kiss” as a confession video dedicated https://t.co/cxyvoYNw2B"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2127785391298421189",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 596,
+          "following_count": 579,
+          "like_count": 29598,
+          "listed_count": 0,
+          "media_count": 2011,
+          "tweet_count": 6533
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-02T14:13:45.000Z",
+        "description": "20➕ =͟͟͞͞( 'ヮ' 三 'ヮ' =͟͟͞͞)\n\n我在用DeepL转译中文！",
+        "id": "1388859201737269256",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127671653002055839",
+        "name": "hamster",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1388859201737269256/1796121404",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1390588035872346116/BITsaMkh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23,
+          "following_count": 927,
+          "like_count": 10508,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 170
+        },
+        "url": "",
+        "username": "4554ce9d8_H",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1468823220585308161/gxOmjfeK_bigger.jpg",
+          "description": "株式会社Yostar",
+          "url": "https://twitter.com/Yostar_Japan",
+          "user_id": [
+            "1076019850495942656"
+          ]
+        },
+        "created_at": "2018-08-08T05:33:37.000Z",
+        "description": "YostarとHyperGryphが贈るスマートフォン向け新作ゲーム「#アークナイツ」の公式アカウントです。お問い合わせ⇛ https://t.co/wbdyNLoUaf\nTVアニメ アークナイツ【焔燼曙明/RISE FROM EMBER】 2025年7月4日(金) より放送開始",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 42,
+                "start": 35,
+                "tag": "アークナイツ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "arknights.jp/contact-1-hint",
+                "end": 85,
+                "expanded_url": "http://arknights.jp/contact-1-hint",
+                "start": 62,
+                "url": "https://t.co/wbdyNLoUaf"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "arknights.jp",
+                "end": 23,
+                "expanded_url": "https://www.arknights.jp/",
+                "start": 0,
+                "url": "https://t.co/KeFHMK3HsW"
+              }
+            ]
+          }
+        },
+        "id": "1027065272371372033",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127674396504715296",
+        "name": "アークナイツ公式",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1027065272371372033/1589305538",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1260264885771890689/2KcWaF8a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 795436,
+          "following_count": 16,
+          "like_count": 197,
+          "listed_count": 5088,
+          "media_count": 5684,
+          "tweet_count": 8258
+        },
+        "url": "https://t.co/KeFHMK3HsW",
+        "username": "ArknightsStaff",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

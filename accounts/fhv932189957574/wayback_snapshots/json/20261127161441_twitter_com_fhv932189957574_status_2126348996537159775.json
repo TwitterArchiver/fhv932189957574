@@ -1,0 +1,401 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126348983128010752",
+        "3_2126348983115370496"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "conversation_id": "2126323478559424900",
+    "created_at": "2026-11-27T16:14:41.000Z",
+    "display_text_range": [
+      9,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T17:14:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126348996537159775"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2060637804150104064",
+          "start": 0,
+          "username": "VeknQAQ"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/M2p6Cida8z",
+          "end": 36,
+          "expanded_url": "https://x.com/fhv932189957574/status/2126348996537159775/photo/1",
+          "media_key": "3_2126348983128010752",
+          "start": 13,
+          "url": "https://t.co/M2p6Cida8z"
+        },
+        {
+          "display_url": "pic.x.com/M2p6Cida8z",
+          "end": 36,
+          "expanded_url": "https://x.com/fhv932189957574/status/2126348996537159775/photo/2",
+          "media_key": "3_2126348983115370496",
+          "start": 13,
+          "url": "https://t.co/M2p6Cida8z"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126348996537159775",
+    "in_reply_to_user_id": "2060637804150104064",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126348983128010752"
+      },
+      {
+        "media_key": "3_2126348983115370496"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126323478559424900",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@VeknQAQ 事实上 https://t.co/M2p6Cida8z"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1888,
+        "media_key": "3_2126348983128010752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYJPIl_bsAA7eY2.jpg",
+        "width": 1170
+      },
+      {
+        "height": 710,
+        "media_key": "3_2126348983115370496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYJPIl8a0AA__JI.jpg",
+        "width": 1170
+      },
+      {
+        "height": 1134,
+        "media_key": "3_2126323440953253890",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYI351-a4AIVD7f.jpg",
+        "width": 969
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126348983128010752",
+            "3_2126348983115370496"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "conversation_id": "2126323478559424900",
+        "created_at": "2026-11-27T16:14:41.000Z",
+        "display_text_range": [
+          9,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T17:14:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126348996537159775"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2060637804150104064",
+              "start": 0,
+              "username": "VeknQAQ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/M2p6Cida8z",
+              "end": 36,
+              "expanded_url": "https://x.com/fhv932189957574/status/2126348996537159775/photo/1",
+              "media_key": "3_2126348983128010752",
+              "start": 13,
+              "url": "https://t.co/M2p6Cida8z"
+            },
+            {
+              "display_url": "pic.x.com/M2p6Cida8z",
+              "end": 36,
+              "expanded_url": "https://x.com/fhv932189957574/status/2126348996537159775/photo/2",
+              "media_key": "3_2126348983115370496",
+              "start": 13,
+              "url": "https://t.co/M2p6Cida8z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126348996537159775",
+        "in_reply_to_user_id": "2060637804150104064",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126348983128010752"
+          },
+          {
+            "media_key": "3_2126348983115370496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126323478559424900",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@VeknQAQ 事实上 https://t.co/M2p6Cida8z"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126323440953253890"
+          ]
+        },
+        "author_id": "2060637804150104064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2126323478559424900",
+        "created_at": "2026-11-27T14:33:17.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T15:33:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126323478559424900"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZuNrQ71M0u",
+              "end": 167,
+              "expanded_url": "https://x.com/VeknQAQ/status/2126323478559424900/photo/1",
+              "media_key": "3_2126323440953253890",
+              "start": 144,
+              "url": "https://t.co/ZuNrQ71M0u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126323478559424900",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126323440953253890"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 6018,
+          "like_count": 30,
+          "quote_count": 1,
+          "reply_count": 27,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "刷到 Google DeepMind 研究员这篇离职帖 真给我看乐了 😅\n\n嘴上喊的是防中国厂商蒸馏 实际落下来的目标却是「不管交没交钱都不让中国用户用」\n\n人家大厂真想搞数据有的是路子 哪靠一张个人信用卡过日子\n\n最后天天被封号 卡节点 交完钱提心吊胆的 还不是普通写代码的打工人?? https://t.co/ZuNrQ71M0u"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2126348996537159775",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 595,
+          "following_count": 580,
+          "like_count": 29109,
+          "listed_count": 0,
+          "media_count": 1987,
+          "tweet_count": 6418
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T08:22:36.000Z",
+        "description": "每天挑几条值得看的 AI 新消息，用最短的话说清发生了什么、影响在哪",
+        "id": "2060637804150104064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126346392797159830",
+        "name": "VkDream",
+        "pinned_tweet_id": "2118645422592028920",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060637804150104064/1788487603",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095695009643466753/y3kC69fA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6687,
+          "following_count": 5752,
+          "like_count": 38496,
+          "listed_count": 12,
+          "media_count": 777,
+          "tweet_count": 16961
+        },
+        "url": "",
+        "username": "VeknQAQ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

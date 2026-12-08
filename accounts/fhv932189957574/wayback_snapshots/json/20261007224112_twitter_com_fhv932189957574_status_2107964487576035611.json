@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107964478646267904"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "conversation_id": "2107818232962822401",
+    "created_at": "2026-10-07T22:41:12.000Z",
+    "display_text_range": [
+      12,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T23:41:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107964487576035611"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1342135083252105216",
+          "start": 0,
+          "username": "xixikawaii"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/S45bu8r6G0",
+          "end": 43,
+          "expanded_url": "https://x.com/fhv932189957574/status/2107964487576035611/photo/1",
+          "media_key": "3_2107964478646267904",
+          "start": 20,
+          "url": "https://t.co/S45bu8r6G0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107964487576035611",
+    "in_reply_to_user_id": "1342135083252105216",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107964478646267904"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107818232962822401",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xixikawaii 我现在特别通透 https://t.co/S45bu8r6G0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2370,
+        "media_key": "3_2107964478646267904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUD-hlzaMAAZN3G.jpg",
+        "width": 1169
+      },
+      {
+        "duration_ms": 35066,
+        "height": 1920,
+        "media_key": "13_2107750404104785920",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2107750404104785920/img/EUsG_qoQIj-jnuQ1.jpg",
+        "public_metrics": {
+          "view_count": 822
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107750404104785920/vid/avc1/480x852/py6aVoioaz9slb6_.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2107750404104785920/pl/Y1GMtjhQ08Le8tkR.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107750404104785920/vid/avc1/720x1280/3I-q7x2Lc34rqx-f.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107750404104785920/vid/avc1/320x568/BKuZhvNvV8w5T071.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2107750404104785920/vid/avc1/1080x1920/allI4YwY1Q-ULEDe.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107964478646267904"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "conversation_id": "2107818232962822401",
+        "created_at": "2026-10-07T22:41:12.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T23:41:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107964487576035611"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1342135083252105216",
+              "start": 0,
+              "username": "xixikawaii"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/S45bu8r6G0",
+              "end": 43,
+              "expanded_url": "https://x.com/fhv932189957574/status/2107964487576035611/photo/1",
+              "media_key": "3_2107964478646267904",
+              "start": 20,
+              "url": "https://t.co/S45bu8r6G0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107964487576035611",
+        "in_reply_to_user_id": "1342135083252105216",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107964478646267904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107818232962822401",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xixikawaii 我现在特别通透 https://t.co/S45bu8r6G0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2107750404104785920"
+          ]
+        },
+        "author_id": "1342135083252105216",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2107818232962822401",
+        "created_at": "2026-10-07T13:00:02.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T14:00:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107818232962822401"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uI82SIDYop",
+              "end": 23,
+              "expanded_url": "https://x.com/xixikawaii/status/2107818232962822401/video/1",
+              "media_key": "13_2107750404104785920",
+              "start": 0,
+              "url": "https://t.co/uI82SIDYop"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107818232962822401",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2107750404104785920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2939,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/uI82SIDYop"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2107964487576035611",
+        "name": "f hv",
+        "pinned_tweet_id": "2103204064133874169",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 578,
+          "following_count": 533,
+          "like_count": 24270,
+          "listed_count": 1,
+          "media_count": 1638,
+          "tweet_count": 5333
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2078902183391641601/1KanNUZG_bigger.jpg",
+          "description": "GM Wallet",
+          "url": "https://twitter.com/GMWallet",
+          "user_id": [
+            "11768102"
+          ]
+        },
+        "created_at": "2020-12-24T15:48:39.000Z",
+        "description": "INFP | 每天都要去迪士尼版",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/gmgnaibot?star…",
+                "end": 23,
+                "expanded_url": "https://t.me/gmgnaibot?start=i_xixi",
+                "start": 0,
+                "url": "https://t.co/Xf4PjsKl0T"
+              }
+            ]
+          }
+        },
+        "id": "1342135083252105216",
+        "is_identity_verified": false,
+        "location": "GMGN 1000x Meme Alpha 👉🏻",
+        "most_recent_tweet_id": "2107872024018530427",
+        "name": "汐",
+        "pinned_tweet_id": "2094613714901016616",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1342135083252105216/1744721710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103144044511768577/k7UNep_G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 65611,
+          "following_count": 1190,
+          "like_count": 16029,
+          "listed_count": 499,
+          "media_count": 5798,
+          "tweet_count": 27831
+        },
+        "url": "https://t.co/Xf4PjsKl0T",
+        "username": "xixikawaii",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

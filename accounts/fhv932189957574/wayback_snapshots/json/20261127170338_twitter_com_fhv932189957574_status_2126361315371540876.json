@@ -1,0 +1,576 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974596157251587",
+          "name": "Government/Education"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597226729473",
+          "name": "Non-profit - Government/Education"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "description": "Global conversation about the United Nations and all related efforts.",
+          "id": "10044311823",
+          "name": "United Nations"
+        }
+      },
+      {
+        "domain": {
+          "description": "A section of a government, like The Supreme Court",
+          "id": "88",
+          "name": "Political Body"
+        },
+        "entity": {
+          "description": "Global conversation about the United Nations and all related efforts.",
+          "id": "10044311823",
+          "name": "United Nations"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Global conversation about the United Nations and all related efforts.",
+          "id": "10044311823",
+          "name": "United Nations"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Political Body",
+          "id": "1068583660914266113",
+          "name": "Government institutions"
+        }
+      }
+    ],
+    "conversation_id": "2126361315371540876",
+    "created_at": "2026-11-27T17:03:38.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T18:03:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126361315371540876"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1466447960",
+          "start": 3,
+          "username": "DavidMaywald"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126361315371540876",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 162
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126030287037714593",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @DavidMaywald: 19 DAYS FOR WOMEN AND GIRLS. ZERO FOR MEN AND BOYS.\n\nHow can the United Nations credibly claim to champion gender equalit…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 735,
+        "media_key": "3_2126030202665086976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYEtNIOasAA9jZ6.jpg",
+        "width": 1101
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596157251587",
+              "name": "Government/Education"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597226729473",
+              "name": "Non-profit - Government/Education"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "Global conversation about the United Nations and all related efforts.",
+              "id": "10044311823",
+              "name": "United Nations"
+            }
+          },
+          {
+            "domain": {
+              "description": "A section of a government, like The Supreme Court",
+              "id": "88",
+              "name": "Political Body"
+            },
+            "entity": {
+              "description": "Global conversation about the United Nations and all related efforts.",
+              "id": "10044311823",
+              "name": "United Nations"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Global conversation about the United Nations and all related efforts.",
+              "id": "10044311823",
+              "name": "United Nations"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Political Body",
+              "id": "1068583660914266113",
+              "name": "Government institutions"
+            }
+          }
+        ],
+        "conversation_id": "2126361315371540876",
+        "created_at": "2026-11-27T17:03:38.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T18:03:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126361315371540876"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1466447960",
+              "start": 3,
+              "username": "DavidMaywald"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126361315371540876",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 162
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126030287037714593",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @DavidMaywald: 19 DAYS FOR WOMEN AND GIRLS. ZERO FOR MEN AND BOYS.\n\nHow can the United Nations credibly claim to champion gender equalit…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126030202665086976"
+          ]
+        },
+        "author_id": "1466447960",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596157251587",
+              "name": "Government/Education"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597226729473",
+              "name": "Non-profit - Government/Education"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "Global conversation about the United Nations and all related efforts.",
+              "id": "10044311823",
+              "name": "United Nations"
+            }
+          },
+          {
+            "domain": {
+              "description": "A section of a government, like The Supreme Court",
+              "id": "88",
+              "name": "Political Body"
+            },
+            "entity": {
+              "description": "Global conversation about the United Nations and all related efforts.",
+              "id": "10044311823",
+              "name": "United Nations"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Global conversation about the United Nations and all related efforts.",
+              "id": "10044311823",
+              "name": "United Nations"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Political Body",
+              "id": "1068583660914266113",
+              "name": "Government institutions"
+            }
+          }
+        ],
+        "conversation_id": "2126030287037714593",
+        "created_at": "2026-11-26T19:08:14.000Z",
+        "display_text_range": [
+          0,
+          277
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T20:08:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126030287037714593"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4AWBd4Z2nS",
+              "end": 301,
+              "expanded_url": "https://x.com/DavidMaywald/status/2126030287037714593/photo/1",
+              "media_key": "3_2126030202665086976",
+              "start": 278,
+              "url": "https://t.co/4AWBd4Z2nS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126030287037714593",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2126030202665086976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 1872,
+                "start": 1851,
+                "tag": "GenderEqualityForMen"
+              },
+              {
+                "end": 1894,
+                "start": 1873,
+                "tag": "InternationalMensDay"
+              },
+              {
+                "end": 1913,
+                "start": 1895,
+                "tag": "MensEqualityMonth"
+              },
+              {
+                "end": 1928,
+                "start": 1914,
+                "tag": "UnitedNations"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 1933,
+                "id": "14159148",
+                "start": 1930,
+                "username": "UN"
+              },
+              {
+                "end": 1946,
+                "id": "1007125528376160256",
+                "start": 1934,
+                "username": "JamesLNuzzo"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "jameslnuzzo.substack.com/p/united-natio…",
+                "end": 1849,
+                "expanded_url": "https://jameslnuzzo.substack.com/p/united-nations-days-of-observance-8d1",
+                "start": 1826,
+                "url": "https://t.co/YEtzwpZolx"
+              }
+            ]
+          },
+          "text": "19 DAYS FOR WOMEN AND GIRLS. ZERO FOR MEN AND BOYS.\n\nHow can the United Nations credibly claim to champion gender equality when its own calendar demonstrates such an extraordinary imbalance?\n\nNew analysis by Dr James L. Nuzzo reveals that the UN and its agencies now observe 19 international days focused on women and girls, but not a single day specifically recognising men and boys.\n\nThe UN recently announced another addition: the International Day of Recognition for Women Searchers of Missing Persons, to be observed on 19 December.\n\nThere are increasingly specialised observances, including:\n▪️ International Day of Women Judges\n▪️ International Day for Women in Maritime\n▪️ International Day of Women in Diplomacy\n▪️ International Day of Women in Industry\n\nThe UN even finds room in its calendar to recognise tuna, asteroids and the Russian language.\n\nYet recognising International Men's Day on 19 November remains conspicuously absent from its agenda...\n\nWhat message is this sending to our precious boys and young men?\n\nThat their struggles don't warrant recognition? That their contributions aren't worthy of celebration? That their lives matter less?\n\nApproximately 4.2 billion men and boys constitute half of humanity. They deserve compassion, recognition, dignity and institutional support.\n\nThe UN has become known as a bigoted, biased, sexist and captured organisation. And its direction of travel is reinforcing this bad reputation.\n\nThis isn't about removing recognition from women and girls. It's about extending the same consideration to males...\n\nThe United Nations should be leading the way towards Genuine Gender Equality, rather than perpetuating such glaring asymmetry.\n\nFormal UN recognition of International Men's Day is an important first step towards correcting this imbalance.\n\nRead the analysis:\nhttps://t.co/YEtzwpZolx\n\n#GenderEqualityForMen #InternationalMensDay #MensEqualityMonth #UnitedNations\n\n@UN @JamesLNuzzo"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 93,
+          "impression_count": 9120,
+          "like_count": 713,
+          "quote_count": 13,
+          "reply_count": 29,
+          "retweet_count": 162
+        },
+        "reply_settings": "everyone",
+        "text": "19 DAYS FOR WOMEN AND GIRLS. ZERO FOR MEN AND BOYS.\n\nHow can the United Nations credibly claim to champion gender equality when its own calendar demonstrates such an extraordinary imbalance?\n\nNew analysis by Dr James L. Nuzzo reveals that the UN and its agencies now observe 19 https://t.co/4AWBd4Z2nS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2126361315371540876",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 595,
+          "following_count": 581,
+          "like_count": 29130,
+          "listed_count": 0,
+          "media_count": 1991,
+          "tweet_count": 6429
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-05-29T05:10:29.000Z",
+        "description": "Passionate about my family, sustainability, lifelong learning, and making a positive difference ☀ Board Member and Father ツ Thankful to live on Ngunnawal land",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "amhf.org.au/new_act_awards…",
+                "end": 23,
+                "expanded_url": "https://www.amhf.org.au/new_act_awards_acknowledge",
+                "start": 0,
+                "url": "https://t.co/W9qbeoafvv"
+              }
+            ]
+          }
+        },
+        "id": "1466447960",
+        "is_identity_verified": true,
+        "location": "Canberra, Australia",
+        "most_recent_tweet_id": "2126255463671165010",
+        "name": "David Maywald",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1466447960/1792706987",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086593312140709888/GqE5h9_s_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2765,
+          "following_count": 5543,
+          "like_count": 26939,
+          "listed_count": 17,
+          "media_count": 5309,
+          "tweet_count": 17209
+        },
+        "url": "https://t.co/W9qbeoafvv",
+        "username": "DavidMaywald",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

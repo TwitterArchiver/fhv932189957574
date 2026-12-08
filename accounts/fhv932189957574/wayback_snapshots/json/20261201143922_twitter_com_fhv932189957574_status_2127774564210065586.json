@@ -1,0 +1,362 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127729983229747201"
+      ],
+      "media_source_tweet_id": [
+        "2127729989395390605"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "conversation_id": "2127774564210065586",
+    "created_at": "2026-12-01T14:39:22.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T15:39:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127774564210065586"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1996774829782142976",
+          "start": 3,
+          "username": "itotejt"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/leLssWpxWx",
+          "end": 46,
+          "expanded_url": "https://x.com/itotejt/status/2127729989395390605/photo/1",
+          "media_key": "3_2127729983229747201",
+          "start": 23,
+          "url": "https://t.co/leLssWpxWx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127774564210065586",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2127729983229747201"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 35
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127729989395390605",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @itotejt: 日中友好🇯🇵🫶🇨🇳 https://t.co/leLssWpxWx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2127729983229747201",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYc3JYRbYAETSTt.jpg",
+        "width": 1620
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127729983229747201"
+          ],
+          "media_source_tweet_id": [
+            "2127729989395390605"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "conversation_id": "2127774564210065586",
+        "created_at": "2026-12-01T14:39:22.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T15:39:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127774564210065586"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1996774829782142976",
+              "start": 3,
+              "username": "itotejt"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/leLssWpxWx",
+              "end": 46,
+              "expanded_url": "https://x.com/itotejt/status/2127729989395390605/photo/1",
+              "media_key": "3_2127729983229747201",
+              "start": 23,
+              "url": "https://t.co/leLssWpxWx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127774564210065586",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127729983229747201"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 35
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127729989395390605",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @itotejt: 日中友好🇯🇵🫶🇨🇳 https://t.co/leLssWpxWx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127729983229747201"
+          ]
+        },
+        "author_id": "1996774829782142976",
+        "conversation_id": "2127729989395390605",
+        "created_at": "2026-12-01T11:42:15.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T12:42:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127729989395390605"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/leLssWpxWx",
+              "end": 33,
+              "expanded_url": "https://x.com/itotejt/status/2127729989395390605/photo/1",
+              "media_key": "3_2127729983229747201",
+              "start": 10,
+              "url": "https://t.co/leLssWpxWx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127729989395390605",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127729983229747201"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 2684,
+          "like_count": 258,
+          "quote_count": 0,
+          "reply_count": 18,
+          "retweet_count": 35
+        },
+        "reply_settings": "everyone",
+        "text": "日中友好🇯🇵🫶🇨🇳 https://t.co/leLssWpxWx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2127774564210065586",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 596,
+          "following_count": 579,
+          "like_count": 29587,
+          "listed_count": 0,
+          "media_count": 2010,
+          "tweet_count": 6527
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-05T02:53:28.000Z",
+        "description": "09' サイト→https://t.co/fxXCqcO0GT\n@RMC_Public 構成員。アイコン→@kakumaru_kaitai\nヘイトスピーチ·外国人差別を絶対に許さない\n#路哲佐賀　#政治対話アクション　#路哲兵庫（準備中）",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 97,
+                "start": 92,
+                "tag": "路哲佐賀"
+              },
+              {
+                "end": 108,
+                "start": 98,
+                "tag": "政治対話アクション"
+              },
+              {
+                "end": 114,
+                "start": 109,
+                "tag": "路哲兵庫"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "RMC_Public"
+              },
+              {
+                "end": 69,
+                "start": 53,
+                "username": "kakumaru_kaitai"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "itotejt.wixsite.com/my-site",
+                "end": 31,
+                "expanded_url": "https://itotejt.wixsite.com/my-site",
+                "start": 8,
+                "url": "https://t.co/fxXCqcO0GT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "itotejt.wixsite.com/my-site",
+                "end": 23,
+                "expanded_url": "https://itotejt.wixsite.com/my-site",
+                "start": 0,
+                "url": "https://t.co/fxXCqcO0GT"
+              }
+            ]
+          }
+        },
+        "id": "1996774829782142976",
+        "is_identity_verified": false,
+        "location": "気軽に絡んで！",
+        "most_recent_tweet_id": "2127768697922359438",
+        "name": "白石いと",
+        "pinned_tweet_id": "2126594717039415555",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1996774829782142976/1794642100",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126918159294980096/HirS58GV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2399,
+          "following_count": 2104,
+          "like_count": 22244,
+          "listed_count": 42,
+          "media_count": 442,
+          "tweet_count": 1997
+        },
+        "url": "https://t.co/fxXCqcO0GT",
+        "username": "itotejt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

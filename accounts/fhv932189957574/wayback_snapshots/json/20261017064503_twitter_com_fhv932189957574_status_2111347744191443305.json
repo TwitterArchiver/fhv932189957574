@@ -1,0 +1,345 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2111109455806885888"
+      ],
+      "media_source_tweet_id": [
+        "2111109576149884931"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "conversation_id": "2111347744191443305",
+    "created_at": "2026-10-17T06:45:03.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T07:45:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111347744191443305"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1876613242887282688",
+          "start": 3,
+          "username": "liujiayi1111"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UToPN4o0Gl",
+          "end": 44,
+          "expanded_url": "https://x.com/liujiayi1111/status/2111109576149884931/video/1",
+          "media_key": "13_2111109455806885888",
+          "start": 21,
+          "url": "https://t.co/UToPN4o0Gl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111347744191443305",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2111109455806885888"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111109576149884931",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @liujiayi1111: 暗香 https://t.co/UToPN4o0Gl"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 82918,
+        "height": 980,
+        "media_key": "13_2111109455806885888",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111109455806885888/img/TNokJgqd9BvZT1sM.jpg",
+        "public_metrics": {
+          "view_count": 1301
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111109455806885888/vid/avc1/320x434/crp7I4_z_8qOBBJ9.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111109455806885888/vid/avc1/480x652/W6aqyNHhPmikcfKk.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111109455806885888/vid/avc1/720x980/S2TUE2stDQ-mG6FQ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111109455806885888/pl/hrtEAhp7mqM1_dEQ.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111109455806885888"
+          ],
+          "media_source_tweet_id": [
+            "2111109576149884931"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "conversation_id": "2111347744191443305",
+        "created_at": "2026-10-17T06:45:03.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T07:45:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111347744191443305"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1876613242887282688",
+              "start": 3,
+              "username": "liujiayi1111"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UToPN4o0Gl",
+              "end": 44,
+              "expanded_url": "https://x.com/liujiayi1111/status/2111109576149884931/video/1",
+              "media_key": "13_2111109455806885888",
+              "start": 21,
+              "url": "https://t.co/UToPN4o0Gl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111347744191443305",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2111109455806885888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111109576149884931",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @liujiayi1111: 暗香 https://t.co/UToPN4o0Gl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111109455806885888"
+          ]
+        },
+        "author_id": "1876613242887282688",
+        "conversation_id": "2111109576149884931",
+        "created_at": "2026-10-16T14:58:40.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T15:58:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111109576149884931"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UToPN4o0Gl",
+              "end": 26,
+              "expanded_url": "https://x.com/liujiayi1111/status/2111109576149884931/video/1",
+              "media_key": "13_2111109455806885888",
+              "start": 3,
+              "url": "https://t.co/UToPN4o0Gl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111109576149884931",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2111109455806885888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 3194,
+          "like_count": 44,
+          "quote_count": 0,
+          "reply_count": 12,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "暗香 https://t.co/UToPN4o0Gl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2111347744191443305",
+        "name": "f hv",
+        "pinned_tweet_id": "2103204064133874169",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 598,
+          "following_count": 565,
+          "like_count": 25619,
+          "listed_count": 1,
+          "media_count": 1705,
+          "tweet_count": 5539
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-07T12:54:22.000Z",
+        "description": "生活类博主，分享心情、吐槽、碎碎念，偶尔掉落日常生活碎片。不互fo，只关注自己感兴趣的。LOL游戏主播。被Tauri伤透两回，再也不喜欢Tauri了！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/liujiayi2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/liujiayi2",
+                "start": 0,
+                "url": "https://t.co/pDPmLWjxRk"
+              }
+            ]
+          }
+        },
+        "id": "1876613242887282688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111342753137262805",
+        "name": "刘佳怡",
+        "pinned_tweet_id": "2058900883270758469",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1876613242887282688/1780369791",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058024477871468544/mleLXsRC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14563,
+          "following_count": 154,
+          "like_count": 21351,
+          "listed_count": 36,
+          "media_count": 501,
+          "tweet_count": 6562
+        },
+        "url": "https://t.co/pDPmLWjxRk",
+        "username": "liujiayi1111",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

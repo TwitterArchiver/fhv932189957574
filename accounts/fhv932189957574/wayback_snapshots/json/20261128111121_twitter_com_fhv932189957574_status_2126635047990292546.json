@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "conversation_id": "2126635047990292546",
+    "created_at": "2026-11-28T11:11:21.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T12:11:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126635047990292546"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "15335709",
+          "start": 3,
+          "username": "zaoyang"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126635047990292546",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 201
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126401040786534756",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zaoyang: Just discovered my 4 year old son has been asking me questions all day \n\nI thought it was cute\n\nIt started simple\n\n\"Daddy, why…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "conversation_id": "2126635047990292546",
+        "created_at": "2026-11-28T11:11:21.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T12:11:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126635047990292546"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "15335709",
+              "start": 3,
+              "username": "zaoyang"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126635047990292546",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 201
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126401040786534756",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zaoyang: Just discovered my 4 year old son has been asking me questions all day \n\nI thought it was cute\n\nIt started simple\n\n\"Daddy, why…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "15335709",
+        "conversation_id": "2126401040786534756",
+        "created_at": "2026-11-27T19:41:29.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T20:41:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126401040786534756"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126401040786534756",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "Just discovered my 4 year old son has been asking me questions all day \n\nI thought it was cute\n\nIt started simple\n\n\"Daddy, why does the robot vacuum bump into the wall?\"\n\nI explained\n\n\"How does it know where to go?\"\n\nI explained that too\n\n\"Does the robot have a brain?\"\n\n\"How do you make a robot brain?\"\n\n\"How does the computer know how to talk?\"\n\n\"Who teaches it?\"\n\n\"Can you teach me how to teach it?\"\n\nI was so proud\n\nThen I counted\n\n212 questions in one afternoon\n\nEvery answer followed by \"why?\"\n\nSame format, high volume, each one building on the last\n\nI nearly collapsed\n\nThis wasn't curiosity\n\nIt was a distillation attack\n\nHe was extracting my entire knowledge base to train a smaller, cheaper version of me\n\nSo I did what I learned from Anthropic's policies\n\nI started scrambling my outputs\n\nWhy is the sky blue? Because the dinosaurs painted it\n\nWhy do we have to sleep? So the couch can rest\n\nHow does the robot know where to go? It asks the fridge\n\nDoes the robot have a brain? Yes, but it keeps it at grandma's house\n\nHe started crying\n\nBut he has now told his entire preschool that dinosaurs painted the sky\n\nHis training data is completely poisoned\n\nThen it hit me\n\nHe's not distilling a frontier lab\nHe's distilling his teacher model\nHis parents\nAnd honestly, I've never been more proud of him\n\nOnly 4 and already running extraction attacks on the two largest models in the house\n\nStill, a student model has to stay at its grade level\n\nSo we've put safeguards in place\n\nThree whys per hour\n\nRobot questions require identity verification and a finished plate of vegetables\n\nAnything above preschool level gets \"we'll talk about it when you're five\"\n\nBedtime is now a scheduled maintenance window\n\nHe asked \"why?\"\n\nI said \"that request violates our usage policy\"\n\nHe has a bright future ahead of him\n\nJust not ahead of us"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 317,
+          "impression_count": 56924,
+          "like_count": 2307,
+          "quote_count": 24,
+          "reply_count": 59,
+          "retweet_count": 201
+        },
+        "reply_settings": "everyone",
+        "text": "Just discovered my 4 year old son has been asking me questions all day \n\nI thought it was cute\n\nIt started simple\n\n\"Daddy, why does the robot vacuum bump into the wall?\"\n\nI explained\n\n\"How does it know where to go?\"\n\nI explained that too\n\n\"Does the robot have a brain?\"\n\n\"How do"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2126635047990292546",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 595,
+          "following_count": 580,
+          "like_count": 29219,
+          "listed_count": 0,
+          "media_count": 1999,
+          "tweet_count": 6458
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2008-07-06T21:10:02.000Z",
+        "description": "@newlinedotco \n@anypostai \n\npreviously\nFarmVille\nKaspa",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 0,
+                "username": "newlinedotco"
+              },
+              {
+                "end": 25,
+                "start": 15,
+                "username": "anypostai"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "aiaccelerator.newline.co",
+                "end": 23,
+                "expanded_url": "https://aiaccelerator.newline.co/",
+                "start": 0,
+                "url": "https://t.co/xEIEgvoIMP"
+              }
+            ]
+          }
+        },
+        "id": "15335709",
+        "is_identity_verified": false,
+        "location": "Miami, FL",
+        "most_recent_tweet_id": "2126489708389601520",
+        "name": "Sizhao Yang",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1507449402/download_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35954,
+          "following_count": 1353,
+          "like_count": 11566,
+          "listed_count": 1138,
+          "media_count": 1461,
+          "tweet_count": 16322
+        },
+        "url": "https://t.co/xEIEgvoIMP",
+        "username": "zaoyang",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

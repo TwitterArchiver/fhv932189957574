@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113460014325350400"
+      ],
+      "media_source_tweet_id": [
+        "2113460021359231373"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "conversation_id": "2113569227152273839",
+    "created_at": "2026-10-23T09:52:26.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T10:52:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113569227152273839"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1844561393909219328",
+          "start": 3,
+          "username": "eptgxu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/95RlhfEMEX",
+          "end": 51,
+          "expanded_url": "https://x.com/eptgxu/status/2113460021359231373/photo/1",
+          "media_key": "3_2113460014325350400",
+          "start": 28,
+          "url": "https://t.co/95RlhfEMEX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113569227152273839",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113460014325350400"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113460021359231373",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @eptgxu: 狮石你这家伙才是真正的男人啊！ https://t.co/95RlhfEMEX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1965,
+        "media_key": "3_2113460014325350400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVSEr3jawAARI75.jpg",
+        "width": 887
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113460014325350400"
+          ],
+          "media_source_tweet_id": [
+            "2113460021359231373"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "conversation_id": "2113569227152273839",
+        "created_at": "2026-10-23T09:52:26.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T10:52:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113569227152273839"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1844561393909219328",
+              "start": 3,
+              "username": "eptgxu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/95RlhfEMEX",
+              "end": 51,
+              "expanded_url": "https://x.com/eptgxu/status/2113460021359231373/photo/1",
+              "media_key": "3_2113460014325350400",
+              "start": 28,
+              "url": "https://t.co/95RlhfEMEX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113569227152273839",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113460014325350400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113460021359231373",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @eptgxu: 狮石你这家伙才是真正的男人啊！ https://t.co/95RlhfEMEX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113460014325350400"
+          ]
+        },
+        "author_id": "1844561393909219328",
+        "conversation_id": "2113460021359231373",
+        "created_at": "2026-10-23T02:38:29.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T03:38:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113460021359231373"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/95RlhfEMEX",
+              "end": 39,
+              "expanded_url": "https://x.com/eptgxu/status/2113460021359231373/photo/1",
+              "media_key": "3_2113460014325350400",
+              "start": 16,
+              "url": "https://t.co/95RlhfEMEX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113460021359231373",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113460014325350400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 13016,
+          "like_count": 163,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "狮石你这家伙才是真正的男人啊！ https://t.co/95RlhfEMEX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2113569227152273839",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 605,
+          "following_count": 567,
+          "like_count": 26374,
+          "listed_count": 0,
+          "media_count": 1763,
+          "tweet_count": 5692
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-11T02:11:47.000Z",
+        "description": "老实人豁出去了\n普通人一个\n潜水五六年，刚开蓝V\n还在慢慢摸索，边学边玩\n不装高认知（傻），不装有钱（穷）\n就是真实活着，认真交朋友\n欢迎互关 🤝",
+        "id": "1844561393909219328",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113566754253545741",
+        "name": "张三",
+        "pinned_tweet_id": "2112436175265042932",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1844561504965885953/9nXMe8i-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3910,
+          "following_count": 3776,
+          "like_count": 18950,
+          "listed_count": 2,
+          "media_count": 314,
+          "tweet_count": 10385
+        },
+        "url": "",
+        "username": "eptgxu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

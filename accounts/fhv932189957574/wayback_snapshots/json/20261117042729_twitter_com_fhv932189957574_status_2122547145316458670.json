@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Wellness & Health",
+          "id": "903303816698671104",
+          "name": "Wellness and health"
+        }
+      }
+    ],
+    "conversation_id": "2122315271612551633",
+    "created_at": "2026-11-17T04:27:29.000Z",
+    "display_text_range": [
+      10,
+      94
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T05:27:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122547145316458670"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2094446095573368832",
+          "start": 0,
+          "username": "Mintdgmb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122547145316458670",
+    "in_reply_to_user_id": "2094446095573368832",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122315271612551633",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Mintdgmb 一群老牧师玩意，感情就应该互相理解互相尊重，有人当狗就是不健康的恋爱关系，想当狗和想让对方当狗是自由，但不健康，还男的基础就应该给女的当狗，婚恋市场就78的全是这种玩意"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1656,
+        "media_key": "3_2122315258903871488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXP6e8RbQAARuCW.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2122315271612551633",
+        "created_at": "2026-11-17T04:27:29.000Z",
+        "display_text_range": [
+          10,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T05:27:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122547145316458670"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2094446095573368832",
+              "start": 0,
+              "username": "Mintdgmb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122547145316458670",
+        "in_reply_to_user_id": "2094446095573368832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122315271612551633",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Mintdgmb 一群老牧师玩意，感情就应该互相理解互相尊重，有人当狗就是不健康的恋爱关系，想当狗和想让对方当狗是自由，但不健康，还男的基础就应该给女的当狗，婚恋市场就78的全是这种玩意"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122315258903871488"
+          ]
+        },
+        "author_id": "2094446095573368832",
+        "conversation_id": "2122315271612551633",
+        "created_at": "2026-11-16T13:06:06.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T14:06:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122315271612551633"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XPZCF62QDX",
+              "end": 41,
+              "expanded_url": "https://x.com/Mintdgmb/status/2122315271612551633/photo/1",
+              "media_key": "3_2122315258903871488",
+              "start": 18,
+              "url": "https://t.co/XPZCF62QDX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122315271612551633",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122315258903871488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 224,
+          "impression_count": 113157,
+          "like_count": 2793,
+          "quote_count": 80,
+          "reply_count": 200,
+          "retweet_count": 214
+        },
+        "reply_settings": "everyone",
+        "text": "说一个暴论：此人说的都是高认知行为 https://t.co/XPZCF62QDX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2122547145316458670",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 598,
+          "following_count": 579,
+          "like_count": 28510,
+          "listed_count": 0,
+          "media_count": 1936,
+          "tweet_count": 6227
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-31T15:25:27.000Z",
+        "description": "xp分享 骂我的反弹😡/接推广",
+        "id": "2094446095573368832",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122518670736060836",
+        "name": "Mint",
+        "pinned_tweet_id": "2118266425949433983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2094446095573368832/1794883710",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116402985282801664/Zii0WGkc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3687,
+          "following_count": 8,
+          "like_count": 47,
+          "listed_count": 3,
+          "media_count": 8,
+          "tweet_count": 229
+        },
+        "url": "",
+        "username": "Mintdgmb",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

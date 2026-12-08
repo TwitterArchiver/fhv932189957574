@@ -1,0 +1,442 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126346940015378432",
+        "3_2126346940007026688"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "conversation_id": "2126330950405795998",
+    "created_at": "2026-11-27T16:06:33.000Z",
+    "display_text_range": [
+      13,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T17:06:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126346950463341031"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "259359950",
+          "start": 0,
+          "username": "Faewha"
+        },
+        {
+          "end": 13,
+          "id": "1720665183188922368",
+          "start": 8,
+          "username": "grok"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Cly2DfOs4v",
+          "end": 37,
+          "expanded_url": "https://x.com/fhv932189957574/status/2126346950463341031/photo/1",
+          "media_key": "3_2126346940015378432",
+          "start": 14,
+          "url": "https://t.co/Cly2DfOs4v"
+        },
+        {
+          "display_url": "pic.x.com/Cly2DfOs4v",
+          "end": 37,
+          "expanded_url": "https://x.com/fhv932189957574/status/2126346950463341031/photo/2",
+          "media_key": "3_2126346940007026688",
+          "start": 14,
+          "url": "https://t.co/Cly2DfOs4v"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126346950463341031",
+    "in_reply_to_user_id": "259359950",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2126346940015378432"
+      },
+      {
+        "media_key": "3_2126346940007026688"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126330950405795998",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Faewha @grok https://t.co/Cly2DfOs4v"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1888,
+        "media_key": "3_2126346940015378432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYJNRqzbAAARVT_.jpg",
+        "width": 1170
+      },
+      {
+        "height": 710,
+        "media_key": "3_2126346940007026688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYJNRqxbkAAhU-0.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126346940015378432",
+            "3_2126346940007026688"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "conversation_id": "2126330950405795998",
+        "created_at": "2026-11-27T16:06:33.000Z",
+        "display_text_range": [
+          13,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T17:06:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126346950463341031"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "259359950",
+              "start": 0,
+              "username": "Faewha"
+            },
+            {
+              "end": 13,
+              "id": "1720665183188922368",
+              "start": 8,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Cly2DfOs4v",
+              "end": 37,
+              "expanded_url": "https://x.com/fhv932189957574/status/2126346950463341031/photo/1",
+              "media_key": "3_2126346940015378432",
+              "start": 14,
+              "url": "https://t.co/Cly2DfOs4v"
+            },
+            {
+              "display_url": "pic.x.com/Cly2DfOs4v",
+              "end": 37,
+              "expanded_url": "https://x.com/fhv932189957574/status/2126346950463341031/photo/2",
+              "media_key": "3_2126346940007026688",
+              "start": 14,
+              "url": "https://t.co/Cly2DfOs4v"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126346950463341031",
+        "in_reply_to_user_id": "259359950",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2126346940015378432"
+          },
+          {
+            "media_key": "3_2126346940007026688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126330950405795998",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Faewha @grok https://t.co/Cly2DfOs4v"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "259359950",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Jeff Dean",
+              "id": "961675239779282944",
+              "name": "Jeff Dean"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2126330950405795998",
+        "created_at": "2026-11-27T15:02:58.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:02:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126330950405795998"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1720665183188922368",
+              "start": 2,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/thevxst/status…",
+              "end": 72,
+              "expanded_url": "https://twitter.com/thevxst/status/2126295128532771021",
+              "start": 49,
+              "url": "https://t.co/aI7YyJL1Ue"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126330950405795998",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 960,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126295128532771021",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "· @grok 什么让这位谷歌的员工如此仇恨中国呢？为什么这人说中国在追杀中? 发生了什么事情? https://t.co/aI7YyJL1Ue"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2126346950463341031",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 595,
+          "following_count": 580,
+          "like_count": 29107,
+          "listed_count": 0,
+          "media_count": 1980,
+          "tweet_count": 6411
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-03-01T18:16:28.000Z",
+        "description": "Progress, not perfection.",
+        "id": "259359950",
+        "is_identity_verified": false,
+        "location": "Mars, Cosmos",
+        "most_recent_tweet_id": "2126344582145437921",
+        "name": "非花",
+        "pinned_tweet_id": "2124440074628764015",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/259359950/1747233768",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119686951578357760/g29A7Pg4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 43410,
+          "following_count": 9548,
+          "like_count": 309347,
+          "listed_count": 57,
+          "media_count": 20172,
+          "tweet_count": 162836
+        },
+        "url": "",
+        "username": "Faewha",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126346966925804026",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9455440,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 8277,
+          "media_count": 4114081,
+          "tweet_count": 152702008
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

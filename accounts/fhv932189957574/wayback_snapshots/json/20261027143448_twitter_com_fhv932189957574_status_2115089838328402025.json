@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2115040540622528513"
+      ],
+      "media_source_tweet_id": [
+        "2115040672898228526"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "conversation_id": "2115089838328402025",
+    "created_at": "2026-10-27T14:34:48.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T15:34:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115089838328402025"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "931762021447516160",
+          "start": 3,
+          "username": "chenyilei2017"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/NB8UqAjIEr",
+          "end": 67,
+          "expanded_url": "https://x.com/chenyilei2017/status/2115040672898228526/video/1",
+          "media_key": "13_2115040540622528513",
+          "start": 44,
+          "url": "https://t.co/NB8UqAjIEr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115089838328402025",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2115040540622528513"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115040672898228526",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @chenyilei2017: 你是人类吗?\n\n你为什么不笑? \n\n你是绷带吗? https://t.co/NB8UqAjIEr"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 280000,
+        "height": 598,
+        "media_key": "13_2115040540622528513",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115040540622528513/img/WxXDKrvTpo72Whpo.jpg",
+        "public_metrics": {
+          "view_count": 5703
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115040540622528513/vid/avc1/324x270/xxPltGAClbhxtye-.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115040540622528513/vid/avc1/432x360/twxK4DPxHVyRKnr5.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115040540622528513/vid/avc1/720x598/V3iS-kFkj82dTyKR.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115040540622528513/pl/iUkjCXmP3TQIiuOa.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115040540622528513"
+          ],
+          "media_source_tweet_id": [
+            "2115040672898228526"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "conversation_id": "2115089838328402025",
+        "created_at": "2026-10-27T14:34:48.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T15:34:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115089838328402025"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "931762021447516160",
+              "start": 3,
+              "username": "chenyilei2017"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NB8UqAjIEr",
+              "end": 67,
+              "expanded_url": "https://x.com/chenyilei2017/status/2115040672898228526/video/1",
+              "media_key": "13_2115040540622528513",
+              "start": 44,
+              "url": "https://t.co/NB8UqAjIEr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115089838328402025",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2115040540622528513"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115040672898228526",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @chenyilei2017: 你是人类吗?\n\n你为什么不笑? \n\n你是绷带吗? https://t.co/NB8UqAjIEr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115040540622528513"
+          ]
+        },
+        "author_id": "931762021447516160",
+        "conversation_id": "2115040672898228526",
+        "created_at": "2026-10-27T11:19:26.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T12:19:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115040672898228526"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NB8UqAjIEr",
+              "end": 48,
+              "expanded_url": "https://x.com/chenyilei2017/status/2115040672898228526/video/1",
+              "media_key": "13_2115040540622528513",
+              "start": 25,
+              "url": "https://t.co/NB8UqAjIEr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115040672898228526",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2115040540622528513"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 10974,
+          "like_count": 45,
+          "quote_count": 0,
+          "reply_count": 17,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你是人类吗?\n\n你为什么不笑? \n\n你是绷带吗? https://t.co/NB8UqAjIEr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2115089838328402025",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 607,
+          "following_count": 574,
+          "like_count": 26742,
+          "listed_count": 0,
+          "media_count": 1804,
+          "tweet_count": 5828
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-11-18T05:52:32.000Z",
+        "description": "前大厂后端｜AI 重度使用者\n分享互联网趣事、个人成长、职场和 AI 亲测。\n偶尔做游戏，持续折腾，有关必回",
+        "id": "931762021447516160",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2115089804862079316",
+        "name": "球磨川禊桑",
+        "pinned_tweet_id": "2115069474315637171",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/931762021447516160/1532432159",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1021720804046725120/xu1Ww7oY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5429,
+          "following_count": 5854,
+          "like_count": 8880,
+          "listed_count": 0,
+          "media_count": 285,
+          "tweet_count": 7637
+        },
+        "url": "",
+        "username": "chenyilei2017",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

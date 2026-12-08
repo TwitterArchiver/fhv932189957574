@@ -1,0 +1,374 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110889141408018432"
+      ],
+      "media_source_tweet_id": [
+        "2110889146747326568"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "conversation_id": "2111086348006506931",
+    "created_at": "2026-10-16T13:26:22.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T14:26:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111086348006506931"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1908394067882631170",
+          "start": 3,
+          "username": "Ho_Ri_FKbvvd"
+        },
+        {
+          "end": 34,
+          "id": "2006689826465263619",
+          "start": 18,
+          "username": "yosihideganbare"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/i4ena3YymO",
+          "end": 58,
+          "expanded_url": "https://x.com/Ho_Ri_FKbvvd/status/2110889146747326568/photo/1",
+          "media_key": "3_2110889141408018432",
+          "start": 35,
+          "url": "https://t.co/i4ena3YymO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111086348006506931",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2110889141408018432"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110889146747326568",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Ho_Ri_FKbvvd: @yosihideganbare https://t.co/i4ena3YymO"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 456,
+        "media_key": "3_2110889141408018432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUtifXnasAA7RS1.jpg",
+        "width": 668
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110889141408018432"
+          ],
+          "media_source_tweet_id": [
+            "2110889146747326568"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "conversation_id": "2111086348006506931",
+        "created_at": "2026-10-16T13:26:22.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T14:26:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111086348006506931"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1908394067882631170",
+              "start": 3,
+              "username": "Ho_Ri_FKbvvd"
+            },
+            {
+              "end": 34,
+              "id": "2006689826465263619",
+              "start": 18,
+              "username": "yosihideganbare"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/i4ena3YymO",
+              "end": 58,
+              "expanded_url": "https://x.com/Ho_Ri_FKbvvd/status/2110889146747326568/photo/1",
+              "media_key": "3_2110889141408018432",
+              "start": 35,
+              "url": "https://t.co/i4ena3YymO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111086348006506931",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2110889141408018432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110889146747326568",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Ho_Ri_FKbvvd: @yosihideganbare https://t.co/i4ena3YymO"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110889141408018432"
+          ]
+        },
+        "author_id": "1908394067882631170",
+        "conversation_id": "2110767304313327801",
+        "created_at": "2026-10-16T00:22:45.000Z",
+        "display_text_range": [
+          16,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T01:22:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110889146747326568"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2006689826465263619",
+              "start": 0,
+              "username": "yosihideganbare"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/i4ena3YymO",
+              "end": 40,
+              "expanded_url": "https://x.com/Ho_Ri_FKbvvd/status/2110889146747326568/photo/1",
+              "media_key": "3_2110889141408018432",
+              "start": 17,
+              "url": "https://t.co/i4ena3YymO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110889146747326568",
+        "in_reply_to_user_id": "2006689826465263619",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2110889141408018432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 33581,
+          "like_count": 1003,
+          "quote_count": 0,
+          "reply_count": 100,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110767304313327801",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yosihideganbare https://t.co/i4ena3YymO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2111086348006506931",
+        "name": "f hv",
+        "pinned_tweet_id": "2103204064133874169",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 597,
+          "following_count": 564,
+          "like_count": 25486,
+          "listed_count": 1,
+          "media_count": 1694,
+          "tweet_count": 5503
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-05T05:40:31.000Z",
+        "description": "什么你要把我配了？去跟我的105mm五式对战车炮说去吧🫵😡",
+        "id": "1908394067882631170",
+        "is_identity_verified": false,
+        "location": "棍木棍棍木",
+        "most_recent_tweet_id": "2111014923384000810",
+        "name": "试制五式炮战车",
+        "pinned_tweet_id": "1908482368333021260",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908394067882631170/1789441461",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099402951467073536/o9ZpzV0P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31,
+          "following_count": 14,
+          "like_count": 7,
+          "listed_count": 0,
+          "media_count": 44,
+          "tweet_count": 53
+        },
+        "url": "",
+        "username": "Ho_Ri_FKbvvd",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-01T11:42:45.000Z",
+        "description": "コンテンツクリエイター ファンDiscord鯖: https://t.co/w1OFGNMhZB",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "dsc.gg/yosihide",
+                "end": 48,
+                "expanded_url": "http://dsc.gg/yosihide",
+                "start": 25,
+                "url": "https://t.co/w1OFGNMhZB"
+              }
+            ]
+          }
+        },
+        "id": "2006689826465263619",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111084828556939376",
+        "name": "ヨシヒデ",
+        "pinned_tweet_id": "2017582782684528676",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2006689826465263619/1771096037",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2006694767145660419/wEJXk7H5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2386,
+          "following_count": 21,
+          "like_count": 2131,
+          "listed_count": 3,
+          "media_count": 41,
+          "tweet_count": 136
+        },
+        "url": "",
+        "username": "yosihideganbare",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

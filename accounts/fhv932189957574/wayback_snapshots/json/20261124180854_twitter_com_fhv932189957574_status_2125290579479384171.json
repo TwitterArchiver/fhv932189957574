@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2125086650212728832"
+      ],
+      "media_source_tweet_id": [
+        "2125086751702278364"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2125290579479384171",
+    "created_at": "2026-11-24T18:08:54.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T19:08:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125290579479384171"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2061392828560015360",
+          "start": 3,
+          "username": "elfingem"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HIJ8QFtZOB",
+          "end": 37,
+          "expanded_url": "https://x.com/elfingem/status/2125086751702278364/video/1",
+          "media_key": "13_2125086650212728832",
+          "start": 14,
+          "url": "https://t.co/HIJ8QFtZOB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125290579479384171",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2125086650212728832"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 75
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125086751702278364",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @elfingem: https://t.co/HIJ8QFtZOB"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 92508,
+        "height": 720,
+        "media_key": "13_2125086650212728832",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125086650212728832/img/WZzGY-SK2MShn5y4.jpg",
+        "public_metrics": {
+          "view_count": 162918
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125086650212728832/vid/avc1/438x270/A3kJhEQRpX5g3ViX.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125086650212728832/vid/avc1/584x360/u93IyJ18WDRmohjA.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125086650212728832/vid/avc1/1168x720/TdPAbE1YInBE2QJZ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125086650212728832/pl/BggZFZzJQ7ggtExv.m3u8?v=59d"
+          }
+        ],
+        "width": 1168
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125086650212728832"
+          ],
+          "media_source_tweet_id": [
+            "2125086751702278364"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2125290579479384171",
+        "created_at": "2026-11-24T18:08:54.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T19:08:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125290579479384171"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2061392828560015360",
+              "start": 3,
+              "username": "elfingem"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HIJ8QFtZOB",
+              "end": 37,
+              "expanded_url": "https://x.com/elfingem/status/2125086751702278364/video/1",
+              "media_key": "13_2125086650212728832",
+              "start": 14,
+              "url": "https://t.co/HIJ8QFtZOB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125290579479384171",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2125086650212728832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 75
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125086751702278364",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @elfingem: https://t.co/HIJ8QFtZOB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125086650212728832"
+          ]
+        },
+        "author_id": "2061392828560015360",
+        "conversation_id": "2125086751702278364",
+        "created_at": "2026-11-24T04:38:58.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T05:38:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125086751702278364"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HIJ8QFtZOB",
+              "end": 23,
+              "expanded_url": "https://x.com/elfingem/status/2125086751702278364/video/1",
+              "media_key": "13_2125086650212728832",
+              "start": 0,
+              "url": "https://t.co/HIJ8QFtZOB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125086751702278364",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2125086650212728832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 500,
+          "impression_count": 313144,
+          "like_count": 1750,
+          "quote_count": 6,
+          "reply_count": 113,
+          "retweet_count": 75
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/HIJ8QFtZOB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2125290579479384171",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 599,
+          "following_count": 583,
+          "like_count": 28921,
+          "listed_count": 0,
+          "media_count": 1965,
+          "tweet_count": 6331
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-01T10:24:11.000Z",
+        "description": "我是中国大陆人 坚持共产主义 社会主义(特色) 马克思主义 华为用户 毛左极左派 翻墙专骂汉奸台湾绿蛙青鸟 希望日本地震 韩国小偷泡菜哥吃不起西瓜 美国遍地流浪汉枪击案 学英语没用因为有翻译 没出过国  咱央妈权威 精通辩证法 抵制外网抹黑中国 研究牢A直播 反对户晨风 喜欢俄罗斯和朝鲜 恨美英法德日韩 美爹好你就去润",
+        "id": "2061392828560015360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125288098603081995",
+        "name": "elf",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061392828560015360/1793282021",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061861058885959680/tiebuo_P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 289,
+          "following_count": 49,
+          "like_count": 176,
+          "listed_count": 1,
+          "media_count": 28,
+          "tweet_count": 165
+        },
+        "url": "",
+        "username": "elfingem",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

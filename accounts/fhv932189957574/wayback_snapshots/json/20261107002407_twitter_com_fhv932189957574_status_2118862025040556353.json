@@ -1,0 +1,420 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2118524017074151425"
+      ],
+      "media_source_tweet_id": [
+        "2118524128168952140"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2118862025040556353",
+    "created_at": "2026-11-07T00:24:07.000Z",
+    "display_text_range": [
+      0,
+      77
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T01:24:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118862025040556353"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1739088875673341952",
+          "start": 3,
+          "username": "gigachad"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/QMNyZMJeBv",
+          "end": 77,
+          "expanded_url": "https://x.com/gigachad/status/2118524128168952140/video/1",
+          "media_key": "13_2118524017074151425",
+          "start": 54,
+          "url": "https://t.co/QMNyZMJeBv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118862025040556353",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2118524017074151425"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 353
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118524128168952140",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gigachad: “the winner for the midterms was China” https://t.co/QMNyZMJeBv"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15300,
+        "height": 2560,
+        "media_key": "13_2118524017074151425",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118524017074151425/img/OIhoNDG8-sxnnYY9.jpg",
+        "public_metrics": {
+          "view_count": 37361
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118524017074151425/vid/avc1/480x574/0i-jNXZre8tMiWgR.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118524017074151425/vid/avc1/720x862/CeY5apeWbTGUL1fs.mp4"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118524017074151425/vid/avc1/2134x2560/VvBoPQgFM4EmHzN5.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118524017074151425/vid/avc1/1080x1294/lhV1wCYmgGP1NCEu.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118524017074151425/vid/avc1/320x382/8x3xnxN50TprNfaJ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118524017074151425/pl/9n3va-bMpdCR0MC_.m3u8"
+          }
+        ],
+        "width": 2134
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118524017074151425"
+          ],
+          "media_source_tweet_id": [
+            "2118524128168952140"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118862025040556353",
+        "created_at": "2026-11-07T00:24:07.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T01:24:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118862025040556353"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1739088875673341952",
+              "start": 3,
+              "username": "gigachad"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QMNyZMJeBv",
+              "end": 77,
+              "expanded_url": "https://x.com/gigachad/status/2118524128168952140/video/1",
+              "media_key": "13_2118524017074151425",
+              "start": 54,
+              "url": "https://t.co/QMNyZMJeBv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118862025040556353",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2118524017074151425"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 353
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118524128168952140",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gigachad: “the winner for the midterms was China” https://t.co/QMNyZMJeBv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118524017074151425"
+          ]
+        },
+        "author_id": "1739088875673341952",
+        "conversation_id": "2118524128168952140",
+        "created_at": "2026-11-06T02:01:27.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T03:01:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118524128168952140"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QMNyZMJeBv",
+              "end": 63,
+              "expanded_url": "https://x.com/gigachad/status/2118524128168952140/video/1",
+              "media_key": "13_2118524017074151425",
+              "start": 40,
+              "url": "https://t.co/QMNyZMJeBv"
+            },
+            {
+              "display_url": "x.com/endwokeness/st…",
+              "end": 87,
+              "expanded_url": "https://twitter.com/endwokeness/status/2118414130512359733",
+              "start": 64,
+              "url": "https://t.co/N35blAaJRa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118524128168952140",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2118524017074151425"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 697,
+          "impression_count": 66754,
+          "like_count": 5171,
+          "quote_count": 6,
+          "reply_count": 33,
+          "retweet_count": 353
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118414130512359733",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "“the winner for the midterms was China” https://t.co/QMNyZMJeBv https://t.co/N35blAaJRa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2118862025040556353",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 601,
+          "following_count": 577,
+          "like_count": 27766,
+          "listed_count": 0,
+          "media_count": 1899,
+          "tweet_count": 6077
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-25T01:01:21.000Z",
+        "description": "The Big One🗿",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/gigachadlinks",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/gigachadlinks",
+                "start": 0,
+                "url": "https://t.co/99WGsnPy9C"
+              }
+            ]
+          }
+        },
+        "id": "1739088875673341952",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2118831645616717997",
+        "name": "Gigachad",
+        "pinned_tweet_id": "1984308515058385098",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739088875673341952/1755879013",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1747652306521255936/LlxV2aBK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 72664,
+          "following_count": 248,
+          "like_count": 7221,
+          "listed_count": 282,
+          "media_count": 3272,
+          "tweet_count": 5471
+        },
+        "url": "https://t.co/99WGsnPy9C",
+        "username": "gigachad",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

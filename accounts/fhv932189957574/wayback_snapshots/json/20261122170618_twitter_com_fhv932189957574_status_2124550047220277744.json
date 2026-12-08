@@ -1,0 +1,677 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124550025615421440",
+        "3_2124550025594404864",
+        "3_2124550025619628032"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "conversation_id": "2124339222396260858",
+    "created_at": "2026-11-22T17:06:18.000Z",
+    "display_text_range": [
+      13,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T18:06:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124550047220277744"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2050966735453564928",
+          "start": 0,
+          "username": "Vindicatorn"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/h5iN0BSbhr",
+          "end": 49,
+          "expanded_url": "https://x.com/fhv932189957574/status/2124550047220277744/photo/1",
+          "media_key": "3_2124550025615421440",
+          "start": 26,
+          "url": "https://t.co/h5iN0BSbhr"
+        },
+        {
+          "display_url": "pic.x.com/h5iN0BSbhr",
+          "end": 49,
+          "expanded_url": "https://x.com/fhv932189957574/status/2124550047220277744/photo/2",
+          "media_key": "3_2124550025594404864",
+          "start": 26,
+          "url": "https://t.co/h5iN0BSbhr"
+        },
+        {
+          "display_url": "pic.x.com/h5iN0BSbhr",
+          "end": 49,
+          "expanded_url": "https://x.com/fhv932189957574/status/2124550047220277744/photo/3",
+          "media_key": "3_2124550025619628032",
+          "start": 26,
+          "url": "https://t.co/h5iN0BSbhr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124550047220277744",
+    "in_reply_to_user_id": "2050966735453564928",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2124550025615421440"
+      },
+      {
+        "media_key": "3_2124550025594404864"
+      },
+      {
+        "media_key": "3_2124550025619628032"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124339222396260858",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Vindicatorn 👍👍👍🙏🙏🙏🌹🌹🌹🧊🧊🧊 https://t.co/h5iN0BSbhr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1541,
+        "media_key": "3_2124550025615421440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXvq_fBasAAjRFw.jpg",
+        "width": 1260
+      },
+      {
+        "height": 783,
+        "media_key": "3_2124550025594404864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXvq_e8aAAAa4Eg.jpg",
+        "width": 1042
+      },
+      {
+        "height": 1116,
+        "media_key": "3_2124550025619628032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXvq_fCa4AAxUCa.jpg",
+        "width": 1170
+      },
+      {
+        "height": 814,
+        "media_key": "3_2124339213311332352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXsrQl_a0AAou5e.jpg",
+        "width": 1078
+      },
+      {
+        "height": 804,
+        "media_key": "3_2124339213328171008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXsrQmDbwAA8xRx.jpg",
+        "width": 1078
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2124339214825476096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXsrQroa0AAx67S.jpg",
+        "width": 854
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2124339213315506178",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXsrQmAagAI14gq.jpg",
+        "width": 958
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2124339213328105472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXsrQmDawAANkEs.jpg",
+        "width": 958
+      },
+      {
+        "height": 1078,
+        "media_key": "3_2124339213319725056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXsrQmBa4AAZWJu.jpg",
+        "width": 1078
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2124339213319720960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXsrQmBa0AAl6bi.jpg",
+        "width": 961
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2124339213424586752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXsrQmaa8AA48qQ.jpg",
+        "width": 961
+      },
+      {
+        "height": 1078,
+        "media_key": "3_2124339213332279297",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXsrQmEacAEri9O.jpg",
+        "width": 1078
+      },
+      {
+        "height": 1078,
+        "media_key": "3_2124339213386784768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXsrQmRaIAA8ulz.jpg",
+        "width": 1078
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2124339213416185856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXsrQmYawAABPD0.jpg",
+        "width": 612
+      },
+      {
+        "height": 298,
+        "media_key": "3_2124339213466488832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXsrQmkaUAAcI-L.jpg",
+        "width": 298
+      },
+      {
+        "height": 810,
+        "media_key": "3_2124339213655244800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXsrQnRagAA3N4n.jpg",
+        "width": 1078
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124550025615421440",
+            "3_2124550025594404864",
+            "3_2124550025619628032"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "conversation_id": "2124339222396260858",
+        "created_at": "2026-11-22T17:06:18.000Z",
+        "display_text_range": [
+          13,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T18:06:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124550047220277744"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2050966735453564928",
+              "start": 0,
+              "username": "Vindicatorn"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/h5iN0BSbhr",
+              "end": 49,
+              "expanded_url": "https://x.com/fhv932189957574/status/2124550047220277744/photo/1",
+              "media_key": "3_2124550025615421440",
+              "start": 26,
+              "url": "https://t.co/h5iN0BSbhr"
+            },
+            {
+              "display_url": "pic.x.com/h5iN0BSbhr",
+              "end": 49,
+              "expanded_url": "https://x.com/fhv932189957574/status/2124550047220277744/photo/2",
+              "media_key": "3_2124550025594404864",
+              "start": 26,
+              "url": "https://t.co/h5iN0BSbhr"
+            },
+            {
+              "display_url": "pic.x.com/h5iN0BSbhr",
+              "end": 49,
+              "expanded_url": "https://x.com/fhv932189957574/status/2124550047220277744/photo/3",
+              "media_key": "3_2124550025619628032",
+              "start": 26,
+              "url": "https://t.co/h5iN0BSbhr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124550047220277744",
+        "in_reply_to_user_id": "2050966735453564928",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2124550025615421440"
+          },
+          {
+            "media_key": "3_2124550025594404864"
+          },
+          {
+            "media_key": "3_2124550025619628032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124339222396260858",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Vindicatorn 👍👍👍🙏🙏🙏🌹🌹🌹🧊🧊🧊 https://t.co/h5iN0BSbhr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124339213311332352",
+            "3_2124339213328171008",
+            "3_2124339214825476096",
+            "3_2124339213315506178",
+            "3_2124339213328105472",
+            "3_2124339213319725056",
+            "3_2124339213319720960",
+            "3_2124339213424586752",
+            "3_2124339213332279297",
+            "3_2124339213386784768",
+            "3_2124339213416185856",
+            "3_2124339213466488832",
+            "3_2124339213655244800"
+          ]
+        },
+        "author_id": "2050966735453564928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2124339222396260858",
+        "created_at": "2026-11-22T03:08:33.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T04:08:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124339222396260858"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gGNfe2JfW8",
+              "end": 34,
+              "expanded_url": "https://x.com/Vindicatorn/status/2124339222396260858/photo/1",
+              "media_key": "3_2124339213311332352",
+              "start": 11,
+              "url": "https://t.co/gGNfe2JfW8"
+            },
+            {
+              "display_url": "pic.x.com/gGNfe2JfW8",
+              "end": 34,
+              "expanded_url": "https://x.com/Vindicatorn/status/2124339222396260858/photo/2",
+              "media_key": "3_2124339213328171008",
+              "start": 11,
+              "url": "https://t.co/gGNfe2JfW8"
+            },
+            {
+              "display_url": "pic.x.com/gGNfe2JfW8",
+              "end": 34,
+              "expanded_url": "https://x.com/Vindicatorn/status/2124339222396260858/photo/3",
+              "media_key": "3_2124339214825476096",
+              "start": 11,
+              "url": "https://t.co/gGNfe2JfW8"
+            },
+            {
+              "display_url": "pic.x.com/gGNfe2JfW8",
+              "end": 34,
+              "expanded_url": "https://x.com/Vindicatorn/status/2124339222396260858/photo/4",
+              "media_key": "3_2124339213315506178",
+              "start": 11,
+              "url": "https://t.co/gGNfe2JfW8"
+            },
+            {
+              "display_url": "pic.x.com/gGNfe2JfW8",
+              "end": 34,
+              "expanded_url": "https://x.com/Vindicatorn/status/2124339222396260858/photo/5",
+              "media_key": "3_2124339213328105472",
+              "start": 11,
+              "url": "https://t.co/gGNfe2JfW8"
+            },
+            {
+              "display_url": "pic.x.com/gGNfe2JfW8",
+              "end": 34,
+              "expanded_url": "https://x.com/Vindicatorn/status/2124339222396260858/photo/6",
+              "media_key": "3_2124339213319725056",
+              "start": 11,
+              "url": "https://t.co/gGNfe2JfW8"
+            },
+            {
+              "display_url": "pic.x.com/gGNfe2JfW8",
+              "end": 34,
+              "expanded_url": "https://x.com/Vindicatorn/status/2124339222396260858/photo/7",
+              "media_key": "3_2124339213319720960",
+              "start": 11,
+              "url": "https://t.co/gGNfe2JfW8"
+            },
+            {
+              "display_url": "pic.x.com/gGNfe2JfW8",
+              "end": 34,
+              "expanded_url": "https://x.com/Vindicatorn/status/2124339222396260858/photo/8",
+              "media_key": "3_2124339213424586752",
+              "start": 11,
+              "url": "https://t.co/gGNfe2JfW8"
+            },
+            {
+              "display_url": "pic.x.com/gGNfe2JfW8",
+              "end": 34,
+              "expanded_url": "https://x.com/Vindicatorn/status/2124339222396260858/photo/9",
+              "media_key": "3_2124339213332279297",
+              "start": 11,
+              "url": "https://t.co/gGNfe2JfW8"
+            },
+            {
+              "display_url": "pic.x.com/gGNfe2JfW8",
+              "end": 34,
+              "expanded_url": "https://x.com/Vindicatorn/status/2124339222396260858/photo/10",
+              "media_key": "3_2124339213386784768",
+              "start": 11,
+              "url": "https://t.co/gGNfe2JfW8"
+            },
+            {
+              "display_url": "pic.x.com/gGNfe2JfW8",
+              "end": 34,
+              "expanded_url": "https://x.com/Vindicatorn/status/2124339222396260858/photo/11",
+              "media_key": "3_2124339213416185856",
+              "start": 11,
+              "url": "https://t.co/gGNfe2JfW8"
+            },
+            {
+              "display_url": "pic.x.com/gGNfe2JfW8",
+              "end": 34,
+              "expanded_url": "https://x.com/Vindicatorn/status/2124339222396260858/photo/12",
+              "media_key": "3_2124339213466488832",
+              "start": 11,
+              "url": "https://t.co/gGNfe2JfW8"
+            },
+            {
+              "display_url": "pic.x.com/gGNfe2JfW8",
+              "end": 34,
+              "expanded_url": "https://x.com/Vindicatorn/status/2124339222396260858/photo/13",
+              "media_key": "3_2124339213655244800",
+              "start": 11,
+              "url": "https://t.co/gGNfe2JfW8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124339222396260858",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124339213311332352"
+          },
+          {
+            "media_key": "3_2124339213328171008"
+          },
+          {
+            "media_key": "3_2124339214825476096"
+          },
+          {
+            "media_key": "3_2124339213315506178"
+          },
+          {
+            "media_key": "3_2124339213328105472"
+          },
+          {
+            "media_key": "3_2124339213319725056"
+          },
+          {
+            "media_key": "3_2124339213319720960"
+          },
+          {
+            "media_key": "3_2124339213424586752"
+          },
+          {
+            "media_key": "3_2124339213332279297"
+          },
+          {
+            "media_key": "3_2124339213386784768"
+          },
+          {
+            "media_key": "3_2124339213416185856"
+          },
+          {
+            "media_key": "3_2124339213466488832"
+          },
+          {
+            "media_key": "3_2124339213655244800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 753,
+          "impression_count": 225580,
+          "like_count": 2612,
+          "quote_count": 20,
+          "reply_count": 149,
+          "retweet_count": 167
+        },
+        "reply_settings": "everyone",
+        "text": "讽刺程度大于GTA6 https://t.co/gGNfe2JfW8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2124550047220277744",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 597,
+          "following_count": 580,
+          "like_count": 28758,
+          "listed_count": 0,
+          "media_count": 1957,
+          "tweet_count": 6294
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-03T15:53:20.000Z",
+        "description": "我跟你好",
+        "id": "2050966735453564928",
+        "is_identity_verified": true,
+        "location": "Macau",
+        "most_recent_tweet_id": "2124502164051804415",
+        "name": "Vindicator",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2050966735453564928/1795228461",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124116581672423424/-saCf0Dw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4921,
+          "following_count": 2691,
+          "like_count": 3693,
+          "listed_count": 5,
+          "media_count": 1157,
+          "tweet_count": 1271
+        },
+        "url": "",
+        "username": "Vindicatorn",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

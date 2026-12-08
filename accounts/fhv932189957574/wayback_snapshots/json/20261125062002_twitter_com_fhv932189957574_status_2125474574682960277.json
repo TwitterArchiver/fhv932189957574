@@ -1,0 +1,708 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125294010751172608"
+      ],
+      "media_source_tweet_id": [
+        "2125403848328290706"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2125474574682960277",
+    "created_at": "2026-11-25T06:20:02.000Z",
+    "display_text_range": [
+      0,
+      100
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T07:20:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125474574682960277"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1918274202580467713",
+          "start": 3,
+          "username": "CyberKanjousen"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/VNcd9OYLRJ",
+          "end": 100,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2125403848328290706/photo/1",
+          "media_key": "3_2125294010751172608",
+          "start": 77,
+          "url": "https://t.co/VNcd9OYLRJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125474574682960277",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125294010751172608"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 219
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125403848328290706",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CyberKanjousen: 当你感到迷茫的时候，\n不妨听听「冬泳怪鸽」黄春生说的一番话\n\n（冬泳怪鸽之后，中国再无与之并肩的正能量网红了。） https://t.co/VNcd9OYLRJ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1599,
+        "media_key": "3_2125294010751172608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX6PpHoWwAAQm8f.jpg",
+        "width": 975
+      },
+      {
+        "height": 1518,
+        "media_key": "3_2125294010746970112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX6PpHnWoAAD0Yv.jpg",
+        "width": 982
+      },
+      {
+        "height": 1551,
+        "media_key": "3_2125294010914775040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX6PpIPXIAAmkbq.jpg",
+        "width": 980
+      },
+      {
+        "height": 1551,
+        "media_key": "3_2125294012051468288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX6PpMeXsAAbuU0.jpg",
+        "width": 980
+      },
+      {
+        "height": 1531,
+        "media_key": "3_2125294010893762560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX6PpIKWgAAKshx.jpg",
+        "width": 979
+      },
+      {
+        "height": 1510,
+        "media_key": "3_2125294011883638784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX6PpL2W0AAr6a3.jpg",
+        "width": 979
+      },
+      {
+        "height": 1510,
+        "media_key": "3_2125294010969251840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX6PpIcWYAAFaPO.jpg",
+        "width": 979
+      },
+      {
+        "height": 1409,
+        "media_key": "3_2125294010969296897",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX6PpIcXEAEVArf.jpg",
+        "width": 897
+      },
+      {
+        "height": 1395,
+        "media_key": "3_2125294010960842752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX6PpIaWEAAn71X.jpg",
+        "width": 897
+      },
+      {
+        "height": 1395,
+        "media_key": "3_2125294010742788096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX6PpHmW0AAZHHH.jpg",
+        "width": 897
+      },
+      {
+        "height": 1395,
+        "media_key": "3_2125294010805764096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX6PpH1XwAAZkLJ.jpg",
+        "width": 897
+      },
+      {
+        "height": 1395,
+        "media_key": "3_2125294010948280320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX6PpIXWYAAiLuR.jpg",
+        "width": 897
+      },
+      {
+        "height": 1395,
+        "media_key": "3_2125294010881167360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX6PpIHWUAACXp0.jpg",
+        "width": 897
+      },
+      {
+        "height": 1395,
+        "media_key": "3_2125294010751197185",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX6PpHoXIAEr5bR.jpg",
+        "width": 897
+      },
+      {
+        "height": 1395,
+        "media_key": "3_2125294010956705794",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX6PpIZW8AId1ip.jpg",
+        "width": 897
+      },
+      {
+        "height": 1395,
+        "media_key": "3_2125294010948313088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX6PpIXW4AAJx3o.jpg",
+        "width": 897
+      },
+      {
+        "height": 1395,
+        "media_key": "3_2125294010809864192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX6PpH2WUAAwupy.jpg",
+        "width": 897
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125294010751172608"
+          ],
+          "media_source_tweet_id": [
+            "2125403848328290706"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125474574682960277",
+        "created_at": "2026-11-25T06:20:02.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T07:20:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125474574682960277"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1918274202580467713",
+              "start": 3,
+              "username": "CyberKanjousen"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VNcd9OYLRJ",
+              "end": 100,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125403848328290706/photo/1",
+              "media_key": "3_2125294010751172608",
+              "start": 77,
+              "url": "https://t.co/VNcd9OYLRJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125474574682960277",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125294010751172608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 219
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125403848328290706",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CyberKanjousen: 当你感到迷茫的时候，\n不妨听听「冬泳怪鸽」黄春生说的一番话\n\n（冬泳怪鸽之后，中国再无与之并肩的正能量网红了。） https://t.co/VNcd9OYLRJ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125294010751172608",
+            "3_2125294010746970112",
+            "3_2125294010914775040",
+            "3_2125294012051468288",
+            "3_2125294010893762560",
+            "3_2125294011883638784",
+            "3_2125294010969251840",
+            "3_2125294010969296897",
+            "3_2125294010960842752",
+            "3_2125294010742788096",
+            "3_2125294010805764096",
+            "3_2125294010948280320",
+            "3_2125294010881167360",
+            "3_2125294010751197185",
+            "3_2125294010956705794",
+            "3_2125294010948313088",
+            "3_2125294010809864192"
+          ]
+        },
+        "author_id": "1918274202580467713",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125403848328290706",
+        "created_at": "2026-11-25T01:39:00.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T02:39:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125403848328290706"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VNcd9OYLRJ",
+              "end": 80,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125403848328290706/photo/1",
+              "media_key": "3_2125294010751172608",
+              "start": 57,
+              "url": "https://t.co/VNcd9OYLRJ"
+            },
+            {
+              "display_url": "pic.x.com/VNcd9OYLRJ",
+              "end": 80,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125403848328290706/photo/2",
+              "media_key": "3_2125294010746970112",
+              "start": 57,
+              "url": "https://t.co/VNcd9OYLRJ"
+            },
+            {
+              "display_url": "pic.x.com/VNcd9OYLRJ",
+              "end": 80,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125403848328290706/photo/3",
+              "media_key": "3_2125294010914775040",
+              "start": 57,
+              "url": "https://t.co/VNcd9OYLRJ"
+            },
+            {
+              "display_url": "pic.x.com/VNcd9OYLRJ",
+              "end": 80,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125403848328290706/photo/4",
+              "media_key": "3_2125294012051468288",
+              "start": 57,
+              "url": "https://t.co/VNcd9OYLRJ"
+            },
+            {
+              "display_url": "pic.x.com/VNcd9OYLRJ",
+              "end": 80,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125403848328290706/photo/5",
+              "media_key": "3_2125294010893762560",
+              "start": 57,
+              "url": "https://t.co/VNcd9OYLRJ"
+            },
+            {
+              "display_url": "pic.x.com/VNcd9OYLRJ",
+              "end": 80,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125403848328290706/photo/6",
+              "media_key": "3_2125294011883638784",
+              "start": 57,
+              "url": "https://t.co/VNcd9OYLRJ"
+            },
+            {
+              "display_url": "pic.x.com/VNcd9OYLRJ",
+              "end": 80,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125403848328290706/photo/7",
+              "media_key": "3_2125294010969251840",
+              "start": 57,
+              "url": "https://t.co/VNcd9OYLRJ"
+            },
+            {
+              "display_url": "pic.x.com/VNcd9OYLRJ",
+              "end": 80,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125403848328290706/photo/8",
+              "media_key": "3_2125294010969296897",
+              "start": 57,
+              "url": "https://t.co/VNcd9OYLRJ"
+            },
+            {
+              "display_url": "pic.x.com/VNcd9OYLRJ",
+              "end": 80,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125403848328290706/photo/9",
+              "media_key": "3_2125294010960842752",
+              "start": 57,
+              "url": "https://t.co/VNcd9OYLRJ"
+            },
+            {
+              "display_url": "pic.x.com/VNcd9OYLRJ",
+              "end": 80,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125403848328290706/photo/10",
+              "media_key": "3_2125294010742788096",
+              "start": 57,
+              "url": "https://t.co/VNcd9OYLRJ"
+            },
+            {
+              "display_url": "pic.x.com/VNcd9OYLRJ",
+              "end": 80,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125403848328290706/photo/11",
+              "media_key": "3_2125294010805764096",
+              "start": 57,
+              "url": "https://t.co/VNcd9OYLRJ"
+            },
+            {
+              "display_url": "pic.x.com/VNcd9OYLRJ",
+              "end": 80,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125403848328290706/photo/12",
+              "media_key": "3_2125294010948280320",
+              "start": 57,
+              "url": "https://t.co/VNcd9OYLRJ"
+            },
+            {
+              "display_url": "pic.x.com/VNcd9OYLRJ",
+              "end": 80,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125403848328290706/photo/13",
+              "media_key": "3_2125294010881167360",
+              "start": 57,
+              "url": "https://t.co/VNcd9OYLRJ"
+            },
+            {
+              "display_url": "pic.x.com/VNcd9OYLRJ",
+              "end": 80,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125403848328290706/photo/14",
+              "media_key": "3_2125294010751197185",
+              "start": 57,
+              "url": "https://t.co/VNcd9OYLRJ"
+            },
+            {
+              "display_url": "pic.x.com/VNcd9OYLRJ",
+              "end": 80,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125403848328290706/photo/15",
+              "media_key": "3_2125294010956705794",
+              "start": 57,
+              "url": "https://t.co/VNcd9OYLRJ"
+            },
+            {
+              "display_url": "pic.x.com/VNcd9OYLRJ",
+              "end": 80,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125403848328290706/photo/16",
+              "media_key": "3_2125294010948313088",
+              "start": 57,
+              "url": "https://t.co/VNcd9OYLRJ"
+            },
+            {
+              "display_url": "pic.x.com/VNcd9OYLRJ",
+              "end": 80,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125403848328290706/photo/17",
+              "media_key": "3_2125294010809864192",
+              "start": 57,
+              "url": "https://t.co/VNcd9OYLRJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125403848328290706",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125294010751172608"
+          },
+          {
+            "media_key": "3_2125294010746970112"
+          },
+          {
+            "media_key": "3_2125294010914775040"
+          },
+          {
+            "media_key": "3_2125294012051468288"
+          },
+          {
+            "media_key": "3_2125294010893762560"
+          },
+          {
+            "media_key": "3_2125294011883638784"
+          },
+          {
+            "media_key": "3_2125294010969251840"
+          },
+          {
+            "media_key": "3_2125294010969296897"
+          },
+          {
+            "media_key": "3_2125294010960842752"
+          },
+          {
+            "media_key": "3_2125294010742788096"
+          },
+          {
+            "media_key": "3_2125294010805764096"
+          },
+          {
+            "media_key": "3_2125294010948280320"
+          },
+          {
+            "media_key": "3_2125294010881167360"
+          },
+          {
+            "media_key": "3_2125294010751197185"
+          },
+          {
+            "media_key": "3_2125294010956705794"
+          },
+          {
+            "media_key": "3_2125294010948313088"
+          },
+          {
+            "media_key": "3_2125294010809864192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 699,
+          "impression_count": 205186,
+          "like_count": 2689,
+          "quote_count": 21,
+          "reply_count": 106,
+          "retweet_count": 219
+        },
+        "reply_settings": "everyone",
+        "text": "当你感到迷茫的时候，\n不妨听听「冬泳怪鸽」黄春生说的一番话\n\n（冬泳怪鸽之后，中国再无与之并肩的正能量网红了。） https://t.co/VNcd9OYLRJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2125474574682960277",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 599,
+          "following_count": 583,
+          "like_count": 28919,
+          "listed_count": 0,
+          "media_count": 1966,
+          "tweet_count": 6336
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 妈妈是大肥鱼\n订阅解锁好友位 + 更多废话\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1514\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 55,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 105,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 82,
+                "url": "https://t.co/OPEJHE1514"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 133,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 110,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2125472579179987053",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2122676140146118958",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26709,
+          "following_count": 910,
+          "like_count": 40457,
+          "listed_count": 40,
+          "media_count": 4244,
+          "tweet_count": 16503
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

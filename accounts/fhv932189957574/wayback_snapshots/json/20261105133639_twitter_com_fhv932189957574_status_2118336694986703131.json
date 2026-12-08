@@ -1,0 +1,383 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2118336653651763200"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "conversation_id": "2118293353569894724",
+    "created_at": "2026-11-05T13:36:39.000Z",
+    "display_text_range": [
+      27,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T14:36:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118336694986703131"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1018174212907851777",
+          "start": 0,
+          "username": "CoffeeP18373983"
+        },
+        {
+          "end": 26,
+          "id": "1828632343680294916",
+          "start": 17,
+          "username": "jianlvya"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/CwzWExNGEI",
+          "end": 54,
+          "expanded_url": "https://x.com/fhv932189957574/status/2118336694986703131/video/1",
+          "media_key": "13_2118336653651763200",
+          "start": 31,
+          "url": "https://t.co/CwzWExNGEI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118336694986703131",
+    "in_reply_to_user_id": "1018174212907851777",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2118336653651763200"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118334358931321161",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CoffeeP18373983 @jianlvya 怎么说 https://t.co/CwzWExNGEI"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 33201,
+        "height": 1280,
+        "media_key": "13_2118336653651763200",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118336653651763200/img/pix0ivVQsSnG_0nr.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118336653651763200/vid/avc1/320x568/HgNMs3pGAnTqw2w5.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118336653651763200/vid/avc1/480x852/xirMsHN7P2qXUk_c.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118336653651763200/vid/avc1/720x1280/dyRFLBzdOUQwyfY9.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118336653651763200/pl/Zg43990IxdnNQGx8.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118336653651763200"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "conversation_id": "2118293353569894724",
+        "created_at": "2026-11-05T13:36:39.000Z",
+        "display_text_range": [
+          27,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T14:36:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118336694986703131"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1018174212907851777",
+              "start": 0,
+              "username": "CoffeeP18373983"
+            },
+            {
+              "end": 26,
+              "id": "1828632343680294916",
+              "start": 17,
+              "username": "jianlvya"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CwzWExNGEI",
+              "end": 54,
+              "expanded_url": "https://x.com/fhv932189957574/status/2118336694986703131/video/1",
+              "media_key": "13_2118336653651763200",
+              "start": 31,
+              "url": "https://t.co/CwzWExNGEI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118336694986703131",
+        "in_reply_to_user_id": "1018174212907851777",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2118336653651763200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118334358931321161",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CoffeeP18373983 @jianlvya 怎么说 https://t.co/CwzWExNGEI"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1018174212907851777",
+        "conversation_id": "2118293353569894724",
+        "created_at": "2026-11-05T13:27:22.000Z",
+        "display_text_range": [
+          27,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T14:27:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118334358931321161"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2025951595020845056",
+              "start": 0,
+              "username": "fhv932189957574"
+            },
+            {
+              "end": 26,
+              "id": "1828632343680294916",
+              "start": 17,
+              "username": "jianlvya"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118334358931321161",
+        "in_reply_to_user_id": "2025951595020845056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 31,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118328097951129625",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fhv932189957574 @jianlvya 你肯定是孤儿"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2118336694986703131",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 599,
+          "following_count": 576,
+          "like_count": 27631,
+          "listed_count": 0,
+          "media_count": 1880,
+          "tweet_count": 6028
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-07-14T16:43:43.000Z",
+        "description": "",
+        "id": "1018174212907851777",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118334358931321161",
+        "name": "CoffeePrince",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1018174212907851777/1625071229",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1018174877197406210/Fpe3Fbgl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 47,
+          "following_count": 2802,
+          "like_count": 17878,
+          "listed_count": 4,
+          "media_count": 11,
+          "tweet_count": 520
+        },
+        "url": "",
+        "username": "CoffeeP18373983",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-28T03:15:12.000Z",
+        "description": "会点赞 INTJ 欢迎交流 \n伙伴：@KawawaDiana8964\n逃生舱：@fanlvup",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 18,
+                "username": "KawawaDiana8964"
+              },
+              {
+                "end": 47,
+                "start": 39,
+                "username": "fanlvup"
+              }
+            ]
+          }
+        },
+        "id": "1828632343680294916",
+        "is_identity_verified": false,
+        "location": "Hi，你好，繁律！",
+        "most_recent_tweet_id": "2118294024121713099",
+        "name": "繁律（私信互关）",
+        "pinned_tweet_id": "2116489350611697774",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1828632343680294916/1780224614",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061037984837959680/milpZMHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6677,
+          "following_count": 928,
+          "like_count": 30504,
+          "listed_count": 17,
+          "media_count": 1909,
+          "tweet_count": 2984
+        },
+        "url": "",
+        "username": "jianlvya",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

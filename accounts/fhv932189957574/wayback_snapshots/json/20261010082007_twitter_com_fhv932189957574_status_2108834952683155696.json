@@ -1,0 +1,419 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108834945628311552"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2108788804446499297",
+    "created_at": "2026-10-10T08:20:07.000Z",
+    "display_text_range": [
+      23,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T09:20:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108834952683155696"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1617084881674305539",
+          "start": 0,
+          "username": "LaChuNmsl"
+        },
+        {
+          "end": 22,
+          "id": "1224953820716945408",
+          "start": 11,
+          "username": "ChingteLai"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/8P6zAROVVK",
+          "end": 53,
+          "expanded_url": "https://x.com/fhv932189957574/status/2108834952683155696/photo/1",
+          "media_key": "3_2108834945628311552",
+          "start": 30,
+          "url": "https://t.co/8P6zAROVVK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108834952683155696",
+    "in_reply_to_user_id": "1617084881674305539",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108834945628311552"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108818945012826184",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LaChuNmsl @ChingteLai 还能评论吗😋 https://t.co/8P6zAROVVK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 706,
+        "media_key": "3_2108834945628311552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUQWNcAbEAAmJ6f.jpg",
+        "width": 636
+      },
+      {
+        "height": 809,
+        "media_key": "3_2108818939677741056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUQHpxMbkAAS7ey.jpg",
+        "width": 791
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108834945628311552"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2108788804446499297",
+        "created_at": "2026-10-10T08:20:07.000Z",
+        "display_text_range": [
+          23,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T09:20:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108834952683155696"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1617084881674305539",
+              "start": 0,
+              "username": "LaChuNmsl"
+            },
+            {
+              "end": 22,
+              "id": "1224953820716945408",
+              "start": 11,
+              "username": "ChingteLai"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8P6zAROVVK",
+              "end": 53,
+              "expanded_url": "https://x.com/fhv932189957574/status/2108834952683155696/photo/1",
+              "media_key": "3_2108834945628311552",
+              "start": 30,
+              "url": "https://t.co/8P6zAROVVK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108834952683155696",
+        "in_reply_to_user_id": "1617084881674305539",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108834945628311552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108818945012826184",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LaChuNmsl @ChingteLai 还能评论吗😋 https://t.co/8P6zAROVVK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108818939677741056"
+          ]
+        },
+        "author_id": "1617084881674305539",
+        "conversation_id": "2108788804446499297",
+        "created_at": "2026-10-10T07:16:31.000Z",
+        "display_text_range": [
+          11,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T08:16:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108818945012826184"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1224953820716945408",
+              "start": 0,
+              "username": "ChingteLai"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/k7cXTiytQT",
+              "end": 35,
+              "expanded_url": "https://x.com/LaChuNmsl/status/2108818945012826184/photo/1",
+              "media_key": "3_2108818939677741056",
+              "start": 12,
+              "url": "https://t.co/k7cXTiytQT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108818945012826184",
+        "in_reply_to_user_id": "1224953820716945408",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2108818939677741056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 91,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108788804446499297",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ChingteLai https://t.co/k7cXTiytQT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2108834952683155696",
+        "name": "f hv",
+        "pinned_tweet_id": "2103204064133874169",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 586,
+          "following_count": 545,
+          "like_count": 24674,
+          "listed_count": 1,
+          "media_count": 1646,
+          "tweet_count": 5363
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-22T09:01:12.000Z",
+        "description": "不知名爱赖tv创作者/赖清德忠实粉丝/喜欢玩ai的/赖清德cos白子创作者/tvsb新闻台总监/总捅府一线记者/视频图片基本都是AI，不要当真/互fo来",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "president.gov.tw",
+                "end": 23,
+                "expanded_url": "https://www.president.gov.tw/",
+                "start": 0,
+                "url": "https://t.co/d58zWiaNLY"
+              }
+            ]
+          }
+        },
+        "id": "1617084881674305539",
+        "is_identity_verified": false,
+        "location": "赖祥德",
+        "most_recent_tweet_id": "2108832520137855381",
+        "name": "ab",
+        "pinned_tweet_id": "2105239184713883693",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1617084881674305539/1791548193",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098441122251223041/RMpmXccx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1224,
+          "following_count": 268,
+          "like_count": 6189,
+          "listed_count": 1,
+          "media_count": 96,
+          "tweet_count": 618
+        },
+        "url": "https://t.co/d58zWiaNLY",
+        "username": "LaChuNmsl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-05T07:12:26.000Z",
+        "description": "President of R.O.C. Taiwan. Chairperson of the Democratic Progressive Party.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "facebook.com/chingte/",
+                "end": 23,
+                "expanded_url": "https://www.facebook.com/chingte/",
+                "start": 0,
+                "url": "https://t.co/jlskvCNhj9"
+              }
+            ]
+          }
+        },
+        "id": "1224953820716945408",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2108810471461814350",
+        "name": "賴清德Lai Ching-te",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1224953820716945408/1767240705",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2006578933672857600/tFQi7HjT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1102304,
+          "following_count": 4,
+          "like_count": 163,
+          "listed_count": 1399,
+          "media_count": 596,
+          "tweet_count": 1080
+        },
+        "url": "https://t.co/jlskvCNhj9",
+        "username": "ChingteLai",
+        "verified": true,
+        "verified_type": "government"
+      }
+    ]
+  }
+}

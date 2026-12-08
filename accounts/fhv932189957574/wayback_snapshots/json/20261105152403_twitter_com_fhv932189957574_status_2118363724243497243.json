@@ -1,0 +1,367 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2118280607809892352"
+      ],
+      "media_source_tweet_id": [
+        "2118280654043644349"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "conversation_id": "2118363724243497243",
+    "created_at": "2026-11-05T15:24:03.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T16:24:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118363724243497243"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 32,
+          "start": 15,
+          "tag": "戦争兵たちが命を懸けて守った未来"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2061350191706636289",
+          "start": 3,
+          "username": "Bibibiazs"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/EaKpocpuqA",
+          "end": 56,
+          "expanded_url": "https://x.com/Bibibiazs/status/2118280654043644349/video/1",
+          "media_key": "13_2118280607809892352",
+          "start": 33,
+          "url": "https://t.co/EaKpocpuqA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118363724243497243",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "13_2118280607809892352"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 58
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118280654043644349",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Bibibiazs: #戦争兵たちが命を懸けて守った未来 https://t.co/EaKpocpuqA"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 18058,
+        "height": 504,
+        "media_key": "13_2118280607809892352",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118280607809892352/img/lF13e0ZaKU1E8yOs.jpg",
+        "public_metrics": {
+          "view_count": 9269
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118280607809892352/vid/avc1/400x270/wV9h_PUe4b5R89h_.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118280607809892352/vid/avc1/534x360/E2gW08GKmZFsHZK3.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118280607809892352/vid/avc1/750x504/3BHCNMyBtoAFMU1b.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118280607809892352/pl/O2j3aN_asZ_TlQHd.m3u8?v=cfc"
+          }
+        ],
+        "width": 750
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118280607809892352"
+          ],
+          "media_source_tweet_id": [
+            "2118280654043644349"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "conversation_id": "2118363724243497243",
+        "created_at": "2026-11-05T15:24:03.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T16:24:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118363724243497243"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 32,
+              "start": 15,
+              "tag": "戦争兵たちが命を懸けて守った未来"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2061350191706636289",
+              "start": 3,
+              "username": "Bibibiazs"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EaKpocpuqA",
+              "end": 56,
+              "expanded_url": "https://x.com/Bibibiazs/status/2118280654043644349/video/1",
+              "media_key": "13_2118280607809892352",
+              "start": 33,
+              "url": "https://t.co/EaKpocpuqA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118363724243497243",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2118280607809892352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 58
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118280654043644349",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Bibibiazs: #戦争兵たちが命を懸けて守った未来 https://t.co/EaKpocpuqA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118280607809892352"
+          ]
+        },
+        "author_id": "2061350191706636289",
+        "conversation_id": "2118280654043644349",
+        "created_at": "2026-11-05T09:53:58.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T10:53:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118280654043644349"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 17,
+              "start": 0,
+              "tag": "戦争兵たちが命を懸けて守った未来"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EaKpocpuqA",
+              "end": 41,
+              "expanded_url": "https://x.com/Bibibiazs/status/2118280654043644349/video/1",
+              "media_key": "13_2118280607809892352",
+              "start": 18,
+              "url": "https://t.co/EaKpocpuqA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118280654043644349",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2118280607809892352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 145,
+          "impression_count": 25529,
+          "like_count": 582,
+          "quote_count": 7,
+          "reply_count": 3,
+          "retweet_count": 58
+        },
+        "reply_settings": "everyone",
+        "text": "#戦争兵たちが命を懸けて守った未来 https://t.co/EaKpocpuqA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2118363724243497243",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 600,
+          "following_count": 576,
+          "like_count": 27669,
+          "listed_count": 0,
+          "media_count": 1880,
+          "tweet_count": 6034
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-01T07:37:33.000Z",
+        "description": "新参ヒカマーのスプラウト_maniaと申します🦪\nヒカマーはフォロバしマスオ。必ず\n漏れあったら教えて\n凍結したので新垢だったりする.転生ではﾅｲ!\nブロスタ/ブルアカ/スプラ/UR\n巻戻士とキャラメリゼが好きだゾ\nよろ🈵‼️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/yajusenpaiikisg",
+                "end": 23,
+                "expanded_url": "https://x.com/yajusenpaiikisg",
+                "start": 0,
+                "url": "https://t.co/O3mxApQJLe"
+              }
+            ]
+          }
+        },
+        "id": "2061350191706636289",
+        "is_identity_verified": false,
+        "location": "試合を終え家路に向かうサッカー部員達。疲れからか不幸にも黒塗",
+        "most_recent_tweet_id": "2118351766924472568",
+        "name": "スプラウト_mania",
+        "pinned_tweet_id": "2074054249412219308",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061350191706636289/1792409584",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109624012259385344/zGfZQzsl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 724,
+          "following_count": 682,
+          "like_count": 1791,
+          "listed_count": 0,
+          "media_count": 441,
+          "tweet_count": 1141
+        },
+        "url": "https://t.co/O3mxApQJLe",
+        "username": "Bibibiazs",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,421 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109624612783005697"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "conversation_id": "2109357904155570448",
+    "created_at": "2026-10-12T12:37:58.000Z",
+    "display_text_range": [
+      33,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T13:37:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109624619200303591"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1617084881674305539",
+          "start": 0,
+          "username": "LaChuNmsl"
+        },
+        {
+          "end": 27,
+          "id": "1451396605786083340",
+          "start": 11,
+          "username": "ALlblqBKbfOJoZL"
+        },
+        {
+          "end": 33,
+          "id": "1720665183188922368",
+          "start": 28,
+          "username": "grok"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/7TGqPVNMeh",
+          "end": 57,
+          "expanded_url": "https://x.com/fhv932189957574/status/2109624619200303591/photo/1",
+          "media_key": "3_2109624612783005697",
+          "start": 34,
+          "url": "https://t.co/7TGqPVNMeh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109624619200303591",
+    "in_reply_to_user_id": "1617084881674305539",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2109624612783005697"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109365259710734532",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LaChuNmsl @ALlblqBKbfOJoZL @grok https://t.co/7TGqPVNMeh"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 600,
+        "media_key": "3_2109624612783005697",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUbkaHZaIAEdRFc.jpg",
+        "width": 600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109624612783005697"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "conversation_id": "2109357904155570448",
+        "created_at": "2026-10-12T12:37:58.000Z",
+        "display_text_range": [
+          33,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T13:37:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109624619200303591"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1617084881674305539",
+              "start": 0,
+              "username": "LaChuNmsl"
+            },
+            {
+              "end": 27,
+              "id": "1451396605786083340",
+              "start": 11,
+              "username": "ALlblqBKbfOJoZL"
+            },
+            {
+              "end": 33,
+              "id": "1720665183188922368",
+              "start": 28,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7TGqPVNMeh",
+              "end": 57,
+              "expanded_url": "https://x.com/fhv932189957574/status/2109624619200303591/photo/1",
+              "media_key": "3_2109624612783005697",
+              "start": 34,
+              "url": "https://t.co/7TGqPVNMeh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109624619200303591",
+        "in_reply_to_user_id": "1617084881674305539",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2109624612783005697"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109365259710734532",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LaChuNmsl @ALlblqBKbfOJoZL @grok https://t.co/7TGqPVNMeh"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1617084881674305539",
+        "conversation_id": "2109357904155570448",
+        "created_at": "2026-10-11T19:27:22.000Z",
+        "display_text_range": [
+          23,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T20:27:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109365259710734532"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1451396605786083340",
+              "start": 0,
+              "username": "ALlblqBKbfOJoZL"
+            },
+            {
+              "end": 22,
+              "id": "1720665183188922368",
+              "start": 17,
+              "username": "grok"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109365259710734532",
+        "in_reply_to_user_id": "1451396605786083340",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 62,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109358393349828929",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ALlblqBKbfOJoZL @grok 宝宝😭😭😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2109624619200303591",
+        "name": "f hv",
+        "pinned_tweet_id": "2103204064133874169",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 554,
+          "like_count": 25180,
+          "listed_count": 1,
+          "media_count": 1670,
+          "tweet_count": 5433
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-22T09:01:12.000Z",
+        "description": "不知名爱赖tv创作者/赖清德忠实粉丝/喜欢玩ai的/赖清德cos白子创作者/tvsb新闻台总监/总捅府一线记者/视频图片基本都是AI，不要当真/互fo来",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "president.gov.tw",
+                "end": 23,
+                "expanded_url": "https://www.president.gov.tw/",
+                "start": 0,
+                "url": "https://t.co/d58zWiaNLY"
+              }
+            ]
+          }
+        },
+        "id": "1617084881674305539",
+        "is_identity_verified": false,
+        "location": "台北 总统府 赖祥德办公室",
+        "most_recent_tweet_id": "2109619010199515237",
+        "name": "ab",
+        "pinned_tweet_id": "2105239184713883693",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1617084881674305539/1791548193",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098441122251223041/RMpmXccx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1301,
+          "following_count": 275,
+          "like_count": 6344,
+          "listed_count": 1,
+          "media_count": 103,
+          "tweet_count": 650
+        },
+        "url": "https://t.co/d58zWiaNLY",
+        "username": "LaChuNmsl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-22T03:55:06.000Z",
+        "description": "当年你们怎么不跟着你们英国爸爸滚回去",
+        "id": "1451396605786083340",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109552257809490004",
+        "name": "长崎素世（港独版",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1451396605786083340/1783096163",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073081681763061761/jlsed6RQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30,
+          "following_count": 224,
+          "like_count": 1185,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 101
+        },
+        "url": "",
+        "username": "ALlblqBKbfOJoZL",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109624634622517742",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9156479,
+          "following_count": 4,
+          "like_count": 145,
+          "listed_count": 7789,
+          "media_count": 4002983,
+          "tweet_count": 140472942
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

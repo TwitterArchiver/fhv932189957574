@@ -1,0 +1,338 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "conversation_id": "2114734042965057659",
+    "created_at": "2026-10-27T04:58:41.000Z",
+    "display_text_range": [
+      24,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T05:58:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114944855252369714"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1661720154592649216",
+          "start": 0,
+          "username": "CCCDDD00660"
+        },
+        {
+          "end": 23,
+          "id": "1870818143071059968",
+          "start": 13,
+          "username": "0xTheo520"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114944855252369714",
+    "in_reply_to_user_id": "1661720154592649216",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114938396523003982",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CCCDDD00660 @0xTheo520 3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 196,
+        "media_key": "16_2114938390302896128",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HVnFQrPXMAAc8k9.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HVnFQrPXMAAc8k9.mp4"
+          }
+        ],
+        "width": 350
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "conversation_id": "2114734042965057659",
+        "created_at": "2026-10-27T04:58:41.000Z",
+        "display_text_range": [
+          24,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T05:58:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114944855252369714"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1661720154592649216",
+              "start": 0,
+              "username": "CCCDDD00660"
+            },
+            {
+              "end": 23,
+              "id": "1870818143071059968",
+              "start": 13,
+              "username": "0xTheo520"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114944855252369714",
+        "in_reply_to_user_id": "1661720154592649216",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114938396523003982",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CCCDDD00660 @0xTheo520 3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2114938390302896128"
+          ]
+        },
+        "author_id": "1661720154592649216",
+        "conversation_id": "2114734042965057659",
+        "created_at": "2026-10-27T04:33:02.000Z",
+        "display_text_range": [
+          11,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T05:33:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114938396523003982"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1870818143071059968",
+              "start": 0,
+              "username": "0xTheo520"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/O6OJVPLhWr",
+              "end": 85,
+              "expanded_url": "https://x.com/CCCDDD00660/status/2114938396523003982/photo/1",
+              "media_key": "16_2114938390302896128",
+              "start": 62,
+              "url": "https://t.co/O6OJVPLhWr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114938396523003982",
+        "in_reply_to_user_id": "1870818143071059968",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2114938390302896128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 417,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114734042965057659",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0xTheo520 依旧是无关图片再配个小作文引发男女对立血流成河，身为正常人的大家动点脑子别被带偏成为某人的刀捅下个人 https://t.co/O6OJVPLhWr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2114944855252369714",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 607,
+          "following_count": 573,
+          "like_count": 26661,
+          "listed_count": 0,
+          "media_count": 1795,
+          "tweet_count": 5803
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-25T13:05:41.000Z",
+        "description": "对抗一切乱骂人和侮辱的极端主义者，我要带领我的力量践踏他们，给世界一个正常人的天下",
+        "id": "1661720154592649216",
+        "is_identity_verified": false,
+        "location": "中国",
+        "most_recent_tweet_id": "2114938396523003982",
+        "name": "现任天皇孙笑川",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1661720154592649216/1792809865",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113823845626896384/-g1kJDoe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13,
+          "following_count": 3,
+          "like_count": 52,
+          "listed_count": 1,
+          "media_count": 92,
+          "tweet_count": 333
+        },
+        "url": "",
+        "username": "CCCDDD00660",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-22T13:06:24.000Z",
+        "description": "段子手｜梗图｜人间观察 | 认知提升｜太对型人格\n尊重他人命运，放下助人情结，伸手会带来厄运 \nAi 会员开通： https://t.co/v8fTrgioJL",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "gptibo.com/r/7S98F3",
+                "end": 80,
+                "expanded_url": "https://gptibo.com/r/7S98F3",
+                "start": 57,
+                "url": "https://t.co/v8fTrgioJL"
+              }
+            ]
+          }
+        },
+        "id": "1870818143071059968",
+        "is_identity_verified": false,
+        "location": "不含任何建议",
+        "most_recent_tweet_id": "2114937776986841251",
+        "name": "Theo",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1870818143071059968/1791549859",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080976108166791169/IlxXd3m9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8164,
+          "following_count": 3402,
+          "like_count": 7651,
+          "listed_count": 13,
+          "media_count": 715,
+          "tweet_count": 9340
+        },
+        "url": "",
+        "username": "0xTheo520",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

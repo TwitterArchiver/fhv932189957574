@@ -1,0 +1,424 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "1309059220717756416",
+          "name": "魔女の旅々"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839543165002506240",
+          "name": "Anime"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1431299952718712833",
+          "name": "The Journey of Elaina"
+        }
+      }
+    ],
+    "conversation_id": "2111678060718354832",
+    "created_at": "2026-10-18T04:37:37.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T05:37:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111678060718354832"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 134,
+          "start": 124,
+          "tag": "魔女の旅々はいいぞ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1722835527542689792",
+          "start": 3,
+          "username": "mirico0v0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111678060718354832",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111429369080222057",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mirico0v0: 【官方设定】今天10/17是伊蕾娜小姐的生日。\n伊蕾娜本人似乎忘记了自己的生日，正在用灰色地带的商业手段赚取路费的当口...这就是人生啊！！\n\n感谢所有送上祝福的伊蕾娜粉丝们\n一起来热闹庆祝生日吧 晚饭是烤肉哦！！\n\n#魔女の旅々はいいぞ http…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2111429334544404480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1Nyv3b0AAdxDP.jpg",
+        "width": 800
+      },
+      {
+        "height": 300,
+        "media_key": "3_2111429334858858496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1NyxCaAAAobsv.jpg",
+        "width": 300
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "1309059220717756416",
+              "name": "魔女の旅々"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1431299952718712833",
+              "name": "The Journey of Elaina"
+            }
+          }
+        ],
+        "conversation_id": "2111678060718354832",
+        "created_at": "2026-10-18T04:37:37.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T05:37:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111678060718354832"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 134,
+              "start": 124,
+              "tag": "魔女の旅々はいいぞ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1722835527542689792",
+              "start": 3,
+              "username": "mirico0v0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111678060718354832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111429369080222057",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mirico0v0: 【官方设定】今天10/17是伊蕾娜小姐的生日。\n伊蕾娜本人似乎忘记了自己的生日，正在用灰色地带的商业手段赚取路费的当口...这就是人生啊！！\n\n感谢所有送上祝福的伊蕾娜粉丝们\n一起来热闹庆祝生日吧 晚饭是烤肉哦！！\n\n#魔女の旅々はいいぞ http…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111429334544404480",
+            "3_2111429334858858496"
+          ]
+        },
+        "author_id": "1722835527542689792",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "1309059220717756416",
+              "name": "魔女の旅々"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1431299952718712833",
+              "name": "The Journey of Elaina"
+            }
+          }
+        ],
+        "conversation_id": "2111429369080222057",
+        "created_at": "2026-10-17T12:09:24.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T13:09:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111429369080222057"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 119,
+              "start": 109,
+              "tag": "魔女の旅々はいいぞ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pZXahh0xxW",
+              "end": 143,
+              "expanded_url": "https://x.com/mirico0v0/status/2111429369080222057/photo/1",
+              "media_key": "3_2111429334544404480",
+              "start": 120,
+              "url": "https://t.co/pZXahh0xxW"
+            },
+            {
+              "display_url": "pic.x.com/pZXahh0xxW",
+              "end": 143,
+              "expanded_url": "https://x.com/mirico0v0/status/2111429369080222057/photo/1",
+              "media_key": "3_2111429334858858496",
+              "start": 120,
+              "url": "https://t.co/pZXahh0xxW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111429369080222057",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111429334544404480"
+          },
+          {
+            "media_key": "3_2111429334858858496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 37,
+          "impression_count": 4699,
+          "like_count": 252,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "【官方设定】今天10/17是伊蕾娜小姐的生日。\n伊蕾娜本人似乎忘记了自己的生日，正在用灰色地带的商业手段赚取路费的当口...这就是人生啊！！\n\n感谢所有送上祝福的伊蕾娜粉丝们\n一起来热闹庆祝生日吧 晚饭是烤肉哦！！\n\n#魔女の旅々はいいぞ https://t.co/pZXahh0xxW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2111678060718354832",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 600,
+          "following_count": 565,
+          "like_count": 25813,
+          "listed_count": 1,
+          "media_count": 1716,
+          "tweet_count": 5579
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-10T04:36:30.000Z",
+        "description": "✨茫茫世间的一抹可爱✨Cos/JK制服/Lolita都可✨是个宅宅✨谢谢喜欢✨",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/St.Kuroneko",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/St.Kuroneko",
+                "start": 0,
+                "url": "https://t.co/AOaqPHMZ9r"
+              }
+            ]
+          }
+        },
+        "id": "1722835527542689792",
+        "is_identity_verified": false,
+        "location": "猫猫Utopia",
+        "most_recent_tweet_id": "2111429369080222057",
+        "name": "猫猫祟祟摸大鱼",
+        "pinned_tweet_id": "2051173831503401455",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1722835527542689792/1755932186",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1825136464742797312/991FKiFj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19267,
+          "following_count": 72,
+          "like_count": 2665,
+          "listed_count": 53,
+          "media_count": 265,
+          "tweet_count": 411
+        },
+        "url": "https://t.co/AOaqPHMZ9r",
+        "username": "mirico0v0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

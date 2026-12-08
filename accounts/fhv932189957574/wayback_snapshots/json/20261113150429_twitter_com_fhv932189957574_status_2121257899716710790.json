@@ -1,0 +1,343 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+          "id": "1557697289971322880",
+          "name": "Sports & Fitness Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Exercise and fitness",
+          "id": "847872878041219072",
+          "name": "Fitness"
+        }
+      }
+    ],
+    "conversation_id": "2121257899716710790",
+    "created_at": "2026-11-13T15:04:29.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T16:04:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121257899716710790"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "339820011",
+          "start": 3,
+          "username": "donnibutera"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121257899716710790",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7920
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121000215716991063",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @donnibutera: tava saindo pra academia e o filho do meu vizinho me chamou pra contar um segredo e sussurrou no meu ouvido “meu pai vai p…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 972,
+        "media_key": "3_2121000211485020161",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9OdG4X0AET1f6.jpg",
+        "width": 968
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Exercise and fitness",
+              "id": "847872878041219072",
+              "name": "Fitness"
+            }
+          }
+        ],
+        "conversation_id": "2121257899716710790",
+        "created_at": "2026-11-13T15:04:29.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T16:04:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121257899716710790"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "339820011",
+              "start": 3,
+              "username": "donnibutera"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121257899716710790",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7920
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121000215716991063",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @donnibutera: tava saindo pra academia e o filho do meu vizinho me chamou pra contar um segredo e sussurrou no meu ouvido “meu pai vai p…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121000211485020161"
+          ]
+        },
+        "author_id": "339820011",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Exercise and fitness",
+              "id": "847872878041219072",
+              "name": "Fitness"
+            }
+          }
+        ],
+        "conversation_id": "2121000215716991063",
+        "created_at": "2026-11-12T22:00:32.000Z",
+        "display_text_range": [
+          0,
+          160
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T23:00:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121000215716991063"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BXUcl3WvXe",
+              "end": 184,
+              "expanded_url": "https://x.com/donnibutera/status/2121000215716991063/photo/1",
+              "media_key": "3_2121000211485020161",
+              "start": 161,
+              "url": "https://t.co/BXUcl3WvXe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121000215716991063",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2121000211485020161"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3922,
+          "impression_count": 1025142,
+          "like_count": 164768,
+          "quote_count": 236,
+          "reply_count": 213,
+          "retweet_count": 7920
+        },
+        "reply_settings": "everyone",
+        "text": "tava saindo pra academia e o filho do meu vizinho me chamou pra contar um segredo e sussurrou no meu ouvido “meu pai vai pedir pizza hoje” e olhou pra mim assim https://t.co/BXUcl3WvXe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2121257899716710790",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 601,
+          "following_count": 578,
+          "like_count": 28184,
+          "listed_count": 0,
+          "media_count": 1917,
+          "tweet_count": 6149
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-07-21T18:19:57.000Z",
+        "description": "Araripina 📍",
+        "id": "339820011",
+        "is_identity_verified": false,
+        "location": "João Pessoa, Brasil",
+        "most_recent_tweet_id": "2121218624262435141",
+        "name": "dra cadela lanches lula da silva",
+        "pinned_tweet_id": "1453720569929560075",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/339820011/1697120224",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972406941168099328/0UCO8d_L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 887,
+          "following_count": 703,
+          "like_count": 109660,
+          "listed_count": 5,
+          "media_count": 5053,
+          "tweet_count": 28220
+        },
+        "url": "",
+        "username": "donnibutera",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

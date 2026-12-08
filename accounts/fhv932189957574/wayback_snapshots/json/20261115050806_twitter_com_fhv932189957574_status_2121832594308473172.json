@@ -1,0 +1,445 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121559790853763072",
+        "3_2121559790849515520"
+      ],
+      "media_source_tweet_id": [
+        "2121562155325776225",
+        "2121562155325776225"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "News",
+          "id": "1046545033657081857",
+          "name": "News"
+        }
+      }
+    ],
+    "conversation_id": "2121832594308473172",
+    "created_at": "2026-11-15T05:08:06.000Z",
+    "display_text_range": [
+      0,
+      84
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T06:08:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121832594308473172"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2117382391605956609",
+          "start": 3,
+          "username": "Ne1Kos495"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/wKfSAEZ4pg",
+          "end": 84,
+          "expanded_url": "https://x.com/Ne1Kos495/status/2121562155325776225/photo/1",
+          "media_key": "3_2121559790853763072",
+          "start": 61,
+          "url": "https://t.co/wKfSAEZ4pg"
+        },
+        {
+          "display_url": "pic.x.com/wKfSAEZ4pg",
+          "end": 84,
+          "expanded_url": "https://x.com/Ne1Kos495/status/2121562155325776225/photo/2",
+          "media_key": "3_2121559790849515520",
+          "start": 61,
+          "url": "https://t.co/wKfSAEZ4pg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121832594308473172",
+    "lang": "ru",
+    "media_metadata": [
+      {
+        "media_key": "3_2121559790853763072"
+      },
+      {
+        "media_key": "3_2121559790849515520"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2684
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121562155325776225",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Ne1Kos495: Тот самый одноклассник увлекающийся политикой https://t.co/wKfSAEZ4pg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1442,
+        "media_key": "3_2121559790853763072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFLY6eXMAA0tCx.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1422,
+        "media_key": "3_2121559790849515520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFLY6dWYAAXUvk.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121559790853763072",
+            "3_2121559790849515520"
+          ],
+          "media_source_tweet_id": [
+            "2121562155325776225",
+            "2121562155325776225"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "News",
+              "id": "1046545033657081857",
+              "name": "News"
+            }
+          }
+        ],
+        "conversation_id": "2121832594308473172",
+        "created_at": "2026-11-15T05:08:06.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T06:08:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121832594308473172"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2117382391605956609",
+              "start": 3,
+              "username": "Ne1Kos495"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/wKfSAEZ4pg",
+              "end": 84,
+              "expanded_url": "https://x.com/Ne1Kos495/status/2121562155325776225/photo/1",
+              "media_key": "3_2121559790853763072",
+              "start": 61,
+              "url": "https://t.co/wKfSAEZ4pg"
+            },
+            {
+              "display_url": "pic.x.com/wKfSAEZ4pg",
+              "end": 84,
+              "expanded_url": "https://x.com/Ne1Kos495/status/2121562155325776225/photo/2",
+              "media_key": "3_2121559790849515520",
+              "start": 61,
+              "url": "https://t.co/wKfSAEZ4pg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121832594308473172",
+        "lang": "ru",
+        "media_metadata": [
+          {
+            "media_key": "3_2121559790853763072"
+          },
+          {
+            "media_key": "3_2121559790849515520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2684
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121562155325776225",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Ne1Kos495: Тот самый одноклассник увлекающийся политикой https://t.co/wKfSAEZ4pg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121559790853763072",
+            "3_2121559790849515520"
+          ]
+        },
+        "author_id": "2117382391605956609",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "News",
+              "id": "1046545033657081857",
+              "name": "News"
+            }
+          }
+        ],
+        "conversation_id": "2121562155325776225",
+        "created_at": "2026-11-14T11:13:29.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T12:13:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121562155325776225"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wKfSAEZ4pg",
+              "end": 69,
+              "expanded_url": "https://x.com/Ne1Kos495/status/2121562155325776225/photo/1",
+              "media_key": "3_2121559790853763072",
+              "start": 46,
+              "url": "https://t.co/wKfSAEZ4pg"
+            },
+            {
+              "display_url": "pic.x.com/wKfSAEZ4pg",
+              "end": 69,
+              "expanded_url": "https://x.com/Ne1Kos495/status/2121562155325776225/photo/2",
+              "media_key": "3_2121559790849515520",
+              "start": 46,
+              "url": "https://t.co/wKfSAEZ4pg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121562155325776225",
+        "lang": "ru",
+        "media_metadata": [
+          {
+            "media_key": "3_2121559790853763072"
+          },
+          {
+            "media_key": "3_2121559790849515520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2839,
+          "impression_count": 846911,
+          "like_count": 51100,
+          "quote_count": 146,
+          "reply_count": 132,
+          "retweet_count": 2684
+        },
+        "reply_settings": "everyone",
+        "text": "Тот самый одноклассник увлекающийся политикой https://t.co/wKfSAEZ4pg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2121832594308473172",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 602,
+          "following_count": 579,
+          "like_count": 28295,
+          "listed_count": 0,
+          "media_count": 1926,
+          "tweet_count": 6176
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-02T22:31:15.000Z",
+        "description": "Тру няшка\nINFP-t\nRu/Eng",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/PixivArts",
+                "end": 23,
+                "expanded_url": "https://t.me/PixivArts",
+                "start": 0,
+                "url": "https://t.co/oWsSY06o1h"
+              }
+            ]
+          }
+        },
+        "id": "2117382391605956609",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121743756101841189",
+        "name": "インターネットの英雄",
+        "pinned_tweet_id": "2120496358649946596",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2117382391605956609/1794095507",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121720563987009536/YXxKlFSZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 108,
+          "following_count": 23,
+          "like_count": 357,
+          "listed_count": 0,
+          "media_count": 72,
+          "tweet_count": 234
+        },
+        "url": "https://t.co/oWsSY06o1h",
+        "username": "Ne1Kos495",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

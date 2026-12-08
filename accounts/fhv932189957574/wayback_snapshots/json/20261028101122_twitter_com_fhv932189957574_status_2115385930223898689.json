@@ -1,0 +1,473 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115385922565103617",
+        "3_2115385922590281728"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2115032693456970110",
+    "created_at": "2026-10-28T10:11:22.000Z",
+    "display_text_range": [
+      12,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T11:11:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115385930223898689"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "358786032",
+          "start": 0,
+          "username": "Tebasjavier"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/8R0knygwUm",
+          "end": 36,
+          "expanded_url": "https://x.com/fhv932189957574/status/2115385930223898689/photo/1",
+          "media_key": "3_2115385922565103617",
+          "start": 13,
+          "url": "https://t.co/8R0knygwUm"
+        },
+        {
+          "display_url": "pic.x.com/8R0knygwUm",
+          "end": 36,
+          "expanded_url": "https://x.com/fhv932189957574/status/2115385930223898689/photo/1",
+          "media_key": "3_2115385922590281728",
+          "start": 13,
+          "url": "https://t.co/8R0knygwUm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115385930223898689",
+    "in_reply_to_user_id": "358786032",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2115385922565103617"
+      },
+      {
+        "media_key": "3_2115385922590281728"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115032693456970110",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Tebasjavier https://t.co/8R0knygwUm"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1349,
+        "media_key": "3_2115385922565103617",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVtcSe1a4AE3W9R.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2115385922590281728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVtcSe7bEAAdMCL.jpg",
+        "width": 1272
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115385922565103617",
+            "3_2115385922590281728"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115032693456970110",
+        "created_at": "2026-10-28T10:11:22.000Z",
+        "display_text_range": [
+          12,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T11:11:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115385930223898689"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "358786032",
+              "start": 0,
+              "username": "Tebasjavier"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8R0knygwUm",
+              "end": 36,
+              "expanded_url": "https://x.com/fhv932189957574/status/2115385930223898689/photo/1",
+              "media_key": "3_2115385922565103617",
+              "start": 13,
+              "url": "https://t.co/8R0knygwUm"
+            },
+            {
+              "display_url": "pic.x.com/8R0knygwUm",
+              "end": 36,
+              "expanded_url": "https://x.com/fhv932189957574/status/2115385930223898689/photo/1",
+              "media_key": "3_2115385922590281728",
+              "start": 13,
+              "url": "https://t.co/8R0knygwUm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115385930223898689",
+        "in_reply_to_user_id": "358786032",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2115385922565103617"
+          },
+          {
+            "media_key": "3_2115385922590281728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115032693456970110",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Tebasjavier https://t.co/8R0knygwUm"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "358786032",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "733774119699779584",
+              "name": "Kylian Mbappe"
+            }
+          },
+          {
+            "domain": {
+              "description": "Types of sports, like soccer and basketball",
+              "id": "11",
+              "name": "Sport"
+            },
+            "entity": {
+              "id": "733756536430809088",
+              "name": "Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "An athlete in the world, like Serena Williams or Lionel Messi",
+              "id": "60",
+              "name": "Athlete"
+            },
+            "entity": {
+              "id": "733774119699779584",
+              "name": "Kylian Mbappe"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "733774119699779584",
+              "name": "Kylian Mbappe"
+            }
+          },
+          {
+            "domain": {
+              "description": "Types of sports, like soccer and basketball",
+              "id": "11",
+              "name": "Sport"
+            },
+            "entity": {
+              "id": "733756536430809088",
+              "name": "Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "An athlete in the world, like Serena Williams or Lionel Messi",
+              "id": "60",
+              "name": "Athlete"
+            },
+            "entity": {
+              "id": "733774119699779584",
+              "name": "Kylian Mbappe"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "733756536430809088",
+              "name": "Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "733774119699779584",
+              "name": "Kylian Mbappe"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sports",
+              "id": "847900493514891265",
+              "name": "Sports"
+            }
+          }
+        ],
+        "conversation_id": "2115032693456970110",
+        "created_at": "2026-10-27T10:47:44.000Z",
+        "display_text_range": [
+          0,
+          274
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T11:47:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115032693456970110"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115032693456970110",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {},
+          "text": "Desde LALIGA lamentamos profundamente las declaraciones de Kylian Mbappé que han causado malestar y ofensa en China. Entendemos el daño ocasionado y, en nombre de LALIGA, quiero trasladar nuestras sinceras disculpas al pueblo chino.\n\nDurante muchos años hemos construido una relación de respeto, confianza y cooperación con China, sus autoridades, sus instituciones deportivas, sus operadores audiovisuales y millones de aficionados al fútbol español.\n\nNo podemos permitir que una actuación individual empañe esa relación ni perjudique a los más de 20 clubes de nuestras competiciones profesionales y a millones de aficionados chinos.\n\nEstamos adoptando las medidas a nuestro alcance y trabajando directamente con nuestros socios e interlocutores en China para superar esta situación.\n\nNuestro compromiso con China, su pueblo y sus instituciones es firme. Una relación construida durante tantos años no puede quedar dañada por un episodio individual."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2170,
+          "impression_count": 4034857,
+          "like_count": 15940,
+          "quote_count": 2669,
+          "reply_count": 6421,
+          "retweet_count": 1378
+        },
+        "reply_settings": "everyone",
+        "text": "Desde LALIGA lamentamos profundamente las declaraciones de Kylian Mbappé que han causado malestar y ofensa en China. Entendemos el daño ocasionado y, en nombre de LALIGA, quiero trasladar nuestras sinceras disculpas al pueblo chino.\n\nDurante muchos años hemos construido una"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2115385930223898689",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 607,
+          "following_count": 575,
+          "like_count": 26779,
+          "listed_count": 0,
+          "media_count": 1810,
+          "tweet_count": 5844
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-08-20T14:09:02.000Z",
+        "description": "Presidente LaLiga\n\n(instagram: javier.tebas)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "laliga.es",
+                "end": 23,
+                "expanded_url": "http://www.laliga.es",
+                "start": 0,
+                "url": "https://t.co/0v7TOBefj8"
+              }
+            ]
+          }
+        },
+        "id": "358786032",
+        "is_identity_verified": false,
+        "location": "Madrid - Huesca",
+        "most_recent_tweet_id": "2115153854056542405",
+        "name": "Javier Tebas Medrano",
+        "pinned_tweet_id": "1789111529411141783",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/358786032/1700656159",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2002092078780612608/8TuuruSb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 119285,
+          "following_count": 473,
+          "like_count": 236,
+          "listed_count": 546,
+          "media_count": 910,
+          "tweet_count": 7534
+        },
+        "url": "https://t.co/0v7TOBefj8",
+        "username": "Tebasjavier",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

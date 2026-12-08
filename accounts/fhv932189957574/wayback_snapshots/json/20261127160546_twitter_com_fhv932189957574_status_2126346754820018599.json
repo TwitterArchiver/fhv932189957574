@@ -1,0 +1,485 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126346741998104576",
+        "3_2126346741926764544",
+        "3_2126346741909950464",
+        "3_2126346741926756352"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "conversation_id": "2126334872663027780",
+    "created_at": "2026-11-27T16:05:46.000Z",
+    "display_text_range": [
+      11,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T17:05:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126346754820018599"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1915926383521640448",
+          "start": 0,
+          "username": "Gang550304"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/VG9N1K3R1a",
+          "end": 35,
+          "expanded_url": "https://x.com/fhv932189957574/status/2126346754820018599/photo/1",
+          "media_key": "3_2126346741998104576",
+          "start": 12,
+          "url": "https://t.co/VG9N1K3R1a"
+        },
+        {
+          "display_url": "pic.x.com/VG9N1K3R1a",
+          "end": 35,
+          "expanded_url": "https://x.com/fhv932189957574/status/2126346754820018599/photo/2",
+          "media_key": "3_2126346741926764544",
+          "start": 12,
+          "url": "https://t.co/VG9N1K3R1a"
+        },
+        {
+          "display_url": "pic.x.com/VG9N1K3R1a",
+          "end": 35,
+          "expanded_url": "https://x.com/fhv932189957574/status/2126346754820018599/photo/3",
+          "media_key": "3_2126346741909950464",
+          "start": 12,
+          "url": "https://t.co/VG9N1K3R1a"
+        },
+        {
+          "display_url": "pic.x.com/VG9N1K3R1a",
+          "end": 35,
+          "expanded_url": "https://x.com/fhv932189957574/status/2126346754820018599/photo/4",
+          "media_key": "3_2126346741926756352",
+          "start": 12,
+          "url": "https://t.co/VG9N1K3R1a"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126346754820018599",
+    "in_reply_to_user_id": "1915926383521640448",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2126346741998104576"
+      },
+      {
+        "media_key": "3_2126346741926764544"
+      },
+      {
+        "media_key": "3_2126346741909950464"
+      },
+      {
+        "media_key": "3_2126346741926756352"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126334872663027780",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Gang550304 https://t.co/VG9N1K3R1a"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1888,
+        "media_key": "3_2126346741998104576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYJNGJIbMAAbN6O.jpg",
+        "width": 1170
+      },
+      {
+        "height": 622,
+        "media_key": "3_2126346741926764544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYJNGI3aoAALBY0.jpg",
+        "width": 1024
+      },
+      {
+        "height": 1275,
+        "media_key": "3_2126346741909950464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYJNGIzaEAA3a75.jpg",
+        "width": 1170
+      },
+      {
+        "height": 715,
+        "media_key": "3_2126346741926756352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYJNGI3agAAItLF.jpg",
+        "width": 1169
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126346741998104576",
+            "3_2126346741926764544",
+            "3_2126346741909950464",
+            "3_2126346741926756352"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "conversation_id": "2126334872663027780",
+        "created_at": "2026-11-27T16:05:46.000Z",
+        "display_text_range": [
+          11,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T17:05:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126346754820018599"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1915926383521640448",
+              "start": 0,
+              "username": "Gang550304"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VG9N1K3R1a",
+              "end": 35,
+              "expanded_url": "https://x.com/fhv932189957574/status/2126346754820018599/photo/1",
+              "media_key": "3_2126346741998104576",
+              "start": 12,
+              "url": "https://t.co/VG9N1K3R1a"
+            },
+            {
+              "display_url": "pic.x.com/VG9N1K3R1a",
+              "end": 35,
+              "expanded_url": "https://x.com/fhv932189957574/status/2126346754820018599/photo/2",
+              "media_key": "3_2126346741926764544",
+              "start": 12,
+              "url": "https://t.co/VG9N1K3R1a"
+            },
+            {
+              "display_url": "pic.x.com/VG9N1K3R1a",
+              "end": 35,
+              "expanded_url": "https://x.com/fhv932189957574/status/2126346754820018599/photo/3",
+              "media_key": "3_2126346741909950464",
+              "start": 12,
+              "url": "https://t.co/VG9N1K3R1a"
+            },
+            {
+              "display_url": "pic.x.com/VG9N1K3R1a",
+              "end": 35,
+              "expanded_url": "https://x.com/fhv932189957574/status/2126346754820018599/photo/4",
+              "media_key": "3_2126346741926756352",
+              "start": 12,
+              "url": "https://t.co/VG9N1K3R1a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126346754820018599",
+        "in_reply_to_user_id": "1915926383521640448",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2126346741998104576"
+          },
+          {
+            "media_key": "3_2126346741926764544"
+          },
+          {
+            "media_key": "3_2126346741909950464"
+          },
+          {
+            "media_key": "3_2126346741926756352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126334872663027780",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Gang550304 https://t.co/VG9N1K3R1a"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1915926383521640448",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Jeff Dean",
+              "id": "961675239779282944",
+              "name": "Jeff Dean"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2126334872663027780",
+        "created_at": "2026-11-27T15:18:33.000Z",
+        "display_text_range": [
+          0,
+          274
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:18:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126334872663027780"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/thevxst/status…",
+              "end": 298,
+              "expanded_url": "https://twitter.com/thevxst/status/2126295128532771021",
+              "start": 275,
+              "url": "https://t.co/yLigUGCZGD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126334872663027780",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "Honestly, I can't understand how someone with this kind of thinking even made it into Google DeepMind. Sometimes, the people who hurt Chinese people the most are their own compatriots. I'm even beginning to wonder whether the Chinese employees at Anthropic were the ones who suggested restricting access to advanced models for users in China."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 109,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126295128532771021",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Honestly, I can't understand how someone with this kind of thinking even made it into Google DeepMind. Sometimes, the people who hurt Chinese people the most are their own compatriots. I'm even beginning to wonder whether the Chinese employees at Anthropic were the ones who https://t.co/yLigUGCZGD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2126346754820018599",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 595,
+          "following_count": 580,
+          "like_count": 29107,
+          "listed_count": 0,
+          "media_count": 1979,
+          "tweet_count": 6410
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-26T00:30:36.000Z",
+        "description": "Daily Observation →AI application\nA flash of inspiration and vibe code:\nhttps://t.co/ALPZrnAGsM\nhttps://t.co/FB053GiP5e",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "votaka.com",
+                "end": 95,
+                "expanded_url": "https://votaka.com",
+                "start": 72,
+                "url": "https://t.co/ALPZrnAGsM"
+              },
+              {
+                "display_url": "conflusea.com",
+                "end": 119,
+                "expanded_url": "https://conflusea.com",
+                "start": 96,
+                "url": "https://t.co/FB053GiP5e"
+              }
+            ]
+          }
+        },
+        "id": "1915926383521640448",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126345380246016332",
+        "name": "PonyGo",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1915926449233752064/Evjvhvug_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 614,
+          "following_count": 641,
+          "like_count": 529,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 1039
+        },
+        "url": "",
+        "username": "Gang550304",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,378 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115383097848147968"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2115042646829752328",
+    "created_at": "2026-10-28T10:00:08.000Z",
+    "display_text_range": [
+      9,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T11:00:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115383103799890068"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2061392828560015360",
+          "start": 0,
+          "username": "elvenmo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/PBQ6jUpxfb",
+          "end": 37,
+          "expanded_url": "https://x.com/fhv932189957574/status/2115383103799890068/photo/1",
+          "media_key": "3_2115383097848147968",
+          "start": 14,
+          "url": "https://t.co/PBQ6jUpxfb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115383103799890068",
+    "in_reply_to_user_id": "2061392828560015360",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115383097848147968"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115042646829752328",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@elvenmo 什么玩意 https://t.co/PBQ6jUpxfb"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2115383097848147968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVtZuD8asAAJ36n.jpg",
+        "width": 1272
+      },
+      {
+        "duration_ms": 14673,
+        "height": 1280,
+        "media_key": "13_2115042602001068032",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115042602001068032/img/AZjCaQOjgArH937S.jpg",
+        "public_metrics": {
+          "view_count": 49350
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115042602001068032/vid/avc1/320x568/vmvbo2Eie06EI063.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115042602001068032/vid/avc1/480x852/TlUZIxvsjg76T6Jf.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115042602001068032/vid/avc1/720x1280/V0sRiieBZiy2v-yC.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115042602001068032/pl/-Qvrb5LYx9KFSeFz.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115383097848147968"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115042646829752328",
+        "created_at": "2026-10-28T10:00:08.000Z",
+        "display_text_range": [
+          9,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T11:00:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115383103799890068"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2061392828560015360",
+              "start": 0,
+              "username": "elvenmo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/PBQ6jUpxfb",
+              "end": 37,
+              "expanded_url": "https://x.com/fhv932189957574/status/2115383103799890068/photo/1",
+              "media_key": "3_2115383097848147968",
+              "start": 14,
+              "url": "https://t.co/PBQ6jUpxfb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115383103799890068",
+        "in_reply_to_user_id": "2061392828560015360",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115383097848147968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115042646829752328",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@elvenmo 什么玩意 https://t.co/PBQ6jUpxfb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115042602001068032"
+          ]
+        },
+        "author_id": "2061392828560015360",
+        "conversation_id": "2115042646829752328",
+        "created_at": "2026-10-27T11:27:17.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T12:27:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115042646829752328"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jPUXidgo0W",
+              "end": 30,
+              "expanded_url": "https://x.com/Max_stosun/status/2115042646829752328/video/1",
+              "media_key": "13_2115042602001068032",
+              "start": 7,
+              "url": "https://t.co/jPUXidgo0W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115042646829752328",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2115042602001068032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 279,
+          "impression_count": 89306,
+          "like_count": 1023,
+          "quote_count": 6,
+          "reply_count": 33,
+          "retweet_count": 69
+        },
+        "reply_settings": "everyone",
+        "text": "谁是最强舞王 https://t.co/jPUXidgo0W"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2115383103799890068",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 607,
+          "following_count": 575,
+          "like_count": 26770,
+          "listed_count": 0,
+          "media_count": 1806,
+          "tweet_count": 5839
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-01T10:24:11.000Z",
+        "description": "我是中国大陆人 共产主义 社会主义 马克思主义 用着华为手机 毛泽东极左派 翻墙是为了看黄 希望日本地震 认为韩国吃不起西瓜 美国遍地流浪汉枪击案 不会英语 没出过国 最喜欢骂反贼 我爱央妈 爱辩证法 外网都是造谣 爱看牢A直播 讨厌户子 喜欢的国家是俄罗斯和朝鲜",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "8964.com",
+                "end": 23,
+                "expanded_url": "http://8964.com",
+                "start": 0,
+                "url": "https://t.co/NDJFKoPAqQ"
+              }
+            ]
+          }
+        },
+        "id": "2061392828560015360",
+        "is_identity_verified": false,
+        "location": "水晶棺",
+        "most_recent_tweet_id": "2115348762767867979",
+        "name": "鏡音🇹🇼",
+        "pinned_tweet_id": "2115042646829752328",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061392828560015360/1793150286",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061861058885959680/tiebuo_P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 33,
+          "like_count": 176,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 108
+        },
+        "url": "https://t.co/NDJFKoPAqQ",
+        "username": "elvenmo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

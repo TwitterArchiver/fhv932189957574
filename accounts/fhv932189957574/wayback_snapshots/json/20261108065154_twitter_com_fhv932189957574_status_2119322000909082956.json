@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2119045722016505856"
+      ],
+      "media_source_tweet_id": [
+        "2119045811611041797"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "conversation_id": "2119322000909082956",
+    "created_at": "2026-11-08T06:51:54.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T07:51:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119322000909082956"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2095044312044027905",
+          "start": 3,
+          "username": "jzewn"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/uDwozXKFYe",
+          "end": 47,
+          "expanded_url": "https://x.com/jzewn/status/2119045811611041797/video/1",
+          "media_key": "13_2119045722016505856",
+          "start": 24,
+          "url": "https://t.co/uDwozXKFYe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119322000909082956",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2119045722016505856"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 19
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119045811611041797",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jzewn: 奥特曼抓捕贝利亚珍贵录像 https://t.co/uDwozXKFYe"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15092,
+        "height": 1442,
+        "media_key": "13_2119045722016505856",
+        "preview_image_url": "https://pbs.twimg.com/media/HWhc7F8bMAA9pBM.jpg",
+        "public_metrics": {
+          "view_count": 6592
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119045722016505856/vid/avc1/1080x1442/QsSDOPyBH4cpj3UF.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119045722016505856/pl/O-VQFhljLt1Qzk5c.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119045722016505856/vid/avc1/320x426/Bnm635y1Je0OKc26.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119045722016505856/vid/avc1/480x640/D7Q1mJT6NfNS1gSR.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119045722016505856/vid/avc1/720x960/XTgmML2fpYS0c1a7.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119045722016505856"
+          ],
+          "media_source_tweet_id": [
+            "2119045811611041797"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "conversation_id": "2119322000909082956",
+        "created_at": "2026-11-08T06:51:54.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T07:51:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119322000909082956"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2095044312044027905",
+              "start": 3,
+              "username": "jzewn"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/uDwozXKFYe",
+              "end": 47,
+              "expanded_url": "https://x.com/jzewn/status/2119045811611041797/video/1",
+              "media_key": "13_2119045722016505856",
+              "start": 24,
+              "url": "https://t.co/uDwozXKFYe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119322000909082956",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2119045722016505856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 19
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119045811611041797",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jzewn: 奥特曼抓捕贝利亚珍贵录像 https://t.co/uDwozXKFYe"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119045722016505856"
+          ]
+        },
+        "author_id": "2095044312044027905",
+        "conversation_id": "2119045811611041797",
+        "created_at": "2026-11-07T12:34:26.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T13:34:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119045811611041797"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uDwozXKFYe",
+              "end": 36,
+              "expanded_url": "https://x.com/jzewn/status/2119045811611041797/video/1",
+              "media_key": "13_2119045722016505856",
+              "start": 13,
+              "url": "https://t.co/uDwozXKFYe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119045811611041797",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2119045722016505856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 34,
+          "impression_count": 14415,
+          "like_count": 212,
+          "quote_count": 0,
+          "reply_count": 19,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "奥特曼抓捕贝利亚珍贵录像 https://t.co/uDwozXKFYe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2119322000909082956",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 601,
+          "following_count": 577,
+          "like_count": 27834,
+          "listed_count": 0,
+          "media_count": 1902,
+          "tweet_count": 6090
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-02T07:08:41.000Z",
+        "description": "一只白猫\n第一次翻墙，正在摸索中，感谢大家的指点！",
+        "id": "2095044312044027905",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119320355492008153",
+        "name": "一只白猫",
+        "pinned_tweet_id": "2115985322593100095",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2095044312044027905/1791599599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108747675868749824/lMxv45LJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5634,
+          "following_count": 5826,
+          "like_count": 3601,
+          "listed_count": 2,
+          "media_count": 574,
+          "tweet_count": 4930
+        },
+        "url": "",
+        "username": "jzewn",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

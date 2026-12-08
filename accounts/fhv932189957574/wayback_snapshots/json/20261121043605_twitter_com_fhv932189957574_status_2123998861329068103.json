@@ -1,0 +1,449 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2123732676154998784"
+      ],
+      "media_source_tweet_id": [
+        "2123732700444205373"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2123998861329068103",
+    "created_at": "2026-11-21T04:36:05.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T05:36:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123998861329068103"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2050253104935997440",
+          "start": 3,
+          "username": "auspiceshirley"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/3NjY4YACzi",
+          "end": 70,
+          "expanded_url": "https://x.com/NaHaORIM_F/status/2123732700444205373/video/1",
+          "media_key": "13_2123732676154998784",
+          "start": 47,
+          "url": "https://t.co/3NjY4YACzi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123998861329068103",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2123732676154998784"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123810625080201626",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @auspiceshirley: 不行，我要评论转发+转帖，不能只有我一个人享受😡😡😡 https://t.co/3NjY4YACzi"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15061,
+        "height": 720,
+        "media_key": "13_2123732676154998784",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123732676154998784/img/x3ilcnFKLrWB8Usg.jpg",
+        "public_metrics": {
+          "view_count": 1297866
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123732676154998784/vid/avc1/354x270/nq5iuFFM7HK3PF1p.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123732676154998784/vid/avc1/472x360/D2A_T4npiGVpM80n.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123732676154998784/vid/avc1/944x720/DtUekmHIWgJWEsEj.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123732676154998784/pl/LZcxmD3LVA2NBR1a.m3u8?v=837"
+          }
+        ],
+        "width": 944
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123732676154998784"
+          ],
+          "media_source_tweet_id": [
+            "2123732700444205373"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123998861329068103",
+        "created_at": "2026-11-21T04:36:05.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T05:36:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123998861329068103"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2050253104935997440",
+              "start": 3,
+              "username": "auspiceshirley"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3NjY4YACzi",
+              "end": 70,
+              "expanded_url": "https://x.com/NaHaORIM_F/status/2123732700444205373/video/1",
+              "media_key": "13_2123732676154998784",
+              "start": 47,
+              "url": "https://t.co/3NjY4YACzi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123998861329068103",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2123732676154998784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123810625080201626",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @auspiceshirley: 不行，我要评论转发+转帖，不能只有我一个人享受😡😡😡 https://t.co/3NjY4YACzi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123732676154998784"
+          ],
+          "media_source_tweet_id": [
+            "2123732700444205373"
+          ]
+        },
+        "author_id": "2050253104935997440",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123810625080201626",
+        "created_at": "2026-11-20T16:08:06.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T17:08:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123810625080201626"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3NjY4YACzi",
+              "end": 50,
+              "expanded_url": "https://x.com/NaHaORIM_F/status/2123732700444205373/video/1",
+              "media_key": "13_2123732676154998784",
+              "start": 27,
+              "url": "https://t.co/3NjY4YACzi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123810625080201626",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2123732676154998784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 191,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不行，我要评论转发+转帖，不能只有我一个人享受😡😡😡 https://t.co/3NjY4YACzi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123732676154998784"
+          ]
+        },
+        "author_id": "2013173895684333568",
+        "conversation_id": "2123732700444205373",
+        "created_at": "2026-11-20T10:58:27.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T11:58:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123732700444205373"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/b6xztcMQkb",
+              "end": 59,
+              "expanded_url": "https://x.com/NaHaORIM_F/status/2123732700444205373/video/1",
+              "media_key": "13_2123732676154998784",
+              "start": 36,
+              "url": "https://t.co/b6xztcMQkb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123732700444205373",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "13_2123732676154998784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14684,
+          "impression_count": 2591447,
+          "like_count": 145318,
+          "quote_count": 1245,
+          "reply_count": 724,
+          "retweet_count": 18309
+        },
+        "reply_settings": "everyone",
+        "text": "뭔가 트윗 반응이 없어서 서치밴일지도 모르겠으니 똥좀 싸겠습니다 https://t.co/b6xztcMQkb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2123998861329068103",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 597,
+          "following_count": 580,
+          "like_count": 28734,
+          "listed_count": 0,
+          "media_count": 1952,
+          "tweet_count": 6283
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-01T16:38:27.000Z",
+        "description": "I think I might have fallen in love with a girl I've imagined.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "me.auspiceshirley.dev",
+                "end": 23,
+                "expanded_url": "https://me.auspiceshirley.dev",
+                "start": 0,
+                "url": "https://t.co/1qfE6dIPvx"
+              }
+            ]
+          }
+        },
+        "id": "2050253104935997440",
+        "is_identity_verified": false,
+        "location": "UTC+8",
+        "most_recent_tweet_id": "2123953865573982306",
+        "name": "Shirley Auspice",
+        "pinned_tweet_id": "2117644948598333915",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2050253104935997440/1780333609",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2050253824372412417/h-oCtpG6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1232,
+          "following_count": 323,
+          "like_count": 3162,
+          "listed_count": 4,
+          "media_count": 1041,
+          "tweet_count": 6656
+        },
+        "url": "https://t.co/1qfE6dIPvx",
+        "username": "auspiceshirley",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

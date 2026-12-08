@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "conversation_id": "2121661690278207526",
+    "created_at": "2026-11-15T15:28:28.000Z",
+    "display_text_range": [
+      8,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T16:28:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121988712439640182"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1489149515277946881",
+          "start": 0,
+          "username": "0xLuxi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121988712439640182",
+    "in_reply_to_user_id": "1489149515277946881",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121661690278207526",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@0xLuxi Doing good deeds does not guarantee a reward."
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11563,
+        "height": 640,
+        "media_key": "13_2121424014253916160",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121424014253916160/img/CHKvq6_zTiQwesg3.jpg",
+        "public_metrics": {
+          "view_count": 169397
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121424014253916160/vid/avc1/540x270/voYL4wRlGAcdeH4J.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121424014253916160/vid/avc1/720x360/a5NWYvIKbNmbtlnQ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121424014253916160/vid/avc1/1280x640/4ShLncmhUkDzFeGP.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121424014253916160/pl/0SqUzWrUcwXmrFES.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "conversation_id": "2121661690278207526",
+        "created_at": "2026-11-15T15:28:28.000Z",
+        "display_text_range": [
+          8,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T16:28:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121988712439640182"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1489149515277946881",
+              "start": 0,
+              "username": "0xLuxi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121988712439640182",
+        "in_reply_to_user_id": "1489149515277946881",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121661690278207526",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0xLuxi Doing good deeds does not guarantee a reward."
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121424014253916160"
+          ]
+        },
+        "author_id": "1489149515277946881",
+        "conversation_id": "2121661690278207526",
+        "created_at": "2026-11-14T17:49:00.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T18:49:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121661690278207526"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Vu9PstWvq0",
+              "end": 159,
+              "expanded_url": "https://x.com/0xLuxi/status/2121661690278207526/video/1",
+              "media_key": "13_2121424014253916160",
+              "start": 136,
+              "url": "https://t.co/Vu9PstWvq0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121661690278207526",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2121424014253916160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2260,
+          "impression_count": 381425,
+          "like_count": 21053,
+          "quote_count": 261,
+          "reply_count": 827,
+          "retweet_count": 3596
+        },
+        "reply_settings": "everyone",
+        "text": "I don't scam\nI don't cheat\nI don't steal.\nI don't lie.\nI don't break promises.\nI'm always kind.\n\nand yet somehow life never goes my way https://t.co/Vu9PstWvq0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2121988712439640182",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 599,
+          "following_count": 578,
+          "like_count": 28342,
+          "listed_count": 0,
+          "media_count": 1929,
+          "tweet_count": 6193
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-03T08:11:40.000Z",
+        "description": "Adam 🇺🇸 - Jobless full time influencer - Partner @Tradyxyz - https://t.co/WFVkSbbtJa",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 58,
+                "start": 49,
+                "username": "Tradyxyz"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/LuxiDungeon",
+                "end": 84,
+                "expanded_url": "https://t.me/LuxiDungeon",
+                "start": 61,
+                "url": "https://t.co/WFVkSbbtJa"
+              }
+            ]
+          }
+        },
+        "id": "1489149515277946881",
+        "is_identity_verified": false,
+        "location": "(THIS IS MY ONLY ACCOUNT)",
+        "most_recent_tweet_id": "2121914355654734334",
+        "name": "Luxi ⭐",
+        "pinned_tweet_id": "2094920831637782841",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1489149515277946881/1769565176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2005817224280371200/eVryBv71_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 112673,
+          "following_count": 95121,
+          "like_count": 888750,
+          "listed_count": 204,
+          "media_count": 2247,
+          "tweet_count": 15728
+        },
+        "url": "",
+        "username": "0xLuxi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

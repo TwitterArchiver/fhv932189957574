@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "conversation_id": "2126354630091350199",
+    "created_at": "2026-11-27T16:37:04.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T17:37:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126354630091350199"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1466447960",
+          "start": 3,
+          "username": "DavidMaywald"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126354630091350199",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 57
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126173980591898667",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @DavidMaywald: A GLOBAL BREAKTHROUGH FOR MEN AND BOYS\n\nFor too long, the disadvantages, disparities and vulnerabilities experienced by m…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1939,
+        "media_key": "3_2126173939877703682",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGv7vEacAI3hGe.jpg",
+        "width": 1476
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "conversation_id": "2126354630091350199",
+        "created_at": "2026-11-27T16:37:04.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T17:37:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126354630091350199"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1466447960",
+              "start": 3,
+              "username": "DavidMaywald"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126354630091350199",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 57
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126173980591898667",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @DavidMaywald: A GLOBAL BREAKTHROUGH FOR MEN AND BOYS\n\nFor too long, the disadvantages, disparities and vulnerabilities experienced by m…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126173939877703682"
+          ]
+        },
+        "author_id": "1466447960",
+        "conversation_id": "2126173980591898667",
+        "created_at": "2026-11-27T04:39:14.000Z",
+        "display_text_range": [
+          0,
+          280
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T05:39:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126173980591898667"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iUvW3uwur9",
+              "end": 304,
+              "expanded_url": "https://x.com/DavidMaywald/status/2126173980591898667/photo/1",
+              "media_key": "3_2126173939877703682",
+              "start": 281,
+              "url": "https://t.co/iUvW3uwur9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126173980591898667",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2126173939877703682"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 2011,
+                "start": 1990,
+                "tag": "InternationalMensDay"
+              },
+              {
+                "end": 2023,
+                "start": 2012,
+                "tag": "MenAndBoys"
+              },
+              {
+                "end": 2035,
+                "start": 2024,
+                "tag": "MensHealth"
+              },
+              {
+                "end": 2054,
+                "start": 2036,
+                "tag": "MensEqualityMonth"
+              },
+              {
+                "end": 2076,
+                "start": 2055,
+                "tag": "GenderEqualityForMen"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 2092,
+                "id": "1813200975349321728",
+                "start": 2078,
+                "username": "menandboysnet"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "menandboys.net/on-internation…",
+                "end": 1988,
+                "expanded_url": "https://www.menandboys.net/on-international-mens-day-lawmakers-engage-in-the-challenges-facing-men-and-boys/",
+                "start": 1965,
+                "url": "https://t.co/ETxViajSd7"
+              }
+            ]
+          },
+          "text": "A GLOBAL BREAKTHROUGH FOR MEN AND BOYS\n\nFor too long, the disadvantages, disparities and vulnerabilities experienced by men and boys have been overlooked by governments.\n\nHowever, International Men’s Day 2026 saw encouraging political and institutional action across the following 12 countries and jurisdictions, spanning five continents.\n\nThe International Council for Men and Boys (ICMB) has highlighted these significant developments:\n\n🇬🇧 England: Men’s Health Ambassador recruitment, national Men and Boys Summit announced, and commitment to a charter for men and boys.\n\n🇦🇺 Australia: Senators honoured male suicide victims, alongside calls for a dedicated minister and encouragement of annual health checks.\n\n🇺🇸 United States: Congressional briefing addressing family court policies and shared parenting.\n\n🇩🇪 Germany: Additional €9 million pledged for supporting boys and young men.\n\n🇯🇲 Jamaica: Minister announced a men’s health fair offering free screenings.\n\n🇱🇷 Liberia: Health Ministry sponsored its first International Men’s Day observance.\n\n🇲🇽 Mexico: Judges participated in free legal education sessions for men.\n\n🇳🇬 Nigeria: First Lady advocated for male wellbeing and welcomed calls for UN recognition of International Men’s Day.\n\n🇬🇧 Northern Ireland: Justice Minister encouraged male victims of domestic and sexual abuse to seek support.\n\n🇵🇾 Paraguay: Government incorporated International Men’s Day into its men's health campaign.\n\n🇱🇨 Saint Lucia: Government announced a policy review to incorporate a comprehensive strategy for men and boys.\n\n🇹🇹 Trinidad and Tobago: Tobago’s legislature hosted a special parliamentary debate involving local men.\n\nMomentum is building, support is widening...\n\nICMB urges governments worldwide to hold parliamentary hearings and appoint dedicated ministers, envoys or commissions for men and boys.\n\nRecognition must now translate into resources, policy reforms and tangible improvements...\n\nRead our press release:\nhttps://t.co/ETxViajSd7\n\n#InternationalMensDay #MenAndBoys #MensHealth #MensEqualityMonth #GenderEqualityForMen\n\n@menandboysnet"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 3247,
+          "like_count": 241,
+          "quote_count": 4,
+          "reply_count": 12,
+          "retweet_count": 57
+        },
+        "reply_settings": "everyone",
+        "text": "A GLOBAL BREAKTHROUGH FOR MEN AND BOYS\n\nFor too long, the disadvantages, disparities and vulnerabilities experienced by men and boys have been overlooked by governments.\n\nHowever, International Men’s Day 2026 saw encouraging political and institutional action across the following https://t.co/iUvW3uwur9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2126354630091350199",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 595,
+          "following_count": 580,
+          "like_count": 29119,
+          "listed_count": 0,
+          "media_count": 1990,
+          "tweet_count": 6425
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-05-29T05:10:29.000Z",
+        "description": "Passionate about my family, sustainability, lifelong learning, and making a positive difference ☀ Board Member and Father ツ Thankful to live on Ngunnawal land",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "amhf.org.au/new_act_awards…",
+                "end": 23,
+                "expanded_url": "https://www.amhf.org.au/new_act_awards_acknowledge",
+                "start": 0,
+                "url": "https://t.co/W9qbeoafvv"
+              }
+            ]
+          }
+        },
+        "id": "1466447960",
+        "is_identity_verified": true,
+        "location": "Canberra, Australia",
+        "most_recent_tweet_id": "2126255463671165010",
+        "name": "David Maywald",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1466447960/1792706987",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086593312140709888/GqE5h9_s_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2764,
+          "following_count": 5543,
+          "like_count": 26939,
+          "listed_count": 17,
+          "media_count": 5309,
+          "tweet_count": 17209
+        },
+        "url": "https://t.co/W9qbeoafvv",
+        "username": "DavidMaywald",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

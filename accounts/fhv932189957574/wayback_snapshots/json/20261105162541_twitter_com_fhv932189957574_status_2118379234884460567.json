@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "conversation_id": "2118357417713074671",
+    "created_at": "2026-11-05T16:25:41.000Z",
+    "display_text_range": [
+      10,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T17:25:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118379234884460567"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1824369572558016516",
+          "start": 0,
+          "username": "sama_ybp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118379234884460567",
+    "in_reply_to_user_id": "1824369572558016516",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118357417713074671",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sama_ybp 哪里威胁你了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 921,
+        "media_key": "3_2118342411235868672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXdMxZbwAA1N9f.jpg",
+        "width": 1320
+      },
+      {
+        "height": 901,
+        "media_key": "3_2118342411206475776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXdMxSbQAA68Xr.jpg",
+        "width": 960
+      },
+      {
+        "height": 948,
+        "media_key": "3_2118342411235852288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXdMxZbgAAHhnb.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "conversation_id": "2118357417713074671",
+        "created_at": "2026-11-05T16:25:41.000Z",
+        "display_text_range": [
+          10,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T17:25:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118379234884460567"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1824369572558016516",
+              "start": 0,
+              "username": "sama_ybp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118379234884460567",
+        "in_reply_to_user_id": "1824369572558016516",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118357417713074671",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sama_ybp 哪里威胁你了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118342411235868672",
+            "3_2118342411206475776",
+            "3_2118342411235852288"
+          ]
+        },
+        "author_id": "1824369572558016516",
+        "conversation_id": "2118357417713074671",
+        "created_at": "2026-11-05T14:59:00.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T15:59:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118357417713074671"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uAdK0QTzw3",
+              "end": 37,
+              "expanded_url": "https://x.com/sama_ybp/status/2118357417713074671/photo/1",
+              "media_key": "3_2118342411235868672",
+              "start": 14,
+              "url": "https://t.co/uAdK0QTzw3"
+            },
+            {
+              "display_url": "pic.x.com/uAdK0QTzw3",
+              "end": 37,
+              "expanded_url": "https://x.com/sama_ybp/status/2118357417713074671/photo/1",
+              "media_key": "3_2118342411206475776",
+              "start": 14,
+              "url": "https://t.co/uAdK0QTzw3"
+            },
+            {
+              "display_url": "pic.x.com/uAdK0QTzw3",
+              "end": 37,
+              "expanded_url": "https://x.com/sama_ybp/status/2118357417713074671/photo/1",
+              "media_key": "3_2118342411235852288",
+              "start": 14,
+              "url": "https://t.co/uAdK0QTzw3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118357417713074671",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118342411235868672"
+          },
+          {
+            "media_key": "3_2118342411206475776"
+          },
+          {
+            "media_key": "3_2118342411235852288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 29030,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这人有点坏了吧……\n😢😭😭 https://t.co/uAdK0QTzw3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2118379234884460567",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 601,
+          "following_count": 577,
+          "like_count": 27680,
+          "listed_count": 0,
+          "media_count": 1886,
+          "tweet_count": 6043
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-16T08:56:36.000Z",
+        "description": "🎓 08｜SWE在读\n持续订阅OpenAI200Pro｜雅思7.0\n制作梗图.\n如果有侵权冒犯请私信我删除.",
+        "id": "1824369572558016516",
+        "is_identity_verified": false,
+        "location": "0.1m",
+        "most_recent_tweet_id": "2118363812160233612",
+        "name": "Alice",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1824369572558016516/1793363635",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103866108075974656/vMXdZbjy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3924,
+          "following_count": 1720,
+          "like_count": 14310,
+          "listed_count": 1,
+          "media_count": 1127,
+          "tweet_count": 9806
+        },
+        "url": "",
+        "username": "sama_ybp",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111258252138958848"
+      ],
+      "media_source_tweet_id": [
+        "2111258257759330316"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2111381932101759224",
+    "created_at": "2026-10-17T09:00:54.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T10:00:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111381932101759224"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1657055349982244865",
+          "start": 3,
+          "username": "Glagagapot"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/yiN5Z6tiHo",
+          "end": 66,
+          "expanded_url": "https://x.com/Glagagapot/status/2111258257759330316/photo/1",
+          "media_key": "3_2111258252138958848",
+          "start": 43,
+          "url": "https://t.co/yiN5Z6tiHo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111381932101759224",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111258252138958848"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111258257759330316",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Glagagapot: 我真受不了椰树的包装，笑死我了。。。。。。。。。。。 https://t.co/yiN5Z6tiHo"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111258252138958848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUyyMcPa0AA-Zgl.jpg",
+        "width": 1537
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111258252138958848"
+          ],
+          "media_source_tweet_id": [
+            "2111258257759330316"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2111381932101759224",
+        "created_at": "2026-10-17T09:00:54.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T10:00:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111381932101759224"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1657055349982244865",
+              "start": 3,
+              "username": "Glagagapot"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/yiN5Z6tiHo",
+              "end": 66,
+              "expanded_url": "https://x.com/Glagagapot/status/2111258257759330316/photo/1",
+              "media_key": "3_2111258252138958848",
+              "start": 43,
+              "url": "https://t.co/yiN5Z6tiHo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111381932101759224",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111258252138958848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111258257759330316",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Glagagapot: 我真受不了椰树的包装，笑死我了。。。。。。。。。。。 https://t.co/yiN5Z6tiHo"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111258252138958848"
+          ]
+        },
+        "author_id": "1657055349982244865",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2111258257759330316",
+        "created_at": "2026-10-17T00:49:28.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T01:49:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111258257759330316"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yiN5Z6tiHo",
+              "end": 50,
+              "expanded_url": "https://x.com/Glagagapot/status/2111258257759330316/photo/1",
+              "media_key": "3_2111258252138958848",
+              "start": 27,
+              "url": "https://t.co/yiN5Z6tiHo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111258257759330316",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111258252138958848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 24,
+          "impression_count": 101750,
+          "like_count": 503,
+          "quote_count": 5,
+          "reply_count": 101,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "我真受不了椰树的包装，笑死我了。。。。。。。。。。。 https://t.co/yiN5Z6tiHo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2111381932101759224",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 600,
+          "following_count": 565,
+          "like_count": 25676,
+          "listed_count": 1,
+          "media_count": 1709,
+          "tweet_count": 5549
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-12T16:09:28.000Z",
+        "description": "有蛇爱鸟岁静Canadian，我什么都不知道因为头像是我本人",
+        "id": "1657055349982244865",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111347142229217743",
+        "name": "嘎嘎的堡",
+        "pinned_tweet_id": "2013048657990312418",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1657055349982244865/1779678822",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108435039507951616/U_S4SFJv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2137,
+          "following_count": 1068,
+          "like_count": 93516,
+          "listed_count": 7,
+          "media_count": 2646,
+          "tweet_count": 30810
+        },
+        "url": "",
+        "username": "Glagagapot",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "conversation_id": "2116460584803967199",
+    "created_at": "2026-10-31T10:56:29.000Z",
+    "display_text_range": [
+      12,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T11:56:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116484447818436770"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1629688479805489152",
+          "start": 0,
+          "username": "fucknimade"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116484447818436770",
+    "in_reply_to_user_id": "1629688479805489152",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116460584803967199",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fucknimade 我看成了文人"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7898,
+        "height": 1568,
+        "media_key": "13_2116460542647042048",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116460542647042048/img/HySfxHzGk48gEkGi.jpg",
+        "public_metrics": {
+          "view_count": 72
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116460542647042048/vid/avc1/888x1568/H5WhElJBVUxSkEqK.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116460542647042048/vid/avc1/320x564/19egAUy2x75s6Bod.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116460542647042048/vid/avc1/720x1270/Mpc2mXiS62J3CO1u.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116460542647042048/vid/avc1/480x846/wv3MG-ES21OUNwf-.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116460542647042048/pl/4JuMfIy6eMj3Pqg8.m3u8"
+          }
+        ],
+        "width": 888
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "conversation_id": "2116460584803967199",
+        "created_at": "2026-10-31T10:56:29.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T11:56:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116484447818436770"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1629688479805489152",
+              "start": 0,
+              "username": "fucknimade"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116484447818436770",
+        "in_reply_to_user_id": "1629688479805489152",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116460584803967199",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fucknimade 我看成了文人"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116460542647042048"
+          ]
+        },
+        "author_id": "1629688479805489152",
+        "conversation_id": "2116460584803967199",
+        "created_at": "2026-10-31T09:21:40.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T10:21:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116460584803967199"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/92dDvYyX1i",
+              "end": 31,
+              "expanded_url": "https://x.com/fucknimade/status/2116460584803967199/video/1",
+              "media_key": "13_2116460542647042048",
+              "start": 8,
+              "url": "https://t.co/92dDvYyX1i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116460584803967199",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2116460542647042048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 343,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "尊重中国女人😡 https://t.co/92dDvYyX1i"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2116484447818436770",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 602,
+          "following_count": 575,
+          "like_count": 27104,
+          "listed_count": 0,
+          "media_count": 1830,
+          "tweet_count": 5915
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-26T03:43:13.000Z",
+        "description": "爱理是你的网络天使，你可以选择在乎爱理，或者践踏爱理/丁香@AiriandLilac\n🚪99纯绿/互关查成分",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 29,
+                "username": "AiriandLilac"
+              }
+            ]
+          }
+        },
+        "id": "1629688479805489152",
+        "is_identity_verified": false,
+        "location": "妈妈的子宫里",
+        "most_recent_tweet_id": "2116484051200807055",
+        "name": "爱理",
+        "pinned_tweet_id": "2115123750459101412",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1629688479805489152/1792738265",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113523538196054016/eLRc5MTG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 170,
+          "following_count": 138,
+          "like_count": 4956,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 1131
+        },
+        "url": "",
+        "username": "fucknimade",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
