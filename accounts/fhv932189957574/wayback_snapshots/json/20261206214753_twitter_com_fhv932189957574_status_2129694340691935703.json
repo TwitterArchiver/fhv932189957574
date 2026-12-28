@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "conversation_id": "2129250696319160753",
+    "created_at": "2026-12-06T21:47:53.000Z",
+    "display_text_range": [
+      8,
+      132
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T22:47:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129694340691935703"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2101318474404683777",
+          "start": 0,
+          "username": "pteqwb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129694340691935703",
+    "in_reply_to_user_id": "2101318474404683777",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129250696319160753",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@pteqwb 叫你妈，你看不去就别看啊，你自己写啊，你凭什么要求他人写你想看的，他妈的本来就不是你的世界啊，这个世界凭什么属于女性，当你说世界不属于女性时，这个世界如果不不属于女性岂不是亏了，别人的作品就是别人的世界啊，别人的作品为什么是你的世界，就喜欢要求别人"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "conversation_id": "2129250696319160753",
+        "created_at": "2026-12-06T21:47:53.000Z",
+        "display_text_range": [
+          8,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T22:47:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129694340691935703"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2101318474404683777",
+              "start": 0,
+              "username": "pteqwb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129694340691935703",
+        "in_reply_to_user_id": "2101318474404683777",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129250696319160753",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pteqwb 叫你妈，你看不去就别看啊，你自己写啊，你凭什么要求他人写你想看的，他妈的本来就不是你的世界啊，这个世界凭什么属于女性，当你说世界不属于女性时，这个世界如果不不属于女性岂不是亏了，别人的作品就是别人的世界啊，别人的作品为什么是你的世界，就喜欢要求别人"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2101318474404683777",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+              "id": "1557697121477832705",
+              "name": "Publisher & News Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sociology",
+              "id": "1088163371365482496",
+              "name": "Sociology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1278093262406815744",
+              "name": "Fields of study"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          }
+        ],
+        "conversation_id": "2129250696319160753",
+        "created_at": "2026-12-05T16:25:00.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T17:25:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129250696319160753"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129250696319160753",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1899,
+          "like_count": 45,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "我感觉以后会看不下去很多著名作品\n\n不仅限文学、电影、艺术\n\n在哲学社会学一些作品我也完全看不下去\n\n彻底理解了那是他们的世界不是我的世界\n\n这个世界从来没有真正属于过女性🥹"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2129694340691935703",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 602,
+          "following_count": 589,
+          "like_count": 30259,
+          "listed_count": 0,
+          "media_count": 2027,
+          "tweet_count": 6669
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-19T14:34:46.000Z",
+        "description": "社会观察｜现实吐槽｜风是自由的\n不讨好任何人，也不求任何人理解",
+        "id": "2101318474404683777",
+        "is_identity_verified": false,
+        "location": "0.01km",
+        "most_recent_tweet_id": "2129469638941544942",
+        "name": "风间澈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2101318474404683777/1796485060",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101319188069650432/xs4kQGo9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9128,
+          "following_count": 7534,
+          "like_count": 1685,
+          "listed_count": 7,
+          "media_count": 567,
+          "tweet_count": 4030
+        },
+        "url": "",
+        "username": "pteqwb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

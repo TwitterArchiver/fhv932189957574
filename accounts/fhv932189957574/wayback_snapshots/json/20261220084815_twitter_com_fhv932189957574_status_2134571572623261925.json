@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "conversation_id": "2134527417779655125",
+    "created_at": "2026-12-20T08:48:15.000Z",
+    "display_text_range": [
+      15,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-20T09:48:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134571572623261925"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1790448736629301248",
+          "start": 0,
+          "username": "xijinping_bot"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134571572623261925",
+    "in_reply_to_user_id": "1790448736629301248",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134527417779655125",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xijinping_bot 在你妈呢在在在，在干你妈"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 149349,
+        "height": 1920,
+        "media_key": "13_2134374379715018752",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2134374379715018752/img/G5TMsYoklRH84Bol.jpg",
+        "public_metrics": {
+          "view_count": 71511
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134374379715018752/vid/avc1/1080x1920/8mJ040cZxcNALq59.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134374379715018752/vid/avc1/320x568/aGohIHQgvZvXi8zK.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134374379715018752/vid/avc1/480x852/RdNIZpOG6XqTNWon.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134374379715018752/vid/avc1/720x1280/BQVb6PD3cRE0dT5k.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2134374379715018752/pl/6t6sDDNTqMT1zVKR.m3u8?v=cfc"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "conversation_id": "2134527417779655125",
+        "created_at": "2026-12-20T08:48:15.000Z",
+        "display_text_range": [
+          15,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T09:48:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134571572623261925"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1790448736629301248",
+              "start": 0,
+              "username": "xijinping_bot"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134571572623261925",
+        "in_reply_to_user_id": "1790448736629301248",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134527417779655125",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xijinping_bot 在你妈呢在在在，在干你妈"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2134374379715018752"
+          ],
+          "media_source_tweet_id": [
+            "2134374501945344341"
+          ]
+        },
+        "author_id": "1790448736629301248",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2134527417779655125",
+        "created_at": "2026-12-20T05:52:48.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T06:52:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134527417779655125"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dsXrwE6bso",
+              "end": 86,
+              "expanded_url": "https://x.com/Despite_zmw/status/2134374501945344341/video/1",
+              "media_key": "13_2134374379715018752",
+              "start": 63,
+              "url": "https://t.co/dsXrwE6bso"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134527417779655125",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2134374379715018752"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1775,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "卧槽这ai在模仿人类女人，上一个这么让人恶心的还是好男孩恶堕成黄毛精神小伙🤮🤢🤢打字的时候我都不敢放，太膈应了，这个没法要了 https://t.co/dsXrwE6bso"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2134571572623261925",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 613,
+          "following_count": 594,
+          "like_count": 32921,
+          "listed_count": 0,
+          "media_count": 2096,
+          "tweet_count": 7136
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-14T18:27:07.000Z",
+        "description": "大胆假设，小心实验/好同志 @AlexJINDER/@MZ9DOO\n\n金主@YuqingLi0521",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 14,
+                "username": "AlexJINDER"
+              },
+              {
+                "end": 33,
+                "start": 26,
+                "username": "MZ9DOO"
+              },
+              {
+                "end": 50,
+                "start": 37,
+                "username": "YuqingLi0521"
+              }
+            ]
+          }
+        },
+        "id": "1790448736629301248",
+        "is_identity_verified": false,
+        "location": "克里姆林宫",
+        "most_recent_tweet_id": "2134570750879154663",
+        "name": "德谟克拉西⚒",
+        "pinned_tweet_id": "2128322475570414077",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1790448736629301248/1793575964",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2134168667252244480/jyh53gmJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3685,
+          "following_count": 1927,
+          "like_count": 47341,
+          "listed_count": 18,
+          "media_count": 2042,
+          "tweet_count": 37693
+        },
+        "url": "",
+        "username": "xijinping_bot",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

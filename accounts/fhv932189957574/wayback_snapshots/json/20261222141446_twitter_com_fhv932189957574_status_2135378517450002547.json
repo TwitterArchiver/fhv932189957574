@@ -1,0 +1,454 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "conversation_id": "2135328152918634553",
+    "created_at": "2026-12-22T14:14:46.000Z",
+    "display_text_range": [
+      27,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T15:14:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135378517450002547"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1613537005115437056",
+          "start": 0,
+          "username": "lantianws"
+        },
+        {
+          "end": 26,
+          "id": "932846225811894277",
+          "start": 11,
+          "username": "ironsaga_staff"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135378517450002547",
+    "in_reply_to_user_id": "1613537005115437056",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135328152918634553",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lantianws @ironsaga_staff 我草这Sb喜欢抄人终于被抄了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1020,
+        "media_key": "3_2135327549337329664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaI1F7lbYAAkHOM.jpg",
+        "width": 1400
+      },
+      {
+        "height": 818,
+        "media_key": "3_2135327549291208704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaI1F7aboAA0wTN.jpg",
+        "width": 1052
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "conversation_id": "2135328152918634553",
+        "created_at": "2026-12-22T14:14:46.000Z",
+        "display_text_range": [
+          27,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T15:14:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135378517450002547"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1613537005115437056",
+              "start": 0,
+              "username": "lantianws"
+            },
+            {
+              "end": 26,
+              "id": "932846225811894277",
+              "start": 11,
+              "username": "ironsaga_staff"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135378517450002547",
+        "in_reply_to_user_id": "1613537005115437056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135328152918634553",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lantianws @ironsaga_staff 我草这Sb喜欢抄人终于被抄了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135327549337329664",
+            "3_2135327549291208704"
+          ]
+        },
+        "author_id": "1613537005115437056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile gaming",
+              "id": "847527946864607232",
+              "name": "Mobile gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "Video Game Hardware",
+              "id": "79",
+              "name": "Video Game Hardware"
+            },
+            "entity": {
+              "description": "Mobile gaming",
+              "id": "847527946864607232",
+              "name": "Mobile gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Mobile gaming",
+              "id": "847527946864607232",
+              "name": "Mobile gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Video Game Hardware",
+              "id": "1070028376662888448",
+              "name": "Console gaming"
+            }
+          }
+        ],
+        "conversation_id": "2135328152918634553",
+        "created_at": "2026-12-22T10:54:38.000Z",
+        "display_text_range": [
+          0,
+          177
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T11:54:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135328152918634553"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 151,
+              "id": "932846225811894277",
+              "start": 136,
+              "username": "ironsaga_staff"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VlzysXmz9b",
+              "end": 201,
+              "expanded_url": "https://x.com/lantianws/status/2135328152918634553/photo/1",
+              "media_key": "3_2135327549337329664",
+              "start": 178,
+              "url": "https://t.co/VlzysXmz9b"
+            },
+            {
+              "display_url": "pic.x.com/VlzysXmz9b",
+              "end": 201,
+              "expanded_url": "https://x.com/lantianws/status/2135328152918634553/photo/2",
+              "media_key": "3_2135327549291208704",
+              "start": 178,
+              "url": "https://t.co/VlzysXmz9b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135328152918634553",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2135327549337329664"
+          },
+          {
+            "media_key": "3_2135327549291208704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 151,
+                "id": "932846225811894277",
+                "start": 136,
+                "username": "ironsaga_staff"
+              },
+              {
+                "end": 345,
+                "id": "1714580962569588736",
+                "start": 333,
+                "username": "deepseek_ai"
+              }
+            ]
+          },
+          "text": "离谱，社区明文 CC BY-NC-SA 4.0（严禁商用）的 DeepSeek娘「蓝色大肥鱼」，直接被手游《机动战队大作战》（游戏公国 GameDuchy）魔改成低胸抽卡机师「鲸歌」，右下角还大大方方打上了自家的 © GAMEDUCHY。\n\n而且不止 B站，他们日服官号 @ironsaga_staff 抢先 18 分钟就同步端上 X 了：\n- 呆毛 + 侧鲸鱼耳鳍 + 蓝宝石领结 + 蓝白女仆围裙（下摆印着同款喷水蓝色小鲸鱼）+ 上翘大鲸尾\n- 设定直写「超级通用人工智能」「慢性子」「超级AGI，已经部署」\n- 好感度礼物直接叫「碳水充能碗」（日服「炭水化物スタミナ丼」）——原封不动照搬社区大肥鱼炫白饭烧 Token 的独家二创梗\n\n游戏公国（杭州玉尊）跟 @deepseek_ai 同在杭州，没见任何官方联动，也没见原案上善无形与 ZipZipPipe 的商用授权公示，白嫖开源非商用二创去卖卡，吃相太难看了。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 8667,
+          "like_count": 24,
+          "quote_count": 1,
+          "reply_count": 10,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "离谱，社区明文 CC BY-NC-SA 4.0（严禁商用）的 DeepSeek娘「蓝色大肥鱼」，直接被手游《机动战队大作战》（游戏公国 GameDuchy）魔改成低胸抽卡机师「鲸歌」，右下角还大大方方打上了自家的 © GAMEDUCHY。\n\n而且不止 B站，他们日服官号 @ironsaga_staff 抢先 18 分钟就同步端上 X 了：\n- 呆毛 + https://t.co/VlzysXmz9b"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2135378517450002547",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 620,
+          "following_count": 601,
+          "like_count": 33078,
+          "listed_count": 0,
+          "media_count": 2109,
+          "tweet_count": 7217
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-12T14:03:03.000Z",
+        "description": "耀于星辰\n是一名AIGC创作者\nantigravity-cn-community联合组织维护者,维护Antigravity-Chinese-Localization I18汉化插件",
+        "id": "1613537005115437056",
+        "is_identity_verified": true,
+        "location": "香港",
+        "most_recent_tweet_id": "2135375693160779895",
+        "name": "蓝天 LANTIANWS",
+        "pinned_tweet_id": "2135034217591656455",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1613537005115437056/1788177387",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094393560321929217/tEsYkcZy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54,
+          "following_count": 17,
+          "like_count": 870,
+          "listed_count": 0,
+          "media_count": 100,
+          "tweet_count": 191
+        },
+        "url": "",
+        "username": "lantianws",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-11-21T05:40:46.000Z",
+        "description": "ロボット×美少女！軽快な操作感と迫力のあるエフェクトによる唯一無二の二次元ロボットバトルを今まさに体験せよ！\n公式サイト：https://t.co/M46Qn2WlPs\n公式Discord：https://t.co/bN7TmzBgSC\nお問い合わせ：cs@gameduchy.com",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "jp.iron-saga.com",
+                "end": 84,
+                "expanded_url": "http://jp.iron-saga.com/",
+                "start": 61,
+                "url": "https://t.co/M46Qn2WlPs"
+              },
+              {
+                "display_url": "discord.com/invite/D5PAZjd…",
+                "end": 118,
+                "expanded_url": "https://discord.com/invite/D5PAZjdDJQ",
+                "start": 95,
+                "url": "https://t.co/bN7TmzBgSC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "jp.iron-saga.com",
+                "end": 23,
+                "expanded_url": "http://jp.iron-saga.com/",
+                "start": 0,
+                "url": "https://t.co/M46Qn2WlPs"
+              }
+            ]
+          }
+        },
+        "id": "932846225811894277",
+        "is_identity_verified": false,
+        "location": "日本",
+        "most_recent_tweet_id": "2135298538838089934",
+        "name": "機動戦隊アイアンサーガ公式",
+        "pinned_tweet_id": "2127674064458092688",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/932846225811894277/1715762019",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1790645453056253952/ZW-98tLf_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 89439,
+          "following_count": 142,
+          "like_count": 1567,
+          "listed_count": 342,
+          "media_count": 3510,
+          "tweet_count": 5774
+        },
+        "url": "https://t.co/M46Qn2WlPs",
+        "username": "ironsaga_staff",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "conversation_id": "2131192663609069693",
+    "created_at": "2026-12-11T18:53:29.000Z",
+    "display_text_range": [
+      75,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T19:53:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131462391284240632"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2015412213260152832",
+          "start": 0,
+          "username": "NightBracelona"
+        },
+        {
+          "end": 30,
+          "id": "1804721568955912192",
+          "start": 16,
+          "username": "tart_egg25188"
+        },
+        {
+          "end": 45,
+          "id": "2025846236339900416",
+          "start": 31,
+          "username": "collageboys01"
+        },
+        {
+          "end": 61,
+          "id": "2061067995179593728",
+          "start": 46,
+          "username": "Latinfamil8fh9"
+        },
+        {
+          "end": 74,
+          "id": "2107565953353441280",
+          "start": 62,
+          "username": "RichWang013"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131462391284240632",
+    "in_reply_to_user_id": "2015412213260152832",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131192663609069693",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NightBracelona @tart_egg25188 @collageboys01 @Latinfamil8fh9 @RichWang013 傻逼蛋蛋，大份"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [tart_egg25188].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "tart_egg25188",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "tart_egg25188"
+    },
+    {
+      "detail": "User has been suspended: [collageboys01].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "collageboys01",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "collageboys01"
+    },
+    {
+      "detail": "User has been suspended: [Latinfamil8fh9].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "Latinfamil8fh9",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "Latinfamil8fh9"
+    },
+    {
+      "detail": "User has been suspended: [RichWang013].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "RichWang013",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "RichWang013"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "conversation_id": "2131192663609069693",
+        "created_at": "2026-12-11T18:53:29.000Z",
+        "display_text_range": [
+          75,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T19:53:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131462391284240632"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2015412213260152832",
+              "start": 0,
+              "username": "NightBracelona"
+            },
+            {
+              "end": 30,
+              "id": "1804721568955912192",
+              "start": 16,
+              "username": "tart_egg25188"
+            },
+            {
+              "end": 45,
+              "id": "2025846236339900416",
+              "start": 31,
+              "username": "collageboys01"
+            },
+            {
+              "end": 61,
+              "id": "2061067995179593728",
+              "start": 46,
+              "username": "Latinfamil8fh9"
+            },
+            {
+              "end": 74,
+              "id": "2107565953353441280",
+              "start": 62,
+              "username": "RichWang013"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131462391284240632",
+        "in_reply_to_user_id": "2015412213260152832",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131192663609069693",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NightBracelona @tart_egg25188 @collageboys01 @Latinfamil8fh9 @RichWang013 傻逼蛋蛋，大份"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2015412213260152832",
+        "conversation_id": "2131192663609069693",
+        "created_at": "2026-12-11T01:01:41.000Z",
+        "display_text_range": [
+          0,
+          182
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T02:01:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131192663609069693"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 33,
+              "id": "1804721568955912192",
+              "start": 19,
+              "username": "tart_egg25188"
+            },
+            {
+              "end": 115,
+              "id": "2025846236339900416",
+              "start": 101,
+              "username": "collageboys01"
+            },
+            {
+              "end": 143,
+              "id": "2061067995179593728",
+              "start": 128,
+              "username": "Latinfamil8fh9"
+            },
+            {
+              "end": 173,
+              "id": "2107565953353441280",
+              "start": 161,
+              "username": "RichWang013"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131192663609069693",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 33,
+                "id": "1804721568955912192",
+                "start": 19,
+                "username": "tart_egg25188"
+              },
+              {
+                "end": 115,
+                "id": "2025846236339900416",
+                "start": 101,
+                "username": "collageboys01"
+              },
+              {
+                "end": 143,
+                "id": "2061067995179593728",
+                "start": 128,
+                "username": "Latinfamil8fh9"
+              },
+              {
+                "end": 173,
+                "id": "2107565953353441280",
+                "start": 161,
+                "username": "RichWang013"
+              },
+              {
+                "end": 198,
+                "id": "3081045821",
+                "start": 188,
+                "username": "Ocean_Yu1"
+              },
+              {
+                "end": 223,
+                "id": "1951833309342052352",
+                "start": 211,
+                "username": "HenryLin511"
+              },
+              {
+                "end": 246,
+                "id": "2059699888640946176",
+                "start": 237,
+                "username": "hugme517"
+              },
+              {
+                "end": 276,
+                "id": "2055478292732694528",
+                "start": 265,
+                "username": "cyeezzzhfx"
+              },
+              {
+                "end": 303,
+                "id": "2098375654219911168",
+                "start": 292,
+                "username": "guanzkmx2w"
+              },
+              {
+                "end": 339,
+                "id": "1804721568955912192",
+                "start": 325,
+                "username": "tart_egg25188"
+              },
+              {
+                "end": 364,
+                "id": "1028995292153049090",
+                "start": 354,
+                "username": "kykylin77"
+              },
+              {
+                "end": 395,
+                "id": "923757250551967744",
+                "start": 384,
+                "username": "0xEthan666"
+              },
+              {
+                "end": 434,
+                "id": "1500376823217094656",
+                "start": 420,
+                "username": "zhangmingran3"
+              },
+              {
+                "end": 463,
+                "id": "1775406438216814592",
+                "start": 447,
+                "username": "zhngkn414984690"
+              }
+            ]
+          },
+          "text": "中推区这次封号潮仍然没有褪去，连蛋蛋（@tart_egg25188 )昨天都被封禁了，真的不知道是什么人一直在举报\n\n以下是我最新总结的中推区万粉以上被封号的名单，大家可以随时查看他们是否回归\n\n拾光 @collageboys01，55,821 粉\n小铁 @Latinfamil8fh9，48,991 粉\n王瑞驰Rich @RichWang013，16,048 粉\nX富厂长 @Ocean_Yu1，13,014 粉\n杨伟 @HenryLin511，10,887 粉\n查特猫 @hugme517，10,656 粉\nSilas Ye @cyeezzzhfx，10,281 粉\n进击的小关 @guanzkmx2w，10,145 粉\n蛋姐 egg tart @tart_egg25188，22,820 粉\n洞子哥O @kykylin77，22,784 粉\n0xEthan伊森 @0xEthan666，约 17,017 粉\nEdmund 30岁退休 @zhangmingran3，16,656 粉\n张卡 @zhngkn414984690，13,119 粉\n饺子 @Qiyaqiyoo，11,879 粉\n\n祝他们早日王者归来🙏"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 2800,
+          "like_count": 40,
+          "quote_count": 0,
+          "reply_count": 14,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "中推区这次封号潮仍然没有褪去，连蛋蛋（@tart_egg25188 )昨天都被封禁了，真的不知道是什么人一直在举报\n\n以下是我最新总结的中推区万粉以上被封号的名单，大家可以随时查看他们是否回归\n\n拾光 @collageboys01，55,821 粉\n小铁 @Latinfamil8fh9，48,991 粉\n王瑞驰Rich @RichWang013，16,048 粉"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2131462391284240632",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 604,
+          "following_count": 589,
+          "like_count": 31385,
+          "listed_count": 0,
+          "media_count": 2049,
+          "tweet_count": 6854
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-25T13:11:40.000Z",
+        "description": "We are the world\n分享平凡的日常以及真实的见解\nAi ｜ 互关 ｜ OKX｜机场运行服务与管理 ｜谈天说地 ｜Ally",
+        "id": "2015412213260152832",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131451927728898300",
+        "name": "NightBracelona",
+        "pinned_tweet_id": "2104929568088096861",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2015412213260152832/1779100569",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056322675795259392/R9DPBKps_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7101,
+          "following_count": 7037,
+          "like_count": 11144,
+          "listed_count": 3,
+          "media_count": 164,
+          "tweet_count": 4692
+        },
+        "url": "",
+        "username": "NightBracelona",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

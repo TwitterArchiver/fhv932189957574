@@ -1,0 +1,368 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131390671240232960"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "conversation_id": "2130987375665021148",
+    "created_at": "2026-12-11T14:08:31.000Z",
+    "display_text_range": [
+      20,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T15:08:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131390676223107497"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2042068903174578176",
+          "start": 0,
+          "username": "chenpa528"
+        },
+        {
+          "end": 20,
+          "id": "1984665551533457409",
+          "start": 11,
+          "username": "R_Jay223"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Y2itfVvBnv",
+          "end": 44,
+          "expanded_url": "https://x.com/fhv932189957574/status/2131390676223107497/photo/1",
+          "media_key": "3_2131390671240232960",
+          "start": 21,
+          "url": "https://t.co/Y2itfVvBnv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131390676223107497",
+    "in_reply_to_user_id": "2042068903174578176",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2131390671240232960"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131177622604571053",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chenpa528 @R_Jay223 https://t.co/Y2itfVvBnv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 364,
+        "media_key": "3_2131390671240232960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZQ4hdzbAAAbp2u.jpg",
+        "width": 360
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131390671240232960"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "conversation_id": "2130987375665021148",
+        "created_at": "2026-12-11T14:08:31.000Z",
+        "display_text_range": [
+          20,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T15:08:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131390676223107497"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2042068903174578176",
+              "start": 0,
+              "username": "chenpa528"
+            },
+            {
+              "end": 20,
+              "id": "1984665551533457409",
+              "start": 11,
+              "username": "R_Jay223"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Y2itfVvBnv",
+              "end": 44,
+              "expanded_url": "https://x.com/fhv932189957574/status/2131390676223107497/photo/1",
+              "media_key": "3_2131390671240232960",
+              "start": 21,
+              "url": "https://t.co/Y2itfVvBnv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131390676223107497",
+        "in_reply_to_user_id": "2042068903174578176",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2131390671240232960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131177622604571053",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chenpa528 @R_Jay223 https://t.co/Y2itfVvBnv"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2042068903174578176",
+        "conversation_id": "2130987375665021148",
+        "created_at": "2026-12-11T00:01:55.000Z",
+        "display_text_range": [
+          10,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T01:01:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131177622604571053"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1984665551533457409",
+              "start": 0,
+              "username": "R_Jay223"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131177622604571053",
+        "in_reply_to_user_id": "1984665551533457409",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 119454,
+          "like_count": 2194,
+          "quote_count": 9,
+          "reply_count": 54,
+          "retweet_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131155022469837169",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@R_Jay223 我们国家的蔡徐坤先生，可以碾压他们。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2131390676223107497",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 604,
+          "following_count": 590,
+          "like_count": 31280,
+          "listed_count": 0,
+          "media_count": 2047,
+          "tweet_count": 6840
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-09T02:35:55.000Z",
+        "description": "反女权｜男权群✨https://t.co/YclxSAKY5i\n捞女游戏：https://t.co/C07mIvmSAu",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/chenge888com",
+                "end": 31,
+                "expanded_url": "http://t.me/chenge888com",
+                "start": 8,
+                "url": "https://t.co/YclxSAKY5i"
+              },
+              {
+                "display_url": "chenge888.com/game",
+                "end": 60,
+                "expanded_url": "http://chenge888.com/game",
+                "start": 37,
+                "url": "https://t.co/C07mIvmSAu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "chenge888.com/freeze",
+                "end": 23,
+                "expanded_url": "https://chenge888.com/freeze",
+                "start": 0,
+                "url": "https://t.co/7olDXyMnq3"
+              }
+            ]
+          }
+        },
+        "id": "2042068903174578176",
+        "is_identity_verified": false,
+        "location": "冻结解封👉",
+        "most_recent_tweet_id": "2131369944780783693",
+        "name": "陈哥",
+        "pinned_tweet_id": "2130545758797718014",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2042068903174578176/1790827422",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124117657704439808/br1rBfdJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4082,
+          "following_count": 618,
+          "like_count": 39,
+          "listed_count": 13,
+          "media_count": 375,
+          "tweet_count": 1077
+        },
+        "url": "https://t.co/7olDXyMnq3",
+        "username": "chenpa528",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-01T16:55:30.000Z",
+        "description": "",
+        "id": "1984665551533457409",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131378043310821492",
+        "name": "R_Jay223",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1984665617044291587/NTLao0sG_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 45,
+          "like_count": 13973,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 142
+        },
+        "url": "",
+        "username": "R_Jay223",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

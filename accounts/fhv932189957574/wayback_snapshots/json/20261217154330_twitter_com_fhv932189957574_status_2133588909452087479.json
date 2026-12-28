@@ -1,0 +1,393 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2133464952023154688"
+      ],
+      "media_source_tweet_id": [
+        "2133465958677446958"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "conversation_id": "2133588909452087479",
+    "created_at": "2026-12-17T15:43:30.000Z",
+    "display_text_range": [
+      0,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T16:43:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133588909452087479"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1918274202580467713",
+          "start": 3,
+          "username": "CyberKanjousen"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/jU3lqeRXhK",
+          "end": 90,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2133465958677446958/photo/1",
+          "media_key": "16_2133464952023154688",
+          "start": 67,
+          "url": "https://t.co/jU3lqeRXhK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133588909452087479",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2133464952023154688"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 44
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133465958677446958",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CyberKanjousen: 我现在一看到这个 GIF 我就感觉心脏里仿佛有一只螺旋桨开始转动起来狠狠地切割心脏里的肉…… https://t.co/jU3lqeRXhK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 240,
+        "media_key": "16_2133464952023154688",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZuXEf4WAAATd18.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZuXEf4WAAATd18.mp4"
+          }
+        ],
+        "width": 252
+      },
+      {
+        "height": 1872,
+        "media_key": "3_2133465567226974208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZuXoTsXUAAd6Zh.jpg",
+        "width": 1320
+      },
+      {
+        "height": 1882,
+        "media_key": "3_2133465577771397120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZuXo6-WcAAzrnd.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2133464952023154688"
+          ],
+          "media_source_tweet_id": [
+            "2133465958677446958"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "conversation_id": "2133588909452087479",
+        "created_at": "2026-12-17T15:43:30.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T16:43:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133588909452087479"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1918274202580467713",
+              "start": 3,
+              "username": "CyberKanjousen"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jU3lqeRXhK",
+              "end": 90,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2133465958677446958/photo/1",
+              "media_key": "16_2133464952023154688",
+              "start": 67,
+              "url": "https://t.co/jU3lqeRXhK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133588909452087479",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2133464952023154688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 44
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133465958677446958",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CyberKanjousen: 我现在一看到这个 GIF 我就感觉心脏里仿佛有一只螺旋桨开始转动起来狠狠地切割心脏里的肉…… https://t.co/jU3lqeRXhK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2133464952023154688",
+            "3_2133465567226974208",
+            "3_2133465577771397120"
+          ]
+        },
+        "author_id": "1918274202580467713",
+        "conversation_id": "2133465958677446958",
+        "created_at": "2026-12-17T07:34:57.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T08:34:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133465958677446958"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jU3lqeRXhK",
+              "end": 70,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2133465958677446958/photo/1",
+              "media_key": "16_2133464952023154688",
+              "start": 47,
+              "url": "https://t.co/jU3lqeRXhK"
+            },
+            {
+              "display_url": "pic.x.com/jU3lqeRXhK",
+              "end": 70,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2133465958677446958/photo/2",
+              "media_key": "3_2133465567226974208",
+              "start": 47,
+              "url": "https://t.co/jU3lqeRXhK"
+            },
+            {
+              "display_url": "pic.x.com/jU3lqeRXhK",
+              "end": 70,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2133465958677446958/photo/3",
+              "media_key": "3_2133465577771397120",
+              "start": 47,
+              "url": "https://t.co/jU3lqeRXhK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133465958677446958",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2133464952023154688"
+          },
+          {
+            "media_key": "3_2133465567226974208"
+          },
+          {
+            "media_key": "3_2133465577771397120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 247,
+          "impression_count": 106653,
+          "like_count": 1013,
+          "quote_count": 2,
+          "reply_count": 61,
+          "retweet_count": 44
+        },
+        "reply_settings": "everyone",
+        "text": "我现在一看到这个 GIF 我就感觉心脏里仿佛有一只螺旋桨开始转动起来狠狠地切割心脏里的肉…… https://t.co/jU3lqeRXhK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2133588909452087479",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 613,
+          "following_count": 590,
+          "like_count": 32427,
+          "listed_count": 0,
+          "media_count": 2074,
+          "tweet_count": 7017
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 妈妈是大肥鱼\n订阅解锁好友位 + 更多废话\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1CQC\n给我钱：https://t.co/OB4bJVjXDa\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 55,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 105,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 82,
+                "url": "https://t.co/OPEJHE1CQC"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 133,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 110,
+                "url": "https://t.co/OB4bJVjXDa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnLycZ"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2133572690686386531",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2122676140146118958",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129616695346315264/LbDaBszm_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27972,
+          "following_count": 905,
+          "like_count": 41826,
+          "listed_count": 43,
+          "media_count": 4559,
+          "tweet_count": 17276
+        },
+        "url": "https://t.co/s9lflnLycZ",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

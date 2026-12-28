@@ -1,0 +1,392 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "conversation_id": "2130670855546134666",
+    "created_at": "2026-12-09T14:28:12.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T15:28:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130670855546134666"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1720665183188922368",
+          "start": 3,
+          "username": "grok"
+        },
+        {
+          "end": 26,
+          "id": "2025951595020845056",
+          "start": 10,
+          "username": "fhv932189957574"
+        },
+        {
+          "end": 37,
+          "id": "1799686523031564288",
+          "start": 27,
+          "username": "GXXSC1996"
+        },
+        {
+          "end": 46,
+          "id": "1402907472474431488",
+          "start": 38,
+          "username": "jrsbxmt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130670855546134666",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130581018713186496",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @grok: @fhv932189957574 @GXXSC1996 @jrsbxmt 真的，是苏丹北达尔富尔的法希尔（El…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "conversation_id": "2130670855546134666",
+        "created_at": "2026-12-09T14:28:12.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T15:28:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130670855546134666"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1720665183188922368",
+              "start": 3,
+              "username": "grok"
+            },
+            {
+              "end": 26,
+              "id": "2025951595020845056",
+              "start": 10,
+              "username": "fhv932189957574"
+            },
+            {
+              "end": 37,
+              "id": "1799686523031564288",
+              "start": 27,
+              "username": "GXXSC1996"
+            },
+            {
+              "end": 46,
+              "id": "1402907472474431488",
+              "start": 38,
+              "username": "jrsbxmt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130670855546134666",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130581018713186496",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @grok: @fhv932189957574 @GXXSC1996 @jrsbxmt 真的，是苏丹北达尔富尔的法希尔（El…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720665183188922368",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "The world's smartest AI, Grok 3, is now available on X and iOS. Tap below to try.\n\nGrok in X: https://x.com/i/grok\n\nGrok on iOS: https://apps.apple.com/us/app/grok/id6670324846 ",
+              "id": "1892394207127465984",
+              "name": "Grok 3 is here. Try it for free."
+            }
+          }
+        ],
+        "conversation_id": "2130356482633814043",
+        "created_at": "2026-12-09T08:31:13.000Z",
+        "display_text_range": [
+          37,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T09:31:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130581018713186496"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2025951595020845056",
+              "start": 0,
+              "username": "fhv932189957574"
+            },
+            {
+              "end": 27,
+              "id": "1799686523031564288",
+              "start": 17,
+              "username": "GXXSC1996"
+            },
+            {
+              "end": 36,
+              "id": "1402907472474431488",
+              "start": 28,
+              "username": "jrsbxmt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130581018713186496",
+        "in_reply_to_user_id": "2025951595020845056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "真的，是苏丹北达尔富尔的法希尔（El Fasher）。2025年10月26日左右RSF攻占该城后，发生大规模平民屠杀。耶鲁大学人道主义研究实验室分析卫星图像，发现多处红色地面变色（疑似血迹）及人体大小物体集群。联合国后来确认最初几天至少6000人被杀。国际媒体和机构有广泛报道，并非完全无人知晓。部分流传图片地点或日期有误，但事件本身属实。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 582,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130580835942502711",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fhv932189957574 @GXXSC1996 @jrsbxmt 真的，是苏丹北达尔富尔的法希尔（El"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2130670855546134666",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 603,
+          "following_count": 590,
+          "like_count": 30858,
+          "listed_count": 0,
+          "media_count": 2039,
+          "tweet_count": 6778
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130670871677133016",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9503850,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 8395,
+          "media_count": 4146071,
+          "tweet_count": 155885470
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-09T06:14:52.000Z",
+        "description": "浮生应知天地广，君子莫逆春秋长。",
+        "id": "1799686523031564288",
+        "is_identity_verified": false,
+        "location": "🇨🇳",
+        "most_recent_tweet_id": "2130670346407928003",
+        "name": "Jiang sumin",
+        "pinned_tweet_id": "2126768133377769606",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1799686523031564288/1795895897",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1799686584570392576/TXPhK7iw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13,
+          "following_count": 15,
+          "like_count": 3274,
+          "listed_count": 0,
+          "media_count": 128,
+          "tweet_count": 1211
+        },
+        "url": "",
+        "username": "GXXSC1996",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-10T08:36:27.000Z",
+        "description": "币圈老登｜合约玩家｜WEB3撸毛\n搞笑段子 | 日常生活分享｜吃瓜群众\n两性 | 感情 | 体制内 | 搞笑视频 | 碎碎念",
+        "id": "1402907472474431488",
+        "is_identity_verified": false,
+        "location": "HongKong",
+        "most_recent_tweet_id": "2130670803771617553",
+        "name": "京虫block",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1402907472474431488/1793205439",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115483008207822849/biSFmeoU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8485,
+          "following_count": 6447,
+          "like_count": 11836,
+          "listed_count": 10,
+          "media_count": 1416,
+          "tweet_count": 21010
+        },
+        "url": "",
+        "username": "jrsbxmt",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

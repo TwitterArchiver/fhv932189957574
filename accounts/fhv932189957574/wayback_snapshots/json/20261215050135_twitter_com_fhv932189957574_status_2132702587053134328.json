@@ -1,0 +1,450 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television Show Genres",
+          "id": "22",
+          "name": "TV Genres"
+        },
+        "entity": {
+          "id": "1293297579778699264",
+          "name": "Variety TV"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Television",
+          "id": "1072937043393560576",
+          "name": "Television"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1293297579778699264",
+          "name": "Variety TV"
+        }
+      }
+    ],
+    "conversation_id": "2132702587053134328",
+    "created_at": "2026-12-15T05:01:35.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T06:01:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132702587053134328"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2108212238473375744",
+          "start": 3,
+          "username": "love2cai"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132702587053134328",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 90
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130920450469544416",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @love2cai: 一年级、一个假期、376张试卷，这样的童年究竟是什么样的？\n\n综艺《亲爱的小课桌》中，一位母亲辞去工作，专心监督儿子的学习，对孩子有着近乎苛刻的要求。\n\n然而，镜头前的孩子表现得十分拘谨，面对众人甚至不敢大胆开口表达自己。… https://t.co…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 228415,
+        "height": 1080,
+        "media_key": "13_2130508643355271169",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130508643355271169/img/3AMg2ECe6KvLHVWv.jpg",
+        "public_metrics": {
+          "view_count": 279240
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130508643355271169/vid/avc1/360x270/UUSZKzSTaP0jjfLe.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130508643355271169/pl/7lt4XnISzPdflCyE.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130508643355271169/vid/avc1/960x720/x9vjiq07n-FACJ-n.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130508643355271169/vid/avc1/1440x1080/yh5yDUzhIlteiRDY.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130508643355271169/vid/avc1/480x360/crApI5E_g62hAODu.mp4"
+          }
+        ],
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television Show Genres",
+              "id": "22",
+              "name": "TV Genres"
+            },
+            "entity": {
+              "id": "1293297579778699264",
+              "name": "Variety TV"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Television",
+              "id": "1072937043393560576",
+              "name": "Television"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1293297579778699264",
+              "name": "Variety TV"
+            }
+          }
+        ],
+        "conversation_id": "2132702587053134328",
+        "created_at": "2026-12-15T05:01:35.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T06:01:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132702587053134328"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2108212238473375744",
+              "start": 3,
+              "username": "love2cai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132702587053134328",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 90
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130920450469544416",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @love2cai: 一年级、一个假期、376张试卷，这样的童年究竟是什么样的？\n\n综艺《亲爱的小课桌》中，一位母亲辞去工作，专心监督儿子的学习，对孩子有着近乎苛刻的要求。\n\n然而，镜头前的孩子表现得十分拘谨，面对众人甚至不敢大胆开口表达自己。… https://t.co…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130508643355271169"
+          ]
+        },
+        "author_id": "2108212238473375744",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television Show Genres",
+              "id": "22",
+              "name": "TV Genres"
+            },
+            "entity": {
+              "id": "1293297579778699264",
+              "name": "Variety TV"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Television",
+              "id": "1072937043393560576",
+              "name": "Television"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1293297579778699264",
+              "name": "Variety TV"
+            }
+          }
+        ],
+        "conversation_id": "2130920450469544416",
+        "created_at": "2026-12-10T07:00:00.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T08:00:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130920450469544416"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/l34fwUTmbT",
+              "end": 135,
+              "expanded_url": "https://x.com/love2cai/status/2130920450469544416/video/1",
+              "media_key": "13_2130508643355271169",
+              "start": 112,
+              "url": "https://t.co/l34fwUTmbT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130920450469544416",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2130508643355271169"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "一年级、一个假期、376张试卷，这样的童年究竟是什么样的？\n\n综艺《亲爱的小课桌》中，一位母亲辞去工作，专心监督儿子的学习，对孩子有着近乎苛刻的要求。\n\n然而，镜头前的孩子表现得十分拘谨，面对众人甚至不敢大胆开口表达自己。\n\n比考试成绩更值得关注的，是孩子在这样的教育环境下能否健康快乐地成长。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 806,
+          "impression_count": 434771,
+          "like_count": 3003,
+          "quote_count": 6,
+          "reply_count": 303,
+          "retweet_count": 90
+        },
+        "reply_settings": "everyone",
+        "text": "一年级、一个假期、376张试卷，这样的童年究竟是什么样的？\n\n综艺《亲爱的小课桌》中，一位母亲辞去工作，专心监督儿子的学习，对孩子有着近乎苛刻的要求。\n\n然而，镜头前的孩子表现得十分拘谨，面对众人甚至不敢大胆开口表达自己。 https://t.co/l34fwUTmbT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2132702587053134328",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 603,
+          "following_count": 587,
+          "like_count": 32043,
+          "listed_count": 0,
+          "media_count": 2062,
+          "tweet_count": 6951
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T15:07:49.000Z",
+        "description": "只看新闻标题，无法真正了解世界。\n\n关注新闻、社会、政治和经济。\n\n尊重事实，独立思考，分享自己的观察。",
+        "id": "2108212238473375744",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132702195170603270",
+        "name": "爱丽丝 | Dare to Think",
+        "pinned_tweet_id": "2132143511952572607",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108212238473375744/1791472559",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108214336191680512/2TeUvsX8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11420,
+          "following_count": 1530,
+          "like_count": 8434,
+          "listed_count": 14,
+          "media_count": 3246,
+          "tweet_count": 8145
+        },
+        "url": "",
+        "username": "love2cai",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

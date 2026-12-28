@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2132420763541991424"
+      ],
+      "media_source_tweet_id": [
+        "2132420827748487349"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2132507358375080427",
+    "created_at": "2026-12-14T16:05:48.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T17:05:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132507358375080427"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2124059213919866880",
+          "start": 3,
+          "username": "kazusawqgg"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/VJujHDQ1Ld",
+          "end": 49,
+          "expanded_url": "https://x.com/kazusawqgg/status/2132420827748487349/video/1",
+          "media_key": "13_2132420763541991424",
+          "start": 26,
+          "url": "https://t.co/VJujHDQ1Ld"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132507358375080427",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2132420763541991424"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 14
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132420827748487349",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kazusawqgg: 强者就是要羞辱弱者 https://t.co/VJujHDQ1Ld"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 69636,
+        "height": 454,
+        "media_key": "13_2132420763541991424",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132420763541991424/img/aolzjn3CpAPV3fUX.jpg",
+        "public_metrics": {
+          "view_count": 7051
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132420763541991424/vid/avc1/342x270/Mdm_iwhuWTDeqRVl.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132420763541991424/vid/avc1/576x454/c6gRFH1iGL5t-gbu.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2132420763541991424/pl/8lRPn6vSxaVSN9o8.m3u8"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132420763541991424"
+          ],
+          "media_source_tweet_id": [
+            "2132420827748487349"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2132507358375080427",
+        "created_at": "2026-12-14T16:05:48.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T17:05:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132507358375080427"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2124059213919866880",
+              "start": 3,
+              "username": "kazusawqgg"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VJujHDQ1Ld",
+              "end": 49,
+              "expanded_url": "https://x.com/kazusawqgg/status/2132420827748487349/video/1",
+              "media_key": "13_2132420763541991424",
+              "start": 26,
+              "url": "https://t.co/VJujHDQ1Ld"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132507358375080427",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2132420763541991424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132420827748487349",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kazusawqgg: 强者就是要羞辱弱者 https://t.co/VJujHDQ1Ld"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132420763541991424"
+          ]
+        },
+        "author_id": "2124059213919866880",
+        "conversation_id": "2132420827748487349",
+        "created_at": "2026-12-14T10:21:58.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T11:21:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132420827748487349"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VJujHDQ1Ld",
+              "end": 33,
+              "expanded_url": "https://x.com/kazusawqgg/status/2132420827748487349/video/1",
+              "media_key": "13_2132420763541991424",
+              "start": 10,
+              "url": "https://t.co/VJujHDQ1Ld"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132420827748487349",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2132420763541991424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 36,
+          "impression_count": 14045,
+          "like_count": 190,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "强者就是要羞辱弱者 https://t.co/VJujHDQ1Ld"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2132507358375080427",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 603,
+          "following_count": 590,
+          "like_count": 31829,
+          "listed_count": 0,
+          "media_count": 2057,
+          "tweet_count": 6921
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-21T08:36:52.000Z",
+        "description": "想要获得的是\n名为幸福的魔法\n我的朋友们\n@CommunismHaruh1\n@ChicagoFreecc\n@kiyo_oyyy",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 21,
+                "username": "CommunismHaruh1"
+              },
+              {
+                "end": 52,
+                "start": 38,
+                "username": "ChicagoFreecc"
+              },
+              {
+                "end": 63,
+                "start": 53,
+                "username": "kiyo_oyyy"
+              }
+            ]
+          }
+        },
+        "id": "2124059213919866880",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132492929075687593",
+        "name": "忧郁",
+        "pinned_tweet_id": "2128464031987945886",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2124059213919866880/1795788800",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124059589616324608/4zdTc1Yt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3533,
+          "following_count": 3726,
+          "like_count": 10682,
+          "listed_count": 1,
+          "media_count": 208,
+          "tweet_count": 6573
+        },
+        "url": "",
+        "username": "kazusawqgg",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

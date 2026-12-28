@@ -1,0 +1,354 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2134269254937759744"
+      ]
+    },
+    "author_id": "2025951595020845056",
+    "conversation_id": "2134199347130651127",
+    "created_at": "2026-12-19T12:46:59.000Z",
+    "display_text_range": [
+      13,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T13:46:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134269262244303130"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2039217304089563136",
+          "start": 0,
+          "username": "chaohu266180"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/nIPv4KSSYp",
+          "end": 37,
+          "expanded_url": "https://x.com/fhv932189957574/status/2134269262244303130/photo/1",
+          "media_key": "3_2134269254937759744",
+          "start": 14,
+          "url": "https://t.co/nIPv4KSSYp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134269262244303130",
+    "in_reply_to_user_id": "2039217304089563136",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2134269254937759744"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134199347130651127",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chaohu266180 https://t.co/nIPv4KSSYp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1344,
+        "media_key": "3_2134269254937759744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ5ylFuaUAAzpuX.jpg",
+        "width": 1508
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2134199129819566080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ4yzRTX0AAbcIR.png",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2134199147854962688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ4y0UfWIAAvtyq.png",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2134199171833905152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ4y1t0XwAA0ZqP.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134269254937759744"
+          ]
+        },
+        "author_id": "2025951595020845056",
+        "conversation_id": "2134199347130651127",
+        "created_at": "2026-12-19T12:46:59.000Z",
+        "display_text_range": [
+          13,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T13:46:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134269262244303130"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2039217304089563136",
+              "start": 0,
+              "username": "chaohu266180"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nIPv4KSSYp",
+              "end": 37,
+              "expanded_url": "https://x.com/fhv932189957574/status/2134269262244303130/photo/1",
+              "media_key": "3_2134269254937759744",
+              "start": 14,
+              "url": "https://t.co/nIPv4KSSYp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134269262244303130",
+        "in_reply_to_user_id": "2039217304089563136",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2134269254937759744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134199347130651127",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chaohu266180 https://t.co/nIPv4KSSYp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134199129819566080",
+            "3_2134199147854962688",
+            "3_2134199171833905152"
+          ]
+        },
+        "author_id": "2039217304089563136",
+        "conversation_id": "2134199347130651127",
+        "created_at": "2026-12-19T08:09:10.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T09:09:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134199347130651127"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ki8M2Pqj8E",
+              "end": 163,
+              "expanded_url": "https://x.com/chaohu266180/status/2134199347130651127/photo/1",
+              "media_key": "3_2134199129819566080",
+              "start": 140,
+              "url": "https://t.co/Ki8M2Pqj8E"
+            },
+            {
+              "display_url": "pic.x.com/Ki8M2Pqj8E",
+              "end": 163,
+              "expanded_url": "https://x.com/chaohu266180/status/2134199347130651127/photo/2",
+              "media_key": "3_2134199147854962688",
+              "start": 140,
+              "url": "https://t.co/Ki8M2Pqj8E"
+            },
+            {
+              "display_url": "pic.x.com/Ki8M2Pqj8E",
+              "end": 163,
+              "expanded_url": "https://x.com/chaohu266180/status/2134199347130651127/photo/3",
+              "media_key": "3_2134199171833905152",
+              "start": 140,
+              "url": "https://t.co/Ki8M2Pqj8E"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134199347130651127",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2134199129819566080"
+          },
+          {
+            "media_key": "3_2134199147854962688"
+          },
+          {
+            "media_key": "3_2134199171833905152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "2027年1月1日起，离婚新规已生效\n\n自1月1日起离婚新规来了！关于离婚出轨、财产分割、孩子抚养权等都有一个明确的规定！\n\n1、婚内买房，无论写谁的名字，一般都视为夫妻共同财产；\n\n2、婚后的工资、公积金都是属于婚后夫妻共同财产，包括工资、奖金、生产经营收益、知识产权收益等；\n\n3、无论分居多久，婚姻关系都不会自动解除，想离婚，必须通过协议离婚或起诉离婚；\n\n4、婚后继承的遗产或受赠的财产（除非遗嘱或赠与合同中确定只归一方），均为夫妻共同财产；\n\n5、没有领结婚证或领证后没有共同生活，离婚需退回彩礼；\n\n6、关于抚养权，不满2周岁的子女，以由母亲直接抚养为原则；\n\n7、婚内给小三的转账原配是可以主张要回的（包括520、1314等），在婚姻关系存续期间，夫妻所得的财产属于共同财产；\n\n8、如果女性在婚姻中承担了较多的家庭责任，如抚育子女、照料老年人、协助另一方工作等，在离婚时有权向另一方请求补偿；\n\n9、出轨或者其他过错方可以要求导致离婚的，可以要求对方少分财产；\n\n10、私生子（非婚生子女）与婚生子女享有同等的继承权；\n11、协议离婚必须经过30天冷静期但起诉离婚不用，经人民法院调解离婚的也是有法律效应的。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 102,
+          "impression_count": 93507,
+          "like_count": 151,
+          "quote_count": 4,
+          "reply_count": 52,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "2027年1月1日起，离婚新规已生效\n\n自1月1日起离婚新规来了！关于离婚出轨、财产分割、孩子抚养权等都有一个明确的规定！\n\n1、婚内买房，无论写谁的名字，一般都视为夫妻共同财产；\n\n2、婚后的工资、公积金都是属于婚后夫妻共同财产，包括工资、奖金、生产经营收益、知识产权收益等； https://t.co/Ki8M2Pqj8E"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2134269262244303130",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 614,
+          "following_count": 593,
+          "like_count": 32700,
+          "listed_count": 0,
+          "media_count": 2084,
+          "tweet_count": 7072
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-01T05:44:42.000Z",
+        "description": "日常随便发\n\n工具、AI、吐槽都有\n\n持续进化中",
+        "id": "2039217304089563136",
+        "is_identity_verified": false,
+        "location": "US LOS",
+        "most_recent_tweet_id": "2134269258435854373",
+        "name": "超人 | 持续进化中",
+        "pinned_tweet_id": "2129393480955007279",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2039217304089563136/1795685524",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125885239247675393/XQrij0W5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6186,
+          "following_count": 5990,
+          "like_count": 2033,
+          "listed_count": 0,
+          "media_count": 371,
+          "tweet_count": 4790
+        },
+        "url": "",
+        "username": "chaohu266180",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

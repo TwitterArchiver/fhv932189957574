@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "conversation_id": "2129303694957330716",
+    "created_at": "2026-12-05T19:55:36.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T20:55:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129303694957330716"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2006488069642375168",
+          "start": 3,
+          "username": "DanteRHenderson"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129303694957330716",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 726
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129044638145122582",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @DanteRHenderson: So let me get this straight, white girls were joking around and making monkey noises and that made every single major…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "conversation_id": "2129303694957330716",
+        "created_at": "2026-12-05T19:55:36.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T20:55:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129303694957330716"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2006488069642375168",
+              "start": 3,
+              "username": "DanteRHenderson"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129303694957330716",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 726
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129044638145122582",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @DanteRHenderson: So let me get this straight, white girls were joking around and making monkey noises and that made every single major…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2006488069642375168",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+              "id": "1557697121477832705",
+              "name": "Publisher & News Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "News Categories like Entertainment or Technology",
+              "id": "69",
+              "name": "News Vertical"
+            },
+            "entity": {
+              "description": "US National News",
+              "id": "1003932601839579136",
+              "name": "US national news"
+            }
+          },
+          {
+            "domain": {
+              "description": "News Categories like Entertainment or Technology",
+              "id": "69",
+              "name": "News Vertical"
+            },
+            "entity": {
+              "id": "1292841451814965248",
+              "name": "China national news"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "US National News",
+              "id": "1003932601839579136",
+              "name": "US national news"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "News",
+              "id": "1046545033657081857",
+              "name": "News"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196447117297905665",
+              "name": "News outlets"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1292841451814965248",
+              "name": "China national news"
+            }
+          }
+        ],
+        "conversation_id": "2129044638145122582",
+        "created_at": "2026-12-05T02:46:12.000Z",
+        "display_text_range": [
+          0,
+          279
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T03:46:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129044638145122582"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129044638145122582",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "So let me get this straight, white girls were joking around and making monkey noises and that made every single major news outlet in America, but three violent ghetto BLACK thugs can kil* a 42-year-old innocent Chinese immigrant by STOMPING on his head and no major coverage? The major news outlets are trying to BURY the m*rder of NYC chef Jacky Jie Cai Liang"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 174,
+          "impression_count": 119674,
+          "like_count": 6891,
+          "quote_count": 14,
+          "reply_count": 97,
+          "retweet_count": 726
+        },
+        "reply_settings": "everyone",
+        "text": "So let me get this straight, white girls were joking around and making monkey noises and that made every single major news outlet in America, but three violent ghetto BLACK thugs can kil* a 42-year-old innocent Chinese immigrant by STOMPING on his head and no major coverage? The"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2129303694957330716",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 598,
+          "following_count": 580,
+          "like_count": 30027,
+          "listed_count": 0,
+          "media_count": 2024,
+          "tweet_count": 6625
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-31T22:12:28.000Z",
+        "description": "Christian 🇺🇸 Proud American | Pro-Law Enforcement Conservative | Political Analysis Media Accountability | ⬇️ YouTube",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@realdantehend…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@realdantehenderson?si=hZPalqfUS9_SWuNj",
+                "start": 0,
+                "url": "https://t.co/spFmuSvInK"
+              }
+            ]
+          }
+        },
+        "id": "2006488069642375168",
+        "is_identity_verified": false,
+        "location": "Nashville, TN | USA ",
+        "most_recent_tweet_id": "2129300713138426214",
+        "name": "Dante Henderson",
+        "pinned_tweet_id": "2127865613766762945",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2006488069642375168/1767653790",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2006488983233044480/CO7AkwLg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4273,
+          "following_count": 136,
+          "like_count": 3585,
+          "listed_count": 30,
+          "media_count": 1262,
+          "tweet_count": 9384
+        },
+        "url": "https://t.co/spFmuSvInK",
+        "username": "DanteRHenderson",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

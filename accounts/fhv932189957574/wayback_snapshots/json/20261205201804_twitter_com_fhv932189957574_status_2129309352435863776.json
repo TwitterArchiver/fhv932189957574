@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2025951595020845056",
+    "conversation_id": "2129139464282714129",
+    "created_at": "2026-12-05T20:18:04.000Z",
+    "display_text_range": [
+      16,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T21:18:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129309352435863776"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1757799838861926400",
+          "start": 0,
+          "username": "yuk51440527926"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129309352435863776",
+    "in_reply_to_user_id": "1757799838861926400",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129139464282714129",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuk51440527926 筛选"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2025951595020845056",
+        "conversation_id": "2129139464282714129",
+        "created_at": "2026-12-05T20:18:04.000Z",
+        "display_text_range": [
+          16,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T21:18:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129309352435863776"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1757799838861926400",
+              "start": 0,
+              "username": "yuk51440527926"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129309352435863776",
+        "in_reply_to_user_id": "1757799838861926400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129139464282714129",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuk51440527926 筛选"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1757799838861926400",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1620189216029163524",
+              "name": "ChatGPT"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2129139464282714129",
+        "created_at": "2026-12-05T09:03:00.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T10:03:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129139464282714129"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129139464282714129",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "有个问题我一直想不明白。\n\n中国花了那么大的力气搞互联网防火墙，把谷歌、油管、𝕏、ChatGPT等一大堆海外网站挡在外面。\n\n可另一边，各种VPN、机场、自建VPS又长期存在。\n\n普通人花几十块钱，就有机会访问这些被封锁的网站。\n\n既然不想让大家访问，为什么不彻底堵死这些通道？\n\n如果技术上做不到，那防火墙的能力到底有多强？\n\n如果技术上做得到，那为什么还要留着这些通道？\n\n这里面到底有什么门道？\n\n有没有懂行的大佬出来解释一下？"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 223,
+          "impression_count": 591671,
+          "like_count": 592,
+          "quote_count": 2,
+          "reply_count": 415,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "有个问题我一直想不明白。\n\n中国花了那么大的力气搞互联网防火墙，把谷歌、油管、𝕏、ChatGPT等一大堆海外网站挡在外面。\n\n可另一边，各种VPN、机场、自建VPS又长期存在。\n\n普通人花几十块钱，就有机会访问这些被封锁的网站。\n\n既然不想让大家访问，为什么不彻底堵死这些通道？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-23T15:11:32.000Z",
+        "description": "众生欢笑不已\n帖子如果能让你开心一下就是我的幸运\n\n部分发言不代表真实立场｜希望大家活着｜不讨论政治不聊黄｜复读机乱搬梗图｜身份认同混乱｜个人自由主义｜应该无性恋｜当串子不代表自身真实思想｜https://t.co/kx7T6bc1Hr l 活的小号@fnvku67498",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 136,
+                "start": 125,
+                "username": "fnvku67498"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/bibi10071",
+                "end": 118,
+                "expanded_url": "https://ngl.link/bibi10071",
+                "start": 95,
+                "url": "https://t.co/kx7T6bc1Hr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/fhvk466",
+                "end": 23,
+                "expanded_url": "https://t.me/fhvk466",
+                "start": 0,
+                "url": "https://t.co/uMu7ZPwNnw"
+              }
+            ]
+          }
+        },
+        "id": "2025951595020845056",
+        "is_identity_verified": false,
+        "location": "哦哦哦哦",
+        "most_recent_tweet_id": "2129309352435863776",
+        "name": "f hv",
+        "pinned_tweet_id": "2111371345854619933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025951595020845056/1778431965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053111743757619201/2u769IIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 598,
+          "following_count": 580,
+          "like_count": 30055,
+          "listed_count": 0,
+          "media_count": 2025,
+          "tweet_count": 6633
+        },
+        "url": "https://t.co/uMu7ZPwNnw",
+        "username": "fhv932189957574",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-14T16:14:54.000Z",
+        "description": "00后野生自媒体人｜正在X上摸爬滚打\n研究流量，折腾运营，偶尔发疯\n一边搞钱，一边记录成长",
+        "id": "1757799838861926400",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129291337497555154",
+        "name": "Ethan 听潮",
+        "pinned_tweet_id": "2121118360272527366",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757799838861926400/1795418738",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119263529287254016/TQbvOB-4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6712,
+          "following_count": 2946,
+          "like_count": 1434,
+          "listed_count": 5,
+          "media_count": 223,
+          "tweet_count": 5772
+        },
+        "url": "",
+        "username": "yuk51440527926",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
